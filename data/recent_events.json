@@ -1,85 +1,20 @@
 {
- "generated_at": "2026-11-28 21:31:59",
+ "generated_at": "2026-11-30 05:26:45",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
   {
-   "event_id": "EVT-20261128-01",
-   "burst_start_date": "2026-11-28",
-   "first_collected_at": "2026-11-28 21:31:33",
-   "last_collected_at": "2026-11-28 21:31:33",
-   "article_count": 1,
-   "tags": [
-    "活用事例",
-    "提携・連携"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "元素騎士「USDT・JPYC軸」の新体制に｜12月1日サービス正式再開 - BitTimes",
-    "domain": "bittimes.net",
-    "url": "https://bittimes.net/news/233751.html",
-    "published_at": "2026-11-28 06:23:02",
-    "summary": "ブロックチェーンゲーム「元素騎士オンライン」は12月1日にサービスを再開し、新運営体制では従来のMV・RONDトークンのゲーム内利用を終了し、USDTとJPYCを軸とした決済環境に移行する。NFTマーケットプレイスでの売買もUSDTとJPYCの2種類のステーブルコインに限定され、ゲーム内通貨として新ポイント「M」「R」が導入される。"
-   },
-   "articles": [
-    {
-     "title": "元素騎士「USDT・JPYC軸」の新体制に｜12月1日サービス正式再開 - BitTimes",
-     "domain": "bittimes.net",
-     "url": "https://bittimes.net/news/233751.html",
-     "published_at": "2026-11-28 06:23:02",
-     "collected_at": "2026-11-28 21:31:33"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261127-01",
-   "burst_start_date": "2026-11-27",
-   "first_collected_at": "2026-11-28 06:06:43",
-   "last_collected_at": "2026-11-28 21:31:33",
-   "article_count": 2,
-   "tags": [
-    "制度・規制",
-    "リスク・懸念",
-    "市場・統計",
-    "解説・論説",
-    "競合・市場環境"
-   ],
-   "tags_mode": "制度・規制",
-   "representative": {
-    "title": "日本銀行、2027年のステーブルコイン償還に警鐘 - PortalCripto",
-    "domain": "portalcripto.com.br",
-    "url": "https://portalcripto.com.br/ja/bank-of-japan-warns-of-stablecoin-redemptions-in-2027-27-11-2026-1301",
-    "published_at": "2026-11-27 22:06:22",
-    "summary": "日本銀行の神山専務理事は11月27日のIMFセミナーで、ステーブルコインの準備資産と償還条件の安定性を強調し、中央銀行マネーとの統合の重要性を述べた。同氏は2027年3月の円建て共同ステーブルコイン商用取引開始を見据えつつ、スマートコントラクトのリスクや決済システムの課題など5つの圧力点を指摘した。JPYCのアプリ停止やGMO Aozora Net Bankの障害も背景として言及されている。"
-   },
-   "articles": [
-    {
-     "title": "日本銀行、2027年のステーブルコイン償還に警鐘 - PortalCripto",
-     "domain": "portalcripto.com.br",
-     "url": "https://portalcripto.com.br/ja/bank-of-japan-warns-of-stablecoin-redemptions-in-2027-27-11-2026-1301",
-     "published_at": "2026-11-27 22:06:22",
-     "collected_at": "2026-11-28 21:31:33"
-    },
-    {
-     "title": "日銀・神山氏、円ステーブルコイン発行迫る中で償還ルールの安定性を強調 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/633b1b4b-62e3-47ff-a633-189d36bcf980",
-     "published_at": "2026-11-27 22:55:41",
-     "collected_at": "2026-11-28 06:06:43"
-    }
-   ]
-  },
-  {
    "event_id": "EVT-20261119-01",
    "burst_start_date": "2026-11-19",
    "first_collected_at": "2026-11-19 21:30:55",
-   "last_collected_at": "2026-11-24 21:30:52",
-   "article_count": 13,
+   "last_collected_at": "2026-11-30 05:25:05",
+   "article_count": 16,
    "tags": [
     "活用事例",
     "実証実験",
     "取扱い・対応",
-    "提携・連携"
+    "提携・連携",
+    "市場・統計"
    ],
    "tags_mode": "活用事例",
    "representative": {
@@ -147,11 +82,25 @@
      "collected_at": "2026-11-23 04:29:18"
     },
     {
+     "title": "日本直販、通販サイトでステーブルコイン決済を試験導入。ポリゴン上の「JPYC」に対応 - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/628634",
+     "published_at": "2026-11-20 15:04:32",
+     "collected_at": "2026-11-30 05:25:05"
+    },
+    {
      "title": "日本直販、通販サイトでステーブルコイン決済を試験導入。ポリゴン上の「JPYC」に対応（あたらしい経済） - Yahoo!ニュース",
      "domain": "news.yahoo.co.jp",
      "url": "https://news.yahoo.co.jp/articles/d6153f66e86266a9419dccd63c648393ed4c8f87",
      "published_at": "2026-11-20 15:05:50",
      "collected_at": "2026-11-20 21:31:00"
+    },
+    {
+     "title": "【11/20話題】アンソロピック上場の日本需要は1.5兆円超か、MUFGとプログマがトークン化投信で振替制度の活用案、日本直販が通販サイトでJPYC決済試験導入など（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/628734",
+     "published_at": "2026-11-20 19:59:28",
+     "collected_at": "2026-11-30 05:25:05"
     },
     {
      "title": "通販会社『日本直販』、自社ECにJPYC決済を試験導入 - Iolite（アイオライト）",
@@ -180,6 +129,13 @@
      "url": "https://topics.smt.docomo.ne.jp/amp/article/netkeizai/business/netkeizai-20668",
      "published_at": "2026-11-24 15:40:00",
      "collected_at": "2026-11-24 21:30:52"
+    },
+    {
+     "title": "Web3最新ニュースまとめ｜ibet for Finでデジタル社債発行へ、OP Stackとプライバシー保護基盤の連携検討、JPYC決済を試験導入【2026/11/20-11/26】 - PlusWeb3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/web3_2026-11-20-11-26/",
+     "published_at": "2026-11-29 20:00:00",
+     "collected_at": "2026-11-30 05:25:05"
     }
    ]
   },
@@ -187,8 +143,8 @@
    "event_id": "EVT-20261113-02",
    "burst_start_date": "2026-11-13",
    "first_collected_at": "2026-11-14 04:35:29",
-   "last_collected_at": "2026-11-23 21:30:43",
-   "article_count": 8,
+   "last_collected_at": "2026-11-30 05:25:05",
+   "article_count": 9,
    "tags": [
     "発行・資金",
     "市場・統計",
@@ -259,6 +215,79 @@
      "url": "https://news.yahoo.co.jp/articles/468453fe2ca5ee70a3006506dce27eabd2c87d6c",
      "published_at": "2026-11-16 15:56:11",
      "collected_at": "2026-11-16 21:31:03"
+    },
+    {
+     "title": "アステリア(株)【3853】：決算説明会書き起こし - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/quote/3853.T/financials?styl=presentation",
+     "published_at": "2026-11-20 17:00:01",
+     "collected_at": "2026-11-30 05:25:05"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261128-01",
+   "burst_start_date": "2026-11-28",
+   "first_collected_at": "2026-11-28 21:31:33",
+   "last_collected_at": "2026-11-28 21:31:33",
+   "article_count": 1,
+   "tags": [
+    "活用事例",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "元素騎士「USDT・JPYC軸」の新体制に｜12月1日サービス正式再開 - BitTimes",
+    "domain": "bittimes.net",
+    "url": "https://bittimes.net/news/233751.html",
+    "published_at": "2026-11-28 06:23:02",
+    "summary": "ブロックチェーンゲーム「元素騎士オンライン」は12月1日にサービスを再開し、新運営体制では従来のMV・RONDトークンのゲーム内利用を終了し、USDTとJPYCを軸とした決済環境に移行する。NFTマーケットプレイスでの売買もUSDTとJPYCの2種類のステーブルコインに限定され、ゲーム内通貨として新ポイント「M」「R」が導入される。"
+   },
+   "articles": [
+    {
+     "title": "元素騎士「USDT・JPYC軸」の新体制に｜12月1日サービス正式再開 - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/233751.html",
+     "published_at": "2026-11-28 06:23:02",
+     "collected_at": "2026-11-28 21:31:33"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261127-01",
+   "burst_start_date": "2026-11-27",
+   "first_collected_at": "2026-11-28 06:06:43",
+   "last_collected_at": "2026-11-28 21:31:33",
+   "article_count": 2,
+   "tags": [
+    "制度・規制",
+    "リスク・懸念",
+    "市場・統計",
+    "解説・論説",
+    "競合・市場環境"
+   ],
+   "tags_mode": "制度・規制",
+   "representative": {
+    "title": "日本銀行、2027年のステーブルコイン償還に警鐘 - PortalCripto",
+    "domain": "portalcripto.com.br",
+    "url": "https://portalcripto.com.br/ja/bank-of-japan-warns-of-stablecoin-redemptions-in-2027-27-11-2026-1301",
+    "published_at": "2026-11-27 22:06:22",
+    "summary": "日本銀行の神山専務理事は11月27日のIMFセミナーで、ステーブルコインの準備資産と償還条件の安定性を強調し、中央銀行マネーとの統合の重要性を述べた。同氏は2027年3月の円建て共同ステーブルコイン商用取引開始を見据えつつ、スマートコントラクトのリスクや決済システムの課題など5つの圧力点を指摘した。JPYCのアプリ停止やGMO Aozora Net Bankの障害も背景として言及されている。"
+   },
+   "articles": [
+    {
+     "title": "日本銀行、2027年のステーブルコイン償還に警鐘 - PortalCripto",
+     "domain": "portalcripto.com.br",
+     "url": "https://portalcripto.com.br/ja/bank-of-japan-warns-of-stablecoin-redemptions-in-2027-27-11-2026-1301",
+     "published_at": "2026-11-27 22:06:22",
+     "collected_at": "2026-11-28 21:31:33"
+    },
+    {
+     "title": "日銀・神山氏、円ステーブルコイン発行迫る中で償還ルールの安定性を強調 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/633b1b4b-62e3-47ff-a633-189d36bcf980",
+     "published_at": "2026-11-27 22:55:41",
+     "collected_at": "2026-11-28 06:06:43"
     }
    ]
   },
