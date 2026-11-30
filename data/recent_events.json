@@ -1,8 +1,107 @@
 {
- "generated_at": "2026-11-30 05:26:45",
+ "generated_at": "2026-11-30 21:31:32",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261130-03",
+   "burst_start_date": "2026-11-30",
+   "first_collected_at": "2026-11-30 21:30:38",
+   "last_collected_at": "2026-11-30 21:30:38",
+   "article_count": 2,
+   "tags": [
+    "発行・資金",
+    "提携・連携"
+   ],
+   "tags_mode": "発行・資金",
+   "representative": {
+    "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 - Infoseek",
+    "domain": "news.infoseek.co.jp",
+    "url": "https://news.infoseek.co.jp/article/prtimes_000000335_000054018/",
+    "published_at": "2026-11-30 15:30:00",
+    "summary": "JPYC株式会社は、横浜銀行グループのベンチャーキャピタルである横浜キャピタルから総額3億円の新株予約権付融資による資金調達を実施した。本資金調達により、横浜銀行グループから資本面・資金面の両面で支援を受けることで、JPYCの普及拡大とオンチェーン金融の社会実装の加速を図る。"
+   },
+   "articles": [
+    {
+     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000335_000054018/",
+     "published_at": "2026-11-30 15:30:00",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
+     "published_at": "2026-11-30 16:35:19",
+     "collected_at": "2026-11-30 21:30:38"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261130-02",
+   "burst_start_date": "2026-11-30",
+   "first_collected_at": "2026-11-30 21:30:38",
+   "last_collected_at": "2026-11-30 21:30:38",
+   "article_count": 1,
+   "tags": [
+    "活用事例",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "「Web3.0×宮城」周遊促進から福祉課題の解決、地域共創まで多分野に広がるWeb3.0活用の仕掛け - Iolite（アイオライト）",
+    "domain": "iolite.net",
+    "url": "https://iolite.net/en/magazine/vol23/miyagi-web3-businesssupport",
+    "published_at": "2026-11-30 10:00:00",
+    "summary": "宮城県内の複数自治体がWeb3.0技術を活用した地域活性化に取り組んでいる。東松島市や多賀城市ではNFTによる周遊促進が、石巻市雄勝町では防潮堤アートの支援に、仙台市ではJPYCを福祉支援に導入するなど、地域資源の活用と課題解決に向けた実践が広がっている。"
+   },
+   "articles": [
+    {
+     "title": "「Web3.0×宮城」周遊促進から福祉課題の解決、地域共創まで多分野に広がるWeb3.0活用の仕掛け - Iolite（アイオライト）",
+     "domain": "iolite.net",
+     "url": "https://iolite.net/en/magazine/vol23/miyagi-web3-businesssupport",
+     "published_at": "2026-11-30 10:00:00",
+     "collected_at": "2026-11-30 21:30:38"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261130-01",
+   "burst_start_date": "2026-11-30",
+   "first_collected_at": "2026-11-30 21:30:38",
+   "last_collected_at": "2026-11-30 21:30:38",
+   "article_count": 2,
+   "tags": [
+    "活用事例",
+    "取扱い・対応",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始 - PR TIMES",
+    "domain": "prtimes.jp",
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000188987.html",
+    "published_at": "2026-11-30 09:01:24",
+    "summary": "x402株式会社は、AIエージェント「Claude」や「Muse」との会話からAPI データを購入できるMCPサーバー「AgentPay402 MCP」α版において、Polygon上のJPYCによる決済機能の提供を開始した。これまでBase上のUSDC13件、Solana上のUSDC8件に対応していたが、Polygon上のJPYC3件の決済を新たに確認している。"
+   },
+   "articles": [
+    {
+     "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000008.000188987.html",
+     "published_at": "2026-11-30 09:01:24",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "AIとの会話だけでデータを購入する時代へ!? 日本円建てステーブルコイン「JPYC」がAIエージェントの決済に対応 - DXマガジン",
+     "domain": "dxmagazine.jp",
+     "url": "https://dxmagazine.jp/news/ytoda2652-3/",
+     "published_at": "2026-11-30 10:23:47",
+     "collected_at": "2026-11-30 21:30:38"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261119-01",
    "burst_start_date": "2026-11-19",
