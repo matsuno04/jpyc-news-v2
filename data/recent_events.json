@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30 21:31:32",
+ "generated_at": "2026-12-01 10:51:17",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,21 +7,29 @@
    "event_id": "EVT-20261130-03",
    "burst_start_date": "2026-11-30",
    "first_collected_at": "2026-11-30 21:30:38",
-   "last_collected_at": "2026-11-30 21:30:38",
-   "article_count": 2,
+   "last_collected_at": "2026-12-01 10:49:46",
+   "article_count": 10,
    "tags": [
     "発行・資金",
-    "提携・連携"
+    "提携・連携",
+    "市場・統計"
    ],
    "tags_mode": "発行・資金",
    "representative": {
-    "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 - Infoseek",
-    "domain": "news.infoseek.co.jp",
-    "url": "https://news.infoseek.co.jp/article/prtimes_000000335_000054018/",
-    "published_at": "2026-11-30 15:30:00",
-    "summary": "JPYC株式会社は、横浜銀行グループのベンチャーキャピタルである横浜キャピタルから総額3億円の新株予約権付融資による資金調達を実施した。本資金調達により、横浜銀行グループから資本面・資金面の両面で支援を受けることで、JPYCの普及拡大とオンチェーン金融の社会実装の加速を図る。"
+    "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
+    "domain": "jinacoin.ne.jp",
+    "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
+    "published_at": "2026-11-30 00:00:00",
+    "summary": "JPYC株式会社は、横浜銀行グループの横浜キャピタルから総額3億円の新株予約権付融資による資金調達を実施した。横浜銀行はデジタル通貨研究の一環として本融資を位置づけており、JPYCとの関係強化を通じてステーブルコインやトークン化預金などの研究を進める方針である。"
    },
    "articles": [
+    {
+     "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
+     "domain": "jinacoin.ne.jp",
+     "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
+     "published_at": "2026-11-30 00:00:00",
+     "collected_at": "2026-12-01 10:49:46"
+    },
     {
      "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 - Infoseek",
      "domain": "news.infoseek.co.jp",
@@ -30,10 +38,102 @@
      "collected_at": "2026-11-30 21:30:38"
     },
     {
+     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 (2026年11月30日掲載) - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/pr_topics/detail/32939132/",
+     "published_at": "2026-11-30 15:30:00",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達 - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/631146",
+     "published_at": "2026-11-30 16:33:23",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
      "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達（あたらしい経済） - Yahoo!ニュース",
      "domain": "news.yahoo.co.jp",
      "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
      "published_at": "2026-11-30 16:35:19",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達（NADA NEWS） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
+     "published_at": "2026-11-30 17:01:28",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達 | NADA NEWS（ナダ・ニュース） - Howl.Link",
+     "domain": "t.co",
+     "url": "https://t.co/0OiNISmsZa",
+     "published_at": "2026-11-30 17:01:28",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜銀系VCから3億円調達 円建てステーブルコイン流通はピーク比4割減 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/87e3727d-6217-4378-af58-d66d17765fa7",
+     "published_at": "2026-11-30 17:25:41",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "日本の円建てステーブルコイン「JPYC」、横浜銀行グループのVCから190万ドルを調達 トークン供給量は45%減 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/33e155d1-e27d-4b14-b576-8190e2e3915c",
+     "published_at": "2026-11-30 21:55:23",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "【11/30話題】JPYCが横浜キャピタルから新株予約権付融資で3億円調達、バイナンスが香港株・ETF1000銘柄超を取扱へなど（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/631197",
+     "published_at": "2026-11-30 21:59:18",
+     "collected_at": "2026-12-01 10:49:46"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261130-01",
+   "burst_start_date": "2026-11-30",
+   "first_collected_at": "2026-11-30 21:30:38",
+   "last_collected_at": "2026-12-01 10:49:46",
+   "article_count": 3,
+   "tags": [
+    "活用事例",
+    "取扱い・対応",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "AgentPay402 MCPでPolygon上のJPYC決済に対応 - Dellows News",
+    "domain": "news.dellows.jp",
+    "url": "https://news.dellows.jp/1414052/",
+    "published_at": "2026-11-30 09:01:24",
+    "summary": "x402株式会社は、AIエージェントとの会話から有料APIデータを購入できるサービス「AgentPay402 MCP」α版で、Polygon上のJPYCによる決済機能の提供を開始した。ClaudeやMeta社のパーソナルエージェント「Muse」と接続し、ユーザーがウォレットで署名してデータを受け取ることを確認し、現在19社・24のAPIの決済に対応している。"
+   },
+   "articles": [
+    {
+     "title": "AgentPay402 MCPでPolygon上のJPYC決済に対応 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1414052/",
+     "published_at": "2026-11-30 09:01:24",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000008.000188987.html",
+     "published_at": "2026-11-30 09:01:24",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "AIとの会話だけでデータを購入する時代へ!? 日本円建てステーブルコイン「JPYC」がAIエージェントの決済に対応 - DXマガジン",
+     "domain": "dxmagazine.jp",
+     "url": "https://dxmagazine.jp/news/ytoda2652-3/",
+     "published_at": "2026-11-30 10:23:47",
      "collected_at": "2026-11-30 21:30:38"
     }
    ]
@@ -62,42 +162,6 @@
      "domain": "iolite.net",
      "url": "https://iolite.net/en/magazine/vol23/miyagi-web3-businesssupport",
      "published_at": "2026-11-30 10:00:00",
-     "collected_at": "2026-11-30 21:30:38"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261130-01",
-   "burst_start_date": "2026-11-30",
-   "first_collected_at": "2026-11-30 21:30:38",
-   "last_collected_at": "2026-11-30 21:30:38",
-   "article_count": 2,
-   "tags": [
-    "活用事例",
-    "取扱い・対応",
-    "提携・連携"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始 - PR TIMES",
-    "domain": "prtimes.jp",
-    "url": "https://prtimes.jp/main/html/rd/p/000000008.000188987.html",
-    "published_at": "2026-11-30 09:01:24",
-    "summary": "x402株式会社は、AIエージェント「Claude」や「Muse」との会話からAPI データを購入できるMCPサーバー「AgentPay402 MCP」α版において、Polygon上のJPYCによる決済機能の提供を開始した。これまでBase上のUSDC13件、Solana上のUSDC8件に対応していたが、Polygon上のJPYC3件の決済を新たに確認している。"
-   },
-   "articles": [
-    {
-     "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始 - PR TIMES",
-     "domain": "prtimes.jp",
-     "url": "https://prtimes.jp/main/html/rd/p/000000008.000188987.html",
-     "published_at": "2026-11-30 09:01:24",
-     "collected_at": "2026-11-30 21:30:38"
-    },
-    {
-     "title": "AIとの会話だけでデータを購入する時代へ!? 日本円建てステーブルコイン「JPYC」がAIエージェントの決済に対応 - DXマガジン",
-     "domain": "dxmagazine.jp",
-     "url": "https://dxmagazine.jp/news/ytoda2652-3/",
-     "published_at": "2026-11-30 10:23:47",
      "collected_at": "2026-11-30 21:30:38"
     }
    ]
