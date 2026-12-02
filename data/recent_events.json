@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 21:31:49",
+ "generated_at": "2026-12-02 19:45:05",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,21 +7,28 @@
    "event_id": "EVT-20261201-01",
    "burst_start_date": "2026-12-01",
    "first_collected_at": "2026-12-01 21:31:12",
-   "last_collected_at": "2026-12-01 21:31:12",
-   "article_count": 1,
+   "last_collected_at": "2026-12-02 19:44:07",
+   "article_count": 2,
    "tags": [
     "取扱い・対応",
     "活用事例"
    ],
    "tags_mode": "取扱い・対応",
    "representative": {
-    "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入。ガス代負担なし（あたらしい経済） - Yahoo!ニュース",
-    "domain": "news.yahoo.co.jp",
-    "url": "https://news.yahoo.co.jp/articles/75116f3fa9ed900da9a685a0b79a5791f2bac1e2",
-    "published_at": "2026-12-01 14:10:20",
-    "summary": "暗号資産の自動損益計算サービス「クリプタクト」を運営するパフィンが、有料プランの支払い方法としてUSDCとJPYCのステーブルコイン決済をPolygon上で導入した。利用者はMetaMaskなどのウォレットから直接送金でき、ガス代負担がない仕組みが実装された。"
+    "title": "損益計算クリプタクト「USDC・JPYC決済」導入｜x402でガス代不要に - BitTimes",
+    "domain": "bittimes.net",
+    "url": "https://bittimes.net/news/233943.html",
+    "published_at": "2026-12-01 09:34:10",
+    "summary": "株式会社pafinは、暗号資産の自動損益計算サービス「クリプタクト」の有料プランにUSDC・JPYCのステーブルコイン決済を自社開発で導入したと発表しました。Coinbaseの決済プロトコル「x402」を採用することで、ユーザーはガス代を負担することなくPolygon上でステーブルコインによる支払いが可能になります。"
    },
    "articles": [
+    {
+     "title": "損益計算クリプタクト「USDC・JPYC決済」導入｜x402でガス代不要に - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/233943.html",
+     "published_at": "2026-12-01 09:34:10",
+     "collected_at": "2026-12-02 19:44:07"
+    },
     {
      "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入。ガス代負担なし（あたらしい経済） - Yahoo!ニュース",
      "domain": "news.yahoo.co.jp",
@@ -32,73 +39,16 @@
    ]
   },
   {
-   "event_id": "EVT-20261130-01",
-   "burst_start_date": "2026-11-30",
-   "first_collected_at": "2026-11-30 21:30:38",
-   "last_collected_at": "2026-12-01 21:31:12",
-   "article_count": 5,
-   "tags": [
-    "活用事例",
-    "取扱い・対応",
-    "提携・連携",
-    "実証実験"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "AgentPay402 MCPでPolygon上のJPYC決済に対応 - Dellows News",
-    "domain": "news.dellows.jp",
-    "url": "https://news.dellows.jp/1414052/",
-    "published_at": "2026-11-30 09:01:24",
-    "summary": "x402株式会社は、AIエージェントとの会話から有料APIデータを購入できるサービス「AgentPay402 MCP」α版で、Polygon上のJPYCによる決済機能の提供を開始した。ClaudeやMeta社のパーソナルエージェント「Muse」と接続し、ユーザーがウォレットで署名してデータを受け取ることを確認し、現在19社・24のAPIの決済に対応している。"
-   },
-   "articles": [
-    {
-     "title": "AgentPay402 MCPでPolygon上のJPYC決済に対応 - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/1414052/",
-     "published_at": "2026-11-30 09:01:24",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始 - PR TIMES",
-     "domain": "prtimes.jp",
-     "url": "https://prtimes.jp/main/html/rd/p/000000008.000188987.html",
-     "published_at": "2026-11-30 09:01:24",
-     "collected_at": "2026-11-30 21:30:38"
-    },
-    {
-     "title": "AIとの会話だけでデータを購入する時代へ!? 日本円建てステーブルコイン「JPYC」がAIエージェントの決済に対応 - DXマガジン",
-     "domain": "dxmagazine.jp",
-     "url": "https://dxmagazine.jp/news/ytoda2652-3/",
-     "published_at": "2026-11-30 10:23:47",
-     "collected_at": "2026-11-30 21:30:38"
-    },
-    {
-     "title": "AIエージェントとの会話からJPYCでデータ購入、x402株式会社が決済に対応(CoinPost) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/bd3466c812e226b16a53be609e6686e816e5fa4e",
-     "published_at": "2026-12-01 13:20:51",
-     "collected_at": "2026-12-01 21:31:12"
-    },
-    {
-     "title": "AI会話から円建てJPYC決済、x402がAPIデータ購入に対応 - Dosya Haber",
-     "domain": "dosyahaber.com",
-     "url": "https://dosyahaber.com/post/aijpycx402api-a232856f-17537384588353",
-     "published_at": "2026-12-01 13:58:00",
-     "collected_at": "2026-12-01 21:31:12"
-    }
-   ]
-  },
-  {
    "event_id": "EVT-20261130-03",
    "burst_start_date": "2026-11-30",
    "first_collected_at": "2026-11-30 21:30:38",
-   "last_collected_at": "2026-12-01 10:49:46",
-   "article_count": 10,
+   "last_collected_at": "2026-12-02 19:44:07",
+   "article_count": 12,
    "tags": [
     "発行・資金",
     "提携・連携",
-    "市場・統計"
+    "市場・統計",
+    "解説・論説"
    ],
    "tags_mode": "発行・資金",
    "representative": {
@@ -178,6 +128,106 @@
      "url": "https://www.neweconomy.jp/posts/631197",
      "published_at": "2026-11-30 21:59:18",
      "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC株式会社、横浜キャピタルからの新株予約権付融資で資金調達を実施し成長を加速 - ニュースメディアVOIX",
+     "domain": "voix.jp",
+     "url": "https://voix.jp/business-cards/jpyc-fundraising-yokohama-capital/",
+     "published_at": "2026-12-01 16:19:00",
+     "collected_at": "2026-12-02 19:44:07"
+    },
+    {
+     "title": "JPYCが横浜キャピタルから3億円調達 円ステーブルコイン普及目指す - PlusWeb3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1002_11656/",
+     "published_at": "2026-12-02 14:30:00",
+     "collected_at": "2026-12-02 19:44:07"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261130-01",
+   "burst_start_date": "2026-11-30",
+   "first_collected_at": "2026-11-30 21:30:38",
+   "last_collected_at": "2026-12-02 19:44:07",
+   "article_count": 9,
+   "tags": [
+    "活用事例",
+    "取扱い・対応",
+    "提携・連携",
+    "実証実験"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "AgentPay402 MCPでPolygon上のJPYC決済に対応 - Dellows News",
+    "domain": "news.dellows.jp",
+    "url": "https://news.dellows.jp/1414052/",
+    "published_at": "2026-11-30 09:01:24",
+    "summary": "x402株式会社は、AIエージェントとの会話から有料APIデータを購入できるサービス「AgentPay402 MCP」α版で、Polygon上のJPYCによる決済機能の提供を開始した。ClaudeやMeta社のパーソナルエージェント「Muse」と接続し、ユーザーがウォレットで署名してデータを受け取ることを確認し、現在19社・24のAPIの決済に対応している。"
+   },
+   "articles": [
+    {
+     "title": "AgentPay402 MCPでPolygon上のJPYC決済に対応 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1414052/",
+     "published_at": "2026-11-30 09:01:24",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000008.000188987.html",
+     "published_at": "2026-11-30 09:01:24",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "AIとの会話だけでデータを購入する時代へ!? 日本円建てステーブルコイン「JPYC」がAIエージェントの決済に対応 - DXマガジン",
+     "domain": "dxmagazine.jp",
+     "url": "https://dxmagazine.jp/news/ytoda2652-3/",
+     "published_at": "2026-11-30 10:23:47",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "JPYCでAIエージェントとの会話からデータ購入、x402株式会社が決済に対応 - CoinPost",
+     "domain": "coinpost.jp",
+     "url": "https://coinpost.jp/?p=750156",
+     "published_at": "2026-12-01 13:20:51",
+     "collected_at": "2026-12-02 19:44:07"
+    },
+    {
+     "title": "AIエージェントとの会話からJPYCでデータ購入、x402株式会社が決済に対応(CoinPost) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/bd3466c812e226b16a53be609e6686e816e5fa4e",
+     "published_at": "2026-12-01 13:20:51",
+     "collected_at": "2026-12-01 21:31:12"
+    },
+    {
+     "title": "AI会話から円建てJPYC決済、x402がAPIデータ購入に対応 - Dosya Haber",
+     "domain": "dosyahaber.com",
+     "url": "https://dosyahaber.com/post/aijpycx402api-a232856f-17537384588353",
+     "published_at": "2026-12-01 13:58:00",
+     "collected_at": "2026-12-01 21:31:12"
+    },
+    {
+     "title": "JPYCでAIエージェントとの会話からデータ購入、x402株式会社が決済に対応 - Iolite（アイオライト）",
+     "domain": "iolite.net",
+     "url": "https://iolite.net/news/coinpost-750156",
+     "published_at": "2026-12-01 14:42:13",
+     "collected_at": "2026-12-02 19:44:07"
+    },
+    {
+     "title": "x402社、「AgentPay402 MCP」α版にJPYC決済追加。ClaudeやMuseでデータ購入（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/ab28741bacaa4cbc3c1eb310730ed8022d5d892a",
+     "published_at": "2026-12-02 15:18:54",
+     "collected_at": "2026-12-02 19:44:07"
+    },
+    {
+     "title": "x402社のAI決済サーバー、円建てステーブルコインJPYCに対応 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/0f6902b8-10f1-4092-b643-87273a27688b",
+     "published_at": "2026-12-02 15:36:37",
+     "collected_at": "2026-12-02 19:44:07"
     }
    ]
   },
@@ -1452,240 +1502,6 @@
      "url": "https://news.dellows.jp/979901/",
      "published_at": "2026-11-05 04:01:59",
      "collected_at": "2026-11-05 21:31:09"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261021-01",
-   "burst_start_date": "2026-10-21",
-   "first_collected_at": "2026-10-21 21:31:20",
-   "last_collected_at": "2026-11-02 02:54:29",
-   "article_count": 22,
-   "tags": [
-    "提携・連携",
-    "実証実験",
-    "取扱い・対応",
-    "市場・統計"
-   ],
-   "tags_mode": "提携・連携",
-   "representative": {
-    "title": "JPYC、SBJ銀行・LINE NEXTと提携──銀行口座からのチャージを実証へ - JinaCoin",
-    "domain": "jinacoin.ne.jp",
-    "url": "https://jinacoin.ne.jp/jpyc-sbj-line-20261021/",
-    "published_at": "2026-10-21 00:00:00",
-    "summary": "JPYC株式会社はSBJ銀行とLINE NEXTの2社と業務提携覚書を締結し、銀行口座とデジタルウォレットを連携させたチャージ機能の概念実証に向けて協業することを発表した。SBJ銀行が銀行基盤を提供し、LINE NEXTがデジタルサービスとブロックチェーン技術を提供し、JPYC社は発行・償還機能の技術支援を行う。"
-   },
-   "articles": [
-    {
-     "title": "JPYC、SBJ銀行・LINE NEXTと提携──銀行口座からのチャージを実証へ - JinaCoin",
-     "domain": "jinacoin.ne.jp",
-     "url": "https://jinacoin.ne.jp/jpyc-sbj-line-20261021/",
-     "published_at": "2026-10-21 00:00:00",
-     "collected_at": "2026-10-21 21:31:20"
-    },
-    {
-     "title": "SBJ銀行、LINE NEXT社、JPYC社による業務提携に関する覚書締結のお知らせ - PR TIMES",
-     "domain": "prtimes.jp",
-     "url": "https://prtimes.jp/main/html/rd/p/000000039.000141845.html",
-     "published_at": "2026-10-21 15:00:02",
-     "collected_at": "2026-10-21 21:31:20"
-    },
-    {
-     "title": "日本円ステ-ブルコイン「JPYC」、SBJ銀行およびLINE NEXTと業務提携に関する覚書を締結 (2026年10月21日掲載) - ライブドアニュース",
-     "domain": "news.livedoor.com",
-     "url": "https://news.livedoor.com/pr_topics/detail/32622245/",
-     "published_at": "2026-10-21 15:00:12",
-     "collected_at": "2026-10-22 21:31:07"
-    },
-    {
-     "title": "日本円ステ－ブルコイン「JPYC」、SBJ銀行およびLINE NEXTと業務提携に関する覚書を締結 | JPYC株式会社のプレスリリース - PR TIMES",
-     "domain": "prtimes.jp",
-     "url": "https://prtimes.jp/main/html/rd/p/000000333.000054018.html",
-     "published_at": "2026-10-21 15:00:12",
-     "collected_at": "2026-10-21 21:31:20"
-    },
-    {
-     "title": "JPYC、SBJ銀行・LINE NEXTと覚書 口座連携チャージ実証へ - CoinPost",
-     "domain": "coinpost.jp",
-     "url": "https://coinpost.jp/?p=744198",
-     "published_at": "2026-10-21 16:04:27",
-     "collected_at": "2026-10-23 02:05:13"
-    },
-    {
-     "title": "JPYC、SBJ銀行・LINE NEXTと覚書 口座連携チャージ実証へ(CoinPost) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/546924f35ff2511f3d097874c823d211daa6d823",
-     "published_at": "2026-10-21 16:04:27",
-     "collected_at": "2026-10-22 02:06:35"
-    },
-    {
-     "title": "SBJ銀行とLINE NEXT社、JPYC社の業務提携で新たな金融サービスの創出へ向けた覚書締結 - ニュースメディアVOIX",
-     "domain": "voix.jp",
-     "url": "https://voix.jp/money/card/34248/",
-     "published_at": "2026-10-21 16:12:41",
-     "collected_at": "2026-10-22 21:31:07"
-    },
-    {
-     "title": "SBJ銀行とLINE NEXT社、JPYC社の業務提携で新たな金融サービスの創出へ向けた覚書締結 - ニュースメディアVOIX",
-     "domain": "voix.jp",
-     "url": "https://voix.jp/money/cryptocurrency/34248/",
-     "published_at": "2026-10-21 16:12:41",
-     "collected_at": "2026-10-22 02:06:35"
-    },
-    {
-     "title": "日本円ステ-ブルコイン「JPYC」、SBJ銀行およびLINE NEXTと業務提携に関する覚書を締結｜Infoseekニュース - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/prtimes_000000333_000054018/",
-     "published_at": "2026-10-21 16:15:24",
-     "collected_at": "2026-10-24 01:59:16"
-    },
-    {
-     "title": "JPYCがSBJ銀行・LINE NEXTと提携、口座連携型チャージ実証が話題に - Howl.link",
-     "domain": "t.co",
-     "url": "https://t.co/ZjqAnAlZoe",
-     "published_at": "2026-10-21 16:25:00",
-     "collected_at": "2026-10-22 21:31:07"
-    },
-    {
-     "title": "JPYC、韓国系SBJ銀行・LINE NEXTと提携──銀行口座からのチャージ機能を検討(NADA NEWS) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/7bf806b5f16ae985a5d22140c5a0a6b8e58c1fea",
-     "published_at": "2026-10-21 16:30:00",
-     "collected_at": "2026-10-22 02:06:35"
-    },
-    {
-     "title": "JPYC、韓国系SBJ銀行・LINE NEXTと提携──銀行口座からのチャージ機能を検討 | NADA NEWS（ナダ・ニュース） - Howl.link",
-     "domain": "t.co",
-     "url": "https://t.co/yAhY62YvML",
-     "published_at": "2026-10-21 16:30:00",
-     "collected_at": "2026-10-22 21:31:07"
-    },
-    {
-     "title": "Shinhan Bankの日本法人SBJ、円ステーブルコイン口座チャージの実証に着手 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/c5d2c4fe-03c6-4e74-8ae0-eb36a6accdcd",
-     "published_at": "2026-10-21 17:35:13",
-     "collected_at": "2026-10-22 02:06:35"
-    },
-    {
-     "title": "JPYC・SBJ銀行・LINE NEXTが覚書、銀行口座とウォレットをつなぐJPYCチャージ機能実証へ - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/619021/amp",
-     "published_at": "2026-10-21 17:36:35",
-     "collected_at": "2026-10-23 02:05:13"
-    },
-    {
-     "title": "JPYC・SBJ銀行・LINE NEXT、銀行口座とウォレットをつなぐJPYCチャージ機能実証へ（あたらしい経済） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/33978b12e61515a91f8095bd8ed26080c0a5180d",
-     "published_at": "2026-10-21 19:10:54",
-     "collected_at": "2026-10-22 02:06:35"
-    },
-    {
-     "title": "JPYC、SBJ銀行・LINE NEXTと覚書 口座連携チャージ実証へ - Iolite（アイオライト）",
-     "domain": "iolite.net",
-     "url": "https://iolite.net/news/coinpost-744198",
-     "published_at": "2026-10-21 19:56:56",
-     "collected_at": "2026-10-22 02:06:35"
-    },
-    {
-     "title": "【10/21話題】JPYC活用の銀行口座連携型チャージ機能の実証へ、SBI VCトレードらが韓国シンハンカードとステーブルコイン決済の活用検討へなど（音声ニュース） - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/619049/amp",
-     "published_at": "2026-10-21 20:01:09",
-     "collected_at": "2026-10-22 02:06:35"
-    },
-    {
-     "title": "SBJ銀、LINE NEXT、JPYC 円建てステーブルコインでの口座連携チャージ実証へ - 月刊「事業構想」オンライン",
-     "domain": "projectdesign.jp",
-     "url": "https://www.projectdesign.jp/articles/news/0b17865f-6e4d-4864-8a8f-7516cc081c92",
-     "published_at": "2026-10-22 00:00:00",
-     "collected_at": "2026-10-22 21:31:07"
-    },
-    {
-     "title": "JPYC「銀行口座から直接チャージ」SBJ銀行・LINE NEXTと実証へ - BitTimes",
-     "domain": "bittimes.net",
-     "url": "https://bittimes.net/news/231159.html",
-     "published_at": "2026-10-22 02:19:50",
-     "collected_at": "2026-10-22 21:31:07"
-    },
-    {
-     "title": "LINE NEXT、JPYCと口座連携・ステーブルコイン発行・ウォレット統合で提携へ（SBJ銀行） - ペイメントナビ",
-     "domain": "paymentnavi.com",
-     "url": "https://paymentnavi.com/paymentnews/184150.html",
-     "published_at": "2026-10-23 07:30:47",
-     "collected_at": "2026-10-23 21:31:00"
-    },
-    {
-     "title": "JPYCなど3社が銀行口座連携を実証へ ウォレット入金を簡単に - PlusWeb3",
-     "domain": "plus-web3.com",
-     "url": "https://plus-web3.com/media/latestnews_1000_11161/",
-     "published_at": "2026-10-23 12:09:52",
-     "collected_at": "2026-10-23 21:31:00"
-    },
-    {
-     "title": "Web3最新ニュースまとめ｜JPYCの銀行口座連携PoC、みんなの銀行がBitTradeと連携、JCBAが委託先管理案を整理【2026/10/23-10/29】 - PlusWeb3",
-     "domain": "plus-web3.com",
-     "url": "https://plus-web3.com/media/web3_2026-10-23-10-29/",
-     "published_at": "2026-11-01 20:00:00",
-     "collected_at": "2026-11-02 02:54:29"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261020-01",
-   "burst_start_date": "2026-10-20",
-   "first_collected_at": "2026-10-20 21:31:14",
-   "last_collected_at": "2026-11-02 02:54:29",
-   "article_count": 5,
-   "tags": [
-    "取扱い・対応",
-    "提携・連携",
-    "活用事例"
-   ],
-   "tags_mode": "取扱い・対応",
-   "representative": {
-    "title": "Zept株式会社、Web3.0部門を新設。部門長にAdvance Ability代表取締役の三桐 睦夫氏が就任｜Infoseekニュース - Infoseek",
-    "domain": "news.infoseek.co.jp",
-    "url": "https://news.infoseek.co.jp/article/prtimes_000000058_000153712/",
-    "published_at": "2026-10-20 06:10:00",
-    "summary": "Zept株式会社がWeb3.0部門を新設し、Advance Ability代表取締役の三桐睦夫氏を部門長に迎えた。同部門は企業の課題を起点とした事業企画、実証からシステム開発・運用までの推進、AIとWeb3.0を組み合わせたサービス検討に取り組む。"
-   },
-   "articles": [
-    {
-     "title": "Zept株式会社、Web3.0部門を新設。部門長にAdvance Ability代表取締役の三桐 睦夫氏が就任｜Infoseekニュース - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/prtimes_000000058_000153712/",
-     "published_at": "2026-10-20 06:10:00",
-     "collected_at": "2026-10-26 01:04:37"
-    },
-    {
-     "title": "Zept株式会社、日本円ステーブルコイン「JPYC」の取引を自動記録・一元管理する「JP Stablecoin Ledger（JSL）」を開発 - ライブドアニュース",
-     "domain": "news.livedoor.com",
-     "url": "https://news.livedoor.com/pr_topics/detail/32615483/",
-     "published_at": "2026-10-20 12:00:00",
-     "collected_at": "2026-10-21 21:31:20"
-    },
-    {
-     "title": "Zept株式会社、日本円ステーブルコイン「JPYC」の取引を自動記録・一元管理する「JP Stablecoin Ledger（JSL）」を開発 - 産経ニュース",
-     "domain": "sankei.com",
-     "url": "https://www.sankei.com/pressrelease/prtimes/B4UGXJYYZFNMLCQAAX2NGAQQJ4/",
-     "published_at": "2026-10-20 12:00:00",
-     "collected_at": "2026-10-20 21:31:14"
-    },
-    {
-     "title": "Zept株式会社、日本円ステーブルコイン「JPYC」の取引を自動記録・一元管理する「JP Stablecoin Ledger（JSL）」を開発 - PR TIMES",
-     "domain": "prtimes.jp",
-     "url": "https://prtimes.jp/main/html/rd/p/000000056.000153712.html",
-     "published_at": "2026-10-20 12:00:01",
-     "collected_at": "2026-10-26 01:04:37"
-    },
-    {
-     "title": "Zept株式会社、日本円ステーブルコイン「JPYC」の取引を自動記録・一元管理する「JP Stablecoin Ledger（JSL）」を開発 - 朝日新聞",
-     "domain": "asahi.com",
-     "url": "https://www.asahi.com/and/pressrelease/16979164",
-     "published_at": "2026-10-20 16:00:00",
-     "collected_at": "2026-11-02 02:54:29"
     }
    ]
   }
