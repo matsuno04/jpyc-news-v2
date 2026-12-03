@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 19:45:05",
+ "generated_at": "2026-12-03 21:32:27",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,8 +7,8 @@
    "event_id": "EVT-20261201-01",
    "burst_start_date": "2026-12-01",
    "first_collected_at": "2026-12-01 21:31:12",
-   "last_collected_at": "2026-12-02 19:44:07",
-   "article_count": 2,
+   "last_collected_at": "2026-12-03 21:31:14",
+   "article_count": 4,
    "tags": [
     "取扱い・対応",
     "活用事例"
@@ -35,113 +35,55 @@
      "url": "https://news.yahoo.co.jp/articles/75116f3fa9ed900da9a685a0b79a5791f2bac1e2",
      "published_at": "2026-12-01 14:10:20",
      "collected_at": "2026-12-01 21:31:12"
+    },
+    {
+     "title": "クリプタクト、ステーブルコイン決済を独自開発し有料プランに導入開始 - ニュースメディアVOIX",
+     "domain": "voix.jp",
+     "url": "https://voix.jp/credit-cards/cryptact-stablecoin-payment-launch/",
+     "published_at": "2026-12-01 16:28:05",
+     "collected_at": "2026-12-03 21:31:14"
+    },
+    {
+     "title": "クリプタクト、ステーブルコイン決済を自社開発・導入 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000104_000031324/",
+     "published_at": "2026-12-03 03:10:00",
+     "collected_at": "2026-12-03 21:31:14"
     }
    ]
   },
   {
-   "event_id": "EVT-20261130-03",
+   "event_id": "EVT-20261130-04",
    "burst_start_date": "2026-11-30",
-   "first_collected_at": "2026-11-30 21:30:38",
-   "last_collected_at": "2026-12-02 19:44:07",
-   "article_count": 12,
+   "first_collected_at": "2026-12-03 21:31:14",
+   "last_collected_at": "2026-12-03 21:31:14",
+   "article_count": 2,
    "tags": [
-    "発行・資金",
-    "提携・連携",
-    "市場・統計",
-    "解説・論説"
+    "解説・論説",
+    "競合・市場環境"
    ],
-   "tags_mode": "発行・資金",
+   "tags_mode": "解説・論説",
    "representative": {
-    "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
-    "domain": "jinacoin.ne.jp",
-    "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
-    "published_at": "2026-11-30 00:00:00",
-    "summary": "JPYC株式会社は、横浜銀行グループの横浜キャピタルから総額3億円の新株予約権付融資による資金調達を実施した。横浜銀行はデジタル通貨研究の一環として本融資を位置づけており、JPYCとの関係強化を通じてステーブルコインやトークン化預金などの研究を進める方針である。"
+    "title": "ビットコインとステーブルコインは共存か競合か 業界3氏が議論 - CoinPost",
+    "domain": "coinpost.jp",
+    "url": "https://coinpost.jp/?p=749793",
+    "published_at": "2026-11-30 17:15:52",
+    "summary": "BITCOIN JAPAN 2026のセッションで、Progmat、JPYC、日本ビットコイン産業の3氏がビットコインとステーブルコインの関係について議論した。ビットコインをアセット・決済手段と見なす立場、ステーブルコインとの共存を主張する立場、長期的には両者が競合しビットコインが勝つと考える立場に分かれ、決済の実態、金融商品性、セルフカストディの重要性について意見交換された。"
    },
    "articles": [
     {
-     "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
-     "domain": "jinacoin.ne.jp",
-     "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
-     "published_at": "2026-11-30 00:00:00",
-     "collected_at": "2026-12-01 10:49:46"
+     "title": "ビットコインとステーブルコインは共存か競合か 業界3氏が議論 - CoinPost",
+     "domain": "coinpost.jp",
+     "url": "https://coinpost.jp/?p=749793",
+     "published_at": "2026-11-30 17:15:52",
+     "collected_at": "2026-12-03 21:31:14"
     },
     {
-     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/prtimes_000000335_000054018/",
-     "published_at": "2026-11-30 15:30:00",
-     "collected_at": "2026-11-30 21:30:38"
-    },
-    {
-     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 (2026年11月30日掲載) - ライブドアニュース",
-     "domain": "news.livedoor.com",
-     "url": "https://news.livedoor.com/pr_topics/detail/32939132/",
-     "published_at": "2026-11-30 15:30:00",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達 - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/631146",
-     "published_at": "2026-11-30 16:33:23",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達（あたらしい経済） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
-     "published_at": "2026-11-30 16:35:19",
-     "collected_at": "2026-11-30 21:30:38"
-    },
-    {
-     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達（NADA NEWS） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
-     "published_at": "2026-11-30 17:01:28",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達 | NADA NEWS（ナダ・ニュース） - Howl.Link",
-     "domain": "t.co",
-     "url": "https://t.co/0OiNISmsZa",
-     "published_at": "2026-11-30 17:01:28",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC、横浜銀系VCから3億円調達 円建てステーブルコイン流通はピーク比4割減 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/87e3727d-6217-4378-af58-d66d17765fa7",
-     "published_at": "2026-11-30 17:25:41",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "日本の円建てステーブルコイン「JPYC」、横浜銀行グループのVCから190万ドルを調達 トークン供給量は45%減 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/33e155d1-e27d-4b14-b576-8190e2e3915c",
-     "published_at": "2026-11-30 21:55:23",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "【11/30話題】JPYCが横浜キャピタルから新株予約権付融資で3億円調達、バイナンスが香港株・ETF1000銘柄超を取扱へなど（音声ニュース） - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/631197",
-     "published_at": "2026-11-30 21:59:18",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC株式会社、横浜キャピタルからの新株予約権付融資で資金調達を実施し成長を加速 - ニュースメディアVOIX",
-     "domain": "voix.jp",
-     "url": "https://voix.jp/business-cards/jpyc-fundraising-yokohama-capital/",
-     "published_at": "2026-12-01 16:19:00",
-     "collected_at": "2026-12-02 19:44:07"
-    },
-    {
-     "title": "JPYCが横浜キャピタルから3億円調達 円ステーブルコイン普及目指す - PlusWeb3",
-     "domain": "plus-web3.com",
-     "url": "https://plus-web3.com/media/latestnews_1002_11656/",
-     "published_at": "2026-12-02 14:30:00",
-     "collected_at": "2026-12-02 19:44:07"
+     "title": "ビットコインとステーブルコインは共存か競合か、東京で業界3氏が議論 - Dosya Haber",
+     "domain": "dosyahaber.com",
+     "url": "https://dosyahaber.com/post/ja-eb7d1b68-17537384587033",
+     "published_at": "2026-11-30 17:42:00",
+     "collected_at": "2026-12-03 21:31:14"
     }
    ]
   },
@@ -149,8 +91,8 @@
    "event_id": "EVT-20261130-01",
    "burst_start_date": "2026-11-30",
    "first_collected_at": "2026-11-30 21:30:38",
-   "last_collected_at": "2026-12-02 19:44:07",
-   "article_count": 9,
+   "last_collected_at": "2026-12-03 21:31:14",
+   "article_count": 11,
    "tags": [
     "活用事例",
     "取扱い・対応",
@@ -216,6 +158,13 @@
      "collected_at": "2026-12-02 19:44:07"
     },
     {
+     "title": "x402社、「AgentPay402 MCP」α版にJPYC決済追加。ClaudeやMuseでデータ購入 - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/631783",
+     "published_at": "2026-12-02 15:14:06",
+     "collected_at": "2026-12-03 21:31:14"
+    },
+    {
      "title": "x402社、「AgentPay402 MCP」α版にJPYC決済追加。ClaudeやMuseでデータ購入（あたらしい経済） - Yahoo!ニュース",
      "domain": "news.yahoo.co.jp",
      "url": "https://news.yahoo.co.jp/articles/ab28741bacaa4cbc3c1eb310730ed8022d5d892a",
@@ -228,34 +177,13 @@
      "url": "https://finance.biggo.jp/news/0f6902b8-10f1-4092-b643-87273a27688b",
      "published_at": "2026-12-02 15:36:37",
      "collected_at": "2026-12-02 19:44:07"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261130-02",
-   "burst_start_date": "2026-11-30",
-   "first_collected_at": "2026-11-30 21:30:38",
-   "last_collected_at": "2026-11-30 21:30:38",
-   "article_count": 1,
-   "tags": [
-    "活用事例",
-    "提携・連携"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "「Web3.0×宮城」周遊促進から福祉課題の解決、地域共創まで多分野に広がるWeb3.0活用の仕掛け - Iolite（アイオライト）",
-    "domain": "iolite.net",
-    "url": "https://iolite.net/en/magazine/vol23/miyagi-web3-businesssupport",
-    "published_at": "2026-11-30 10:00:00",
-    "summary": "宮城県内の複数自治体がWeb3.0技術を活用した地域活性化に取り組んでいる。東松島市や多賀城市ではNFTによる周遊促進が、石巻市雄勝町では防潮堤アートの支援に、仙台市ではJPYCを福祉支援に導入するなど、地域資源の活用と課題解決に向けた実践が広がっている。"
-   },
-   "articles": [
+    },
     {
-     "title": "「Web3.0×宮城」周遊促進から福祉課題の解決、地域共創まで多分野に広がるWeb3.0活用の仕掛け - Iolite（アイオライト）",
-     "domain": "iolite.net",
-     "url": "https://iolite.net/en/magazine/vol23/miyagi-web3-businesssupport",
-     "published_at": "2026-11-30 10:00:00",
-     "collected_at": "2026-11-30 21:30:38"
+     "title": "x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 MCP」α版においてJPYC on Polygonによる決済機能の提供を開始 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000008_000188987/",
+     "published_at": "2026-12-03 05:10:00",
+     "collected_at": "2026-12-03 21:31:14"
     }
    ]
   },
@@ -263,8 +191,8 @@
    "event_id": "EVT-20261119-01",
    "burst_start_date": "2026-11-19",
    "first_collected_at": "2026-11-19 21:30:55",
-   "last_collected_at": "2026-11-30 05:25:05",
-   "article_count": 16,
+   "last_collected_at": "2026-12-03 21:31:14",
+   "article_count": 17,
    "tags": [
     "活用事例",
     "実証実験",
@@ -392,6 +320,148 @@
      "url": "https://plus-web3.com/media/web3_2026-11-20-11-26/",
      "published_at": "2026-11-29 20:00:00",
      "collected_at": "2026-11-30 05:25:05"
+    },
+    {
+     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 AYET決済を見据えたEC基盤の検証を開始 - ｄメニューニュース",
+     "domain": "topics.smt.docomo.ne.jp",
+     "url": "https://topics.smt.docomo.ne.jp/article/netkeizai/business/netkeizai-20668?page=2",
+     "published_at": "2026-12-03 03:14:30",
+     "collected_at": "2026-12-03 21:31:14"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261130-03",
+   "burst_start_date": "2026-11-30",
+   "first_collected_at": "2026-11-30 21:30:38",
+   "last_collected_at": "2026-12-02 19:44:07",
+   "article_count": 12,
+   "tags": [
+    "発行・資金",
+    "提携・連携",
+    "市場・統計",
+    "解説・論説"
+   ],
+   "tags_mode": "発行・資金",
+   "representative": {
+    "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
+    "domain": "jinacoin.ne.jp",
+    "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
+    "published_at": "2026-11-30 00:00:00",
+    "summary": "JPYC株式会社は、横浜銀行グループの横浜キャピタルから総額3億円の新株予約権付融資による資金調達を実施した。横浜銀行はデジタル通貨研究の一環として本融資を位置づけており、JPYCとの関係強化を通じてステーブルコインやトークン化預金などの研究を進める方針である。"
+   },
+   "articles": [
+    {
+     "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
+     "domain": "jinacoin.ne.jp",
+     "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
+     "published_at": "2026-11-30 00:00:00",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000335_000054018/",
+     "published_at": "2026-11-30 15:30:00",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 (2026年11月30日掲載) - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/pr_topics/detail/32939132/",
+     "published_at": "2026-11-30 15:30:00",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達 - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/631146",
+     "published_at": "2026-11-30 16:33:23",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
+     "published_at": "2026-11-30 16:35:19",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達（NADA NEWS） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
+     "published_at": "2026-11-30 17:01:28",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達 | NADA NEWS（ナダ・ニュース） - Howl.Link",
+     "domain": "t.co",
+     "url": "https://t.co/0OiNISmsZa",
+     "published_at": "2026-11-30 17:01:28",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜銀系VCから3億円調達 円建てステーブルコイン流通はピーク比4割減 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/87e3727d-6217-4378-af58-d66d17765fa7",
+     "published_at": "2026-11-30 17:25:41",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "日本の円建てステーブルコイン「JPYC」、横浜銀行グループのVCから190万ドルを調達 トークン供給量は45%減 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/33e155d1-e27d-4b14-b576-8190e2e3915c",
+     "published_at": "2026-11-30 21:55:23",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "【11/30話題】JPYCが横浜キャピタルから新株予約権付融資で3億円調達、バイナンスが香港株・ETF1000銘柄超を取扱へなど（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/631197",
+     "published_at": "2026-11-30 21:59:18",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC株式会社、横浜キャピタルからの新株予約権付融資で資金調達を実施し成長を加速 - ニュースメディアVOIX",
+     "domain": "voix.jp",
+     "url": "https://voix.jp/business-cards/jpyc-fundraising-yokohama-capital/",
+     "published_at": "2026-12-01 16:19:00",
+     "collected_at": "2026-12-02 19:44:07"
+    },
+    {
+     "title": "JPYCが横浜キャピタルから3億円調達 円ステーブルコイン普及目指す - PlusWeb3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1002_11656/",
+     "published_at": "2026-12-02 14:30:00",
+     "collected_at": "2026-12-02 19:44:07"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261130-02",
+   "burst_start_date": "2026-11-30",
+   "first_collected_at": "2026-11-30 21:30:38",
+   "last_collected_at": "2026-11-30 21:30:38",
+   "article_count": 1,
+   "tags": [
+    "活用事例",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "「Web3.0×宮城」周遊促進から福祉課題の解決、地域共創まで多分野に広がるWeb3.0活用の仕掛け - Iolite（アイオライト）",
+    "domain": "iolite.net",
+    "url": "https://iolite.net/en/magazine/vol23/miyagi-web3-businesssupport",
+    "published_at": "2026-11-30 10:00:00",
+    "summary": "宮城県内の複数自治体がWeb3.0技術を活用した地域活性化に取り組んでいる。東松島市や多賀城市ではNFTによる周遊促進が、石巻市雄勝町では防潮堤アートの支援に、仙台市ではJPYCを福祉支援に導入するなど、地域資源の活用と課題解決に向けた実践が広がっている。"
+   },
+   "articles": [
+    {
+     "title": "「Web3.0×宮城」周遊促進から福祉課題の解決、地域共創まで多分野に広がるWeb3.0活用の仕掛け - Iolite（アイオライト）",
+     "domain": "iolite.net",
+     "url": "https://iolite.net/en/magazine/vol23/miyagi-web3-businesssupport",
+     "published_at": "2026-11-30 10:00:00",
+     "collected_at": "2026-11-30 21:30:38"
     }
    ]
   },
