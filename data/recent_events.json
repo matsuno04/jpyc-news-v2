@@ -1,20 +1,49 @@
 {
- "generated_at": "2026-12-04 21:32:31",
+ "generated_at": "2026-12-05 05:43:17",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
   {
+   "event_id": "EVT-20261204-02",
+   "burst_start_date": "2026-12-04",
+   "first_collected_at": "2026-12-05 05:42:38",
+   "last_collected_at": "2026-12-05 05:42:38",
+   "article_count": 1,
+   "tags": [
+    "活用事例",
+    "解説・論説"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "すてぶるペイ（STBLpay）とは？XSの入金・出金方法とJPYCの仕組み【5,000円で実測】 | ぶるすな - Howl.Link",
+    "domain": "t.co",
+    "url": "https://t.co/hw5j1iu2rb",
+    "published_at": "2026-12-04 17:16:44",
+    "summary": "本記事は、JPYCを用いた決済サービス「すてぶるペイ（STBLpay）」の実装について、実際に5,000円を入金・出金した過程を画面キャプチャとともに紹介し、JPYCの発行・償還の仕組みを解説している。すてぶるペイはJPYC株式会社の発行する日本円建てステーブルコインで支払いを受け付ける決済サービスであり、振込から入金完了まで約2分、出金申請から銀行入金まで約3時間40分であることが確認された。"
+   },
+   "articles": [
+    {
+     "title": "すてぶるペイ（STBLpay）とは？XSの入金・出金方法とJPYCの仕組み【5,000円で実測】 | ぶるすな - Howl.Link",
+     "domain": "t.co",
+     "url": "https://t.co/hw5j1iu2rb",
+     "published_at": "2026-12-04 17:16:44",
+     "collected_at": "2026-12-05 05:42:38"
+    }
+   ]
+  },
+  {
    "event_id": "EVT-20261204-01",
    "burst_start_date": "2026-12-04",
    "first_collected_at": "2026-12-04 21:31:12",
-   "last_collected_at": "2026-12-04 21:31:12",
-   "article_count": 6,
+   "last_collected_at": "2026-12-05 05:42:38",
+   "article_count": 7,
    "tags": [
-    "発行・資金",
     "制度・規制",
-    "取扱い・対応"
+    "発行・資金",
+    "取扱い・対応",
+    "活用事例"
    ],
-   "tags_mode": "発行・資金",
+   "tags_mode": "制度・規制",
    "representative": {
     "title": "JPYC、償還上限を1日の合計100万円から1回100万円に変更 - JinaCoin",
     "domain": "jinacoin.ne.jp",
@@ -64,6 +93,13 @@
      "url": "https://news.yahoo.co.jp/articles/33a2916408dae89dddecba53c119e5f0214d3fa3",
      "published_at": "2026-12-04 13:36:43",
      "collected_at": "2026-12-04 21:31:12"
+    },
+    {
+     "title": "JPYC、償還上限を1回100万円に緩和 利便性向上へ - Dosya Haber",
+     "domain": "dosyahaber.com",
+     "url": "https://dosyahaber.com/post/jpyc1100-07ce6d8d-17537384592430",
+     "published_at": "2026-12-04 19:48:00",
+     "collected_at": "2026-12-05 05:42:38"
     }
    ]
   },
