@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 21:32:09",
+ "generated_at": "2026-12-06 05:21:31",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,8 +7,8 @@
    "event_id": "EVT-20261204-01",
    "burst_start_date": "2026-12-04",
    "first_collected_at": "2026-12-04 21:31:12",
-   "last_collected_at": "2026-12-05 21:31:27",
-   "article_count": 8,
+   "last_collected_at": "2026-12-06 05:21:09",
+   "article_count": 9,
    "tags": [
     "制度・規制",
     "発行・資金",
@@ -53,6 +53,13 @@
      "collected_at": "2026-12-04 21:31:12"
     },
     {
+     "title": "JPYC EXアップデートのお知らせ - 償還ルールの変更 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000336.000054018.html",
+     "published_at": "2026-12-04 12:30:37",
+     "collected_at": "2026-12-06 05:21:09"
+    },
+    {
      "title": "JPYC、償還上限を1日100万円から1回100万円に引き上げ - CoinPost",
      "domain": "coinpost.jp",
      "url": "https://coinpost.jp/?p=750712",
@@ -86,11 +93,12 @@
    "event_id": "EVT-20261201-01",
    "burst_start_date": "2026-12-01",
    "first_collected_at": "2026-12-01 21:31:12",
-   "last_collected_at": "2026-12-05 21:31:27",
-   "article_count": 5,
+   "last_collected_at": "2026-12-06 05:21:09",
+   "article_count": 6,
    "tags": [
     "取扱い・対応",
-    "活用事例"
+    "活用事例",
+    "解説・論説"
    ],
    "tags_mode": "取扱い・対応",
    "representative": {
@@ -135,6 +143,13 @@
      "url": "https://plus-web3.com/media/latestnews_1000_11694/",
      "published_at": "2026-12-04 15:00:00",
      "collected_at": "2026-12-05 21:31:27"
+    },
+    {
+     "title": "ステーブルコインは実際の支払いにどう使われる？暗号資産の損益計算サービスが導入した新機能とは - DXマガジン",
+     "domain": "dxmagazine.jp",
+     "url": "https://dxmagazine.jp/news/9457351/",
+     "published_at": "2026-12-06 01:59:17",
+     "collected_at": "2026-12-06 05:21:09"
     }
    ]
   },
