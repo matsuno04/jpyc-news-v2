@@ -1,8 +1,357 @@
 {
- "generated_at": "2026-12-06 05:21:31",
+ "generated_at": "2026-12-07 05:23:12",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261201-01",
+   "burst_start_date": "2026-12-01",
+   "first_collected_at": "2026-12-01 21:31:12",
+   "last_collected_at": "2026-12-07 05:22:18",
+   "article_count": 7,
+   "tags": [
+    "取扱い・対応",
+    "活用事例",
+    "解説・論説"
+   ],
+   "tags_mode": "取扱い・対応",
+   "representative": {
+    "title": "損益計算クリプタクト「USDC・JPYC決済」導入｜x402でガス代不要に - BitTimes",
+    "domain": "bittimes.net",
+    "url": "https://bittimes.net/news/233943.html",
+    "published_at": "2026-12-01 09:34:10",
+    "summary": "株式会社pafinは、暗号資産の自動損益計算サービス「クリプタクト」の有料プランにUSDC・JPYCのステーブルコイン決済を自社開発で導入したと発表しました。Coinbaseの決済プロトコル「x402」を採用することで、ユーザーはガス代を負担することなくPolygon上でステーブルコインによる支払いが可能になります。"
+   },
+   "articles": [
+    {
+     "title": "損益計算クリプタクト「USDC・JPYC決済」導入｜x402でガス代不要に - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/233943.html",
+     "published_at": "2026-12-01 09:34:10",
+     "collected_at": "2026-12-02 19:44:07"
+    },
+    {
+     "title": "クリプタクト、ステーブルコイン決済を自社開発・導入 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000104.000031324.html",
+     "published_at": "2026-12-01 10:02:14",
+     "collected_at": "2026-12-07 05:22:18"
+    },
+    {
+     "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入。ガス代負担なし（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/75116f3fa9ed900da9a685a0b79a5791f2bac1e2",
+     "published_at": "2026-12-01 14:10:20",
+     "collected_at": "2026-12-01 21:31:12"
+    },
+    {
+     "title": "クリプタクト、ステーブルコイン決済を独自開発し有料プランに導入開始 - ニュースメディアVOIX",
+     "domain": "voix.jp",
+     "url": "https://voix.jp/credit-cards/cryptact-stablecoin-payment-launch/",
+     "published_at": "2026-12-01 16:28:05",
+     "collected_at": "2026-12-03 21:31:14"
+    },
+    {
+     "title": "クリプタクト、ステーブルコイン決済を自社開発・導入 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000104_000031324/",
+     "published_at": "2026-12-03 03:10:00",
+     "collected_at": "2026-12-03 21:31:14"
+    },
+    {
+     "title": "クリプタクトがステーブルコイン決済導入 有料プラン購入に対応 - PlusWeb3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1000_11694/",
+     "published_at": "2026-12-04 15:00:00",
+     "collected_at": "2026-12-05 21:31:27"
+    },
+    {
+     "title": "ステーブルコインは実際の支払いにどう使われる？暗号資産の損益計算サービスが導入した新機能とは - DXマガジン",
+     "domain": "dxmagazine.jp",
+     "url": "https://dxmagazine.jp/news/9457351/",
+     "published_at": "2026-12-06 01:59:17",
+     "collected_at": "2026-12-06 05:21:09"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261130-03",
+   "burst_start_date": "2026-11-30",
+   "first_collected_at": "2026-11-30 21:30:38",
+   "last_collected_at": "2026-12-07 05:22:18",
+   "article_count": 15,
+   "tags": [
+    "発行・資金",
+    "提携・連携",
+    "市場・統計",
+    "解説・論説"
+   ],
+   "tags_mode": "発行・資金",
+   "representative": {
+    "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
+    "domain": "jinacoin.ne.jp",
+    "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
+    "published_at": "2026-11-30 00:00:00",
+    "summary": "JPYC株式会社は、横浜銀行グループの横浜キャピタルから総額3億円の新株予約権付融資による資金調達を実施した。横浜銀行はデジタル通貨研究の一環として本融資を位置づけており、JPYCとの関係強化を通じてステーブルコインやトークン化預金などの研究を進める方針である。"
+   },
+   "articles": [
+    {
+     "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
+     "domain": "jinacoin.ne.jp",
+     "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
+     "published_at": "2026-11-30 00:00:00",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000335_000054018/",
+     "published_at": "2026-11-30 15:30:00",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 (2026年11月30日掲載) - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/pr_topics/detail/32939132/",
+     "published_at": "2026-11-30 15:30:00",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 | JPYC株式会社のプレスリリース - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000335.000054018.html",
+     "published_at": "2026-11-30 15:30:02",
+     "collected_at": "2026-12-07 05:22:18"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達 - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/631146",
+     "published_at": "2026-11-30 16:33:23",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
+     "published_at": "2026-11-30 16:35:19",
+     "collected_at": "2026-11-30 21:30:38"
+    },
+    {
+     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達（NADA NEWS） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
+     "published_at": "2026-11-30 17:01:28",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達 | NADA NEWS（ナダ・ニュース） - Howl.Link",
+     "domain": "t.co",
+     "url": "https://t.co/0OiNISmsZa",
+     "published_at": "2026-11-30 17:01:28",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC、横浜銀系VCから3億円調達 円建てステーブルコイン流通はピーク比4割減 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/87e3727d-6217-4378-af58-d66d17765fa7",
+     "published_at": "2026-11-30 17:25:41",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "日本の円建てステーブルコイン「JPYC」、横浜銀行グループのVCから190万ドルを調達 トークン供給量は45%減 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/33e155d1-e27d-4b14-b576-8190e2e3915c",
+     "published_at": "2026-11-30 21:55:23",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "【11/30話題】JPYCが横浜キャピタルから新株予約権付融資で3億円調達、バイナンスが香港株・ETF1000銘柄超を取扱へなど（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/631197",
+     "published_at": "2026-11-30 21:59:18",
+     "collected_at": "2026-12-01 10:49:46"
+    },
+    {
+     "title": "JPYC株式会社、横浜キャピタルからの新株予約権付融資で資金調達を実施し成長を加速 - ニュースメディアVOIX",
+     "domain": "voix.jp",
+     "url": "https://voix.jp/business-cards/jpyc-fundraising-yokohama-capital/",
+     "published_at": "2026-12-01 16:19:00",
+     "collected_at": "2026-12-02 19:44:07"
+    },
+    {
+     "title": "JPYCが横浜キャピタルから3億円調達 円ステーブルコイン普及目指す - PlusWeb3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1002_11656/",
+     "published_at": "2026-12-02 14:30:00",
+     "collected_at": "2026-12-02 19:44:07"
+    },
+    {
+     "title": "日本円ステーブルコインのJPYC、横浜キャピタルから3億円の新株予約権付融資 - BRIDGE（ブリッジ）",
+     "domain": "thebridge.jp",
+     "url": "https://thebridge.jp/2026/12/jpyc-yokohama-capital-loan",
+     "published_at": "2026-12-03 11:14:09",
+     "collected_at": "2026-12-04 21:31:12"
+    },
+    {
+     "title": "Web3最新ニュースまとめ｜SBI Solana Globalがオンチェーン金融事業を始動、JPYCが3億円調達、暗号資産レンディングの法人利用拡大【2026/11/27-12/3】 - Plus Web3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/web3_2026-11-27-12-3/",
+     "published_at": "2026-12-06 19:00:00",
+     "collected_at": "2026-12-07 05:22:18"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261119-01",
+   "burst_start_date": "2026-11-19",
+   "first_collected_at": "2026-11-19 21:30:55",
+   "last_collected_at": "2026-12-07 05:22:18",
+   "article_count": 18,
+   "tags": [
+    "活用事例",
+    "実証実験",
+    "取扱い・対応",
+    "提携・連携",
+    "市場・統計"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 - PR TIMES",
+    "domain": "prtimes.jp",
+    "url": "https://prtimes.jp/main/html/rd/p/000000081.000166086.html",
+    "published_at": "2026-11-19 15:00:01",
+    "summary": "日本直販株式会社は、自社ECサイトにJPYCによるトークン決済機能を導入しました。本取り組みは、同社が発行予定のエンターテインメント領域トークン「AYET」の将来的な決済活用を見据えた基盤構築の一環であり、MetaMaskを通じたPolygonネットワーク上でのJPYC決済の仕組みを実装しています。"
+   },
+   "articles": [
+    {
+     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000081.000166086.html",
+     "published_at": "2026-11-19 15:00:01",
+     "collected_at": "2026-11-19 21:30:55"
+    },
+    {
+     "title": "日本直販、通販サイトで円建てJPYC決済を試験導入(NADA NEWS) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/708a142db260ca9a65bf7e1fc4feb9995eb88ae8",
+     "published_at": "2026-11-19 19:07:25",
+     "collected_at": "2026-11-20 05:28:06"
+    },
+    {
+     "title": "日本直販、通販サイトで円建てJPYC決済を試験導入 (NADA NEWS) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/708a142db260ca9a65bf7e1fc4feb9995eb88ae8",
+     "published_at": "2026-11-19 19:07:25",
+     "collected_at": "2026-11-20 05:28:06"
+    },
+    {
+     "title": "日本直販がJPYCを利用した新しいトークン決済をECサイトに導入し、未来の決済体験を実現 - ニュースメディアVOIX",
+     "domain": "voix.jp",
+     "url": "https://voix.jp/money/card/34589/",
+     "published_at": "2026-11-19 19:56:00",
+     "collected_at": "2026-11-20 21:31:00"
+    },
+    {
+     "title": "日本直販がJPYCを利用した新しいトークン決済をECサイトに導入し、未来の決済体験を実現 - ニュースメディアVOIX",
+     "domain": "voix.jp",
+     "url": "https://voix.jp/money/cryptocurrency/34589/",
+     "published_at": "2026-11-19 19:56:00",
+     "collected_at": "2026-11-20 05:28:06"
+    },
+    {
+     "title": "日本直販、ECサイトでJPYC決済開始「AYET実用化」へ布石 - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/233178.html",
+     "published_at": "2026-11-20 01:35:28",
+     "collected_at": "2026-11-20 21:31:00"
+    },
+    {
+     "title": "通販会社『日本直販』、自社ECにJPYC決済を試験導入 - CoinPost",
+     "domain": "coinpost.jp",
+     "url": "https://coinpost.jp/?p=748901",
+     "published_at": "2026-11-20 13:10:46",
+     "collected_at": "2026-11-21 05:01:56"
+    },
+    {
+     "title": "通販会社『日本直販』、自社ECにJPYC決済を試験導入(CoinPost) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/592a179a3cef7bc38f80fc6a93b0704382744355",
+     "published_at": "2026-11-20 13:10:46",
+     "collected_at": "2026-11-23 04:29:18"
+    },
+    {
+     "title": "日本直販、通販サイトでステーブルコイン決済を試験導入。ポリゴン上の「JPYC」に対応 - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/628634",
+     "published_at": "2026-11-20 15:04:32",
+     "collected_at": "2026-11-30 05:25:05"
+    },
+    {
+     "title": "日本直販、通販サイトでステーブルコイン決済を試験導入。ポリゴン上の「JPYC」に対応（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/d6153f66e86266a9419dccd63c648393ed4c8f87",
+     "published_at": "2026-11-20 15:05:50",
+     "collected_at": "2026-11-20 21:31:00"
+    },
+    {
+     "title": "【11/20話題】アンソロピック上場の日本需要は1.5兆円超か、MUFGとプログマがトークン化投信で振替制度の活用案、日本直販が通販サイトでJPYC決済試験導入など（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/628734",
+     "published_at": "2026-11-20 19:59:28",
+     "collected_at": "2026-11-30 05:25:05"
+    },
+    {
+     "title": "通販会社『日本直販』、自社ECにJPYC決済を試験導入 - Iolite（アイオライト）",
+     "domain": "iolite.net",
+     "url": "https://iolite.net/news/coinpost-748901",
+     "published_at": "2026-11-20 22:12:00",
+     "collected_at": "2026-11-21 05:01:56"
+    },
+    {
+     "title": "日本直販、JPYCでトークン決済導入 AYET決済へ基盤整備 - PlusWeb3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1000_11544/",
+     "published_at": "2026-11-24 15:01:07",
+     "collected_at": "2026-11-24 21:30:52"
+    },
+    {
+     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 AYET決済を見据えたEC基盤の検証を開始（日本ネット経済新聞） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/d2ab9e628a1c97091787a1c2e98d90bc33cc820b",
+     "published_at": "2026-11-24 15:40:00",
+     "collected_at": "2026-11-24 21:30:52"
+    },
+    {
+     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 AYET決済を見据えたEC基盤の検証を開始 - ｄメニューニュース",
+     "domain": "topics.smt.docomo.ne.jp",
+     "url": "https://topics.smt.docomo.ne.jp/amp/article/netkeizai/business/netkeizai-20668",
+     "published_at": "2026-11-24 15:40:00",
+     "collected_at": "2026-11-24 21:30:52"
+    },
+    {
+     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 AYET決済を見据えたEC基盤の検証を開始 - ｄメニューニュース",
+     "domain": "topics.smt.docomo.ne.jp",
+     "url": "https://topics.smt.docomo.ne.jp/article/netkeizai/business/netkeizai-20668",
+     "published_at": "2026-11-24 15:40:00",
+     "collected_at": "2026-12-07 05:22:18"
+    },
+    {
+     "title": "Web3最新ニュースまとめ｜ibet for Finでデジタル社債発行へ、OP Stackとプライバシー保護基盤の連携検討、JPYC決済を試験導入【2026/11/20-11/26】 - PlusWeb3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/web3_2026-11-20-11-26/",
+     "published_at": "2026-11-29 20:00:00",
+     "collected_at": "2026-11-30 05:25:05"
+    },
+    {
+     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 AYET決済を見据えたEC基盤の検証を開始 - ｄメニューニュース",
+     "domain": "topics.smt.docomo.ne.jp",
+     "url": "https://topics.smt.docomo.ne.jp/article/netkeizai/business/netkeizai-20668?page=2",
+     "published_at": "2026-12-03 03:14:30",
+     "collected_at": "2026-12-03 21:31:14"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261204-01",
    "burst_start_date": "2026-12-04",
@@ -90,70 +439,6 @@
    ]
   },
   {
-   "event_id": "EVT-20261201-01",
-   "burst_start_date": "2026-12-01",
-   "first_collected_at": "2026-12-01 21:31:12",
-   "last_collected_at": "2026-12-06 05:21:09",
-   "article_count": 6,
-   "tags": [
-    "取扱い・対応",
-    "活用事例",
-    "解説・論説"
-   ],
-   "tags_mode": "取扱い・対応",
-   "representative": {
-    "title": "損益計算クリプタクト「USDC・JPYC決済」導入｜x402でガス代不要に - BitTimes",
-    "domain": "bittimes.net",
-    "url": "https://bittimes.net/news/233943.html",
-    "published_at": "2026-12-01 09:34:10",
-    "summary": "株式会社pafinは、暗号資産の自動損益計算サービス「クリプタクト」の有料プランにUSDC・JPYCのステーブルコイン決済を自社開発で導入したと発表しました。Coinbaseの決済プロトコル「x402」を採用することで、ユーザーはガス代を負担することなくPolygon上でステーブルコインによる支払いが可能になります。"
-   },
-   "articles": [
-    {
-     "title": "損益計算クリプタクト「USDC・JPYC決済」導入｜x402でガス代不要に - BitTimes",
-     "domain": "bittimes.net",
-     "url": "https://bittimes.net/news/233943.html",
-     "published_at": "2026-12-01 09:34:10",
-     "collected_at": "2026-12-02 19:44:07"
-    },
-    {
-     "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入。ガス代負担なし（あたらしい経済） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/75116f3fa9ed900da9a685a0b79a5791f2bac1e2",
-     "published_at": "2026-12-01 14:10:20",
-     "collected_at": "2026-12-01 21:31:12"
-    },
-    {
-     "title": "クリプタクト、ステーブルコイン決済を独自開発し有料プランに導入開始 - ニュースメディアVOIX",
-     "domain": "voix.jp",
-     "url": "https://voix.jp/credit-cards/cryptact-stablecoin-payment-launch/",
-     "published_at": "2026-12-01 16:28:05",
-     "collected_at": "2026-12-03 21:31:14"
-    },
-    {
-     "title": "クリプタクト、ステーブルコイン決済を自社開発・導入 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/prtimes_000000104_000031324/",
-     "published_at": "2026-12-03 03:10:00",
-     "collected_at": "2026-12-03 21:31:14"
-    },
-    {
-     "title": "クリプタクトがステーブルコイン決済導入 有料プラン購入に対応 - PlusWeb3",
-     "domain": "plus-web3.com",
-     "url": "https://plus-web3.com/media/latestnews_1000_11694/",
-     "published_at": "2026-12-04 15:00:00",
-     "collected_at": "2026-12-05 21:31:27"
-    },
-    {
-     "title": "ステーブルコインは実際の支払いにどう使われる？暗号資産の損益計算サービスが導入した新機能とは - DXマガジン",
-     "domain": "dxmagazine.jp",
-     "url": "https://dxmagazine.jp/news/9457351/",
-     "published_at": "2026-12-06 01:59:17",
-     "collected_at": "2026-12-06 05:21:09"
-    }
-   ]
-  },
-  {
    "event_id": "EVT-20261204-02",
    "burst_start_date": "2026-12-04",
    "first_collected_at": "2026-12-05 05:42:38",
@@ -178,120 +463,6 @@
      "url": "https://t.co/hw5j1iu2rb",
      "published_at": "2026-12-04 17:16:44",
      "collected_at": "2026-12-05 05:42:38"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261130-03",
-   "burst_start_date": "2026-11-30",
-   "first_collected_at": "2026-11-30 21:30:38",
-   "last_collected_at": "2026-12-04 21:31:12",
-   "article_count": 13,
-   "tags": [
-    "発行・資金",
-    "提携・連携",
-    "市場・統計",
-    "解説・論説"
-   ],
-   "tags_mode": "発行・資金",
-   "representative": {
-    "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
-    "domain": "jinacoin.ne.jp",
-    "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
-    "published_at": "2026-11-30 00:00:00",
-    "summary": "JPYC株式会社は、横浜銀行グループの横浜キャピタルから総額3億円の新株予約権付融資による資金調達を実施した。横浜銀行はデジタル通貨研究の一環として本融資を位置づけており、JPYCとの関係強化を通じてステーブルコインやトークン化預金などの研究を進める方針である。"
-   },
-   "articles": [
-    {
-     "title": "JPYC、横浜銀行系VCから3億円調達──4月に続く追加資金調達 - JinaCoin",
-     "domain": "jinacoin.ne.jp",
-     "url": "https://jinacoin.ne.jp/jpyc-yokohama-capital-20261130/",
-     "published_at": "2026-11-30 00:00:00",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/prtimes_000000335_000054018/",
-     "published_at": "2026-11-30 15:30:00",
-     "collected_at": "2026-11-30 21:30:38"
-    },
-    {
-     "title": "JPYC、横浜キャピタルから3億円の新株予約権付融資による資金調達を実施 (2026年11月30日掲載) - ライブドアニュース",
-     "domain": "news.livedoor.com",
-     "url": "https://news.livedoor.com/pr_topics/detail/32939132/",
-     "published_at": "2026-11-30 15:30:00",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達 - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/631146",
-     "published_at": "2026-11-30 16:33:23",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC、横浜キャピタルから新株予約権付融資で3億円調達（あたらしい経済） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/34ac347482bb3b82f5f7cac6f948ffd749acd7ae",
-     "published_at": "2026-11-30 16:35:19",
-     "collected_at": "2026-11-30 21:30:38"
-    },
-    {
-     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達（NADA NEWS） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/c17b081e27ee740a319b16675056afe4172f6d15",
-     "published_at": "2026-11-30 17:01:28",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "流通量25億割れのJPYC、横浜銀行系から3億円を調達 | NADA NEWS（ナダ・ニュース） - Howl.Link",
-     "domain": "t.co",
-     "url": "https://t.co/0OiNISmsZa",
-     "published_at": "2026-11-30 17:01:28",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC、横浜銀系VCから3億円調達 円建てステーブルコイン流通はピーク比4割減 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/87e3727d-6217-4378-af58-d66d17765fa7",
-     "published_at": "2026-11-30 17:25:41",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "日本の円建てステーブルコイン「JPYC」、横浜銀行グループのVCから190万ドルを調達 トークン供給量は45%減 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/33e155d1-e27d-4b14-b576-8190e2e3915c",
-     "published_at": "2026-11-30 21:55:23",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "【11/30話題】JPYCが横浜キャピタルから新株予約権付融資で3億円調達、バイナンスが香港株・ETF1000銘柄超を取扱へなど（音声ニュース） - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/631197",
-     "published_at": "2026-11-30 21:59:18",
-     "collected_at": "2026-12-01 10:49:46"
-    },
-    {
-     "title": "JPYC株式会社、横浜キャピタルからの新株予約権付融資で資金調達を実施し成長を加速 - ニュースメディアVOIX",
-     "domain": "voix.jp",
-     "url": "https://voix.jp/business-cards/jpyc-fundraising-yokohama-capital/",
-     "published_at": "2026-12-01 16:19:00",
-     "collected_at": "2026-12-02 19:44:07"
-    },
-    {
-     "title": "JPYCが横浜キャピタルから3億円調達 円ステーブルコイン普及目指す - PlusWeb3",
-     "domain": "plus-web3.com",
-     "url": "https://plus-web3.com/media/latestnews_1002_11656/",
-     "published_at": "2026-12-02 14:30:00",
-     "collected_at": "2026-12-02 19:44:07"
-    },
-    {
-     "title": "日本円ステーブルコインのJPYC、横浜キャピタルから3億円の新株予約権付融資 - BRIDGE（ブリッジ）",
-     "domain": "thebridge.jp",
-     "url": "https://thebridge.jp/2026/12/jpyc-yokohama-capital-loan",
-     "published_at": "2026-12-03 11:14:09",
-     "collected_at": "2026-12-04 21:31:12"
     }
    ]
   },
@@ -426,149 +597,6 @@
      "domain": "news.infoseek.co.jp",
      "url": "https://news.infoseek.co.jp/article/prtimes_000000008_000188987/",
      "published_at": "2026-12-03 05:10:00",
-     "collected_at": "2026-12-03 21:31:14"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261119-01",
-   "burst_start_date": "2026-11-19",
-   "first_collected_at": "2026-11-19 21:30:55",
-   "last_collected_at": "2026-12-03 21:31:14",
-   "article_count": 17,
-   "tags": [
-    "活用事例",
-    "実証実験",
-    "取扱い・対応",
-    "提携・連携",
-    "市場・統計"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 - PR TIMES",
-    "domain": "prtimes.jp",
-    "url": "https://prtimes.jp/main/html/rd/p/000000081.000166086.html",
-    "published_at": "2026-11-19 15:00:01",
-    "summary": "日本直販株式会社は、自社ECサイトにJPYCによるトークン決済機能を導入しました。本取り組みは、同社が発行予定のエンターテインメント領域トークン「AYET」の将来的な決済活用を見据えた基盤構築の一環であり、MetaMaskを通じたPolygonネットワーク上でのJPYC決済の仕組みを実装しています。"
-   },
-   "articles": [
-    {
-     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 - PR TIMES",
-     "domain": "prtimes.jp",
-     "url": "https://prtimes.jp/main/html/rd/p/000000081.000166086.html",
-     "published_at": "2026-11-19 15:00:01",
-     "collected_at": "2026-11-19 21:30:55"
-    },
-    {
-     "title": "日本直販、通販サイトで円建てJPYC決済を試験導入(NADA NEWS) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/708a142db260ca9a65bf7e1fc4feb9995eb88ae8",
-     "published_at": "2026-11-19 19:07:25",
-     "collected_at": "2026-11-20 05:28:06"
-    },
-    {
-     "title": "日本直販、通販サイトで円建てJPYC決済を試験導入 (NADA NEWS) - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/708a142db260ca9a65bf7e1fc4feb9995eb88ae8",
-     "published_at": "2026-11-19 19:07:25",
-     "collected_at": "2026-11-20 05:28:06"
-    },
-    {
-     "title": "日本直販がJPYCを利用した新しいトークン決済をECサイトに導入し、未来の決済体験を実現 - ニュースメディアVOIX",
-     "domain": "voix.jp",
-     "url": "https://voix.jp/money/card/34589/",
-     "published_at": "2026-11-19 19:56:00",
-     "collected_at": "2026-11-20 21:31:00"
-    },
-    {
-     "title": "日本直販がJPYCを利用した新しいトークン決済をECサイトに導入し、未来の決済体験を実現 - ニュースメディアVOIX",
-     "domain": "voix.jp",
-     "url": "https://voix.jp/money/cryptocurrency/34589/",
-     "published_at": "2026-11-19 19:56:00",
-     "collected_at": "2026-11-20 05:28:06"
-    },
-    {
-     "title": "日本直販、ECサイトでJPYC決済開始「AYET実用化」へ布石 - BitTimes",
-     "domain": "bittimes.net",
-     "url": "https://bittimes.net/news/233178.html",
-     "published_at": "2026-11-20 01:35:28",
-     "collected_at": "2026-11-20 21:31:00"
-    },
-    {
-     "title": "通販会社『日本直販』、自社ECにJPYC決済を試験導入 - CoinPost",
-     "domain": "coinpost.jp",
-     "url": "https://coinpost.jp/?p=748901",
-     "published_at": "2026-11-20 13:10:46",
-     "collected_at": "2026-11-21 05:01:56"
-    },
-    {
-     "title": "通販会社『日本直販』、自社ECにJPYC決済を試験導入(CoinPost) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/592a179a3cef7bc38f80fc6a93b0704382744355",
-     "published_at": "2026-11-20 13:10:46",
-     "collected_at": "2026-11-23 04:29:18"
-    },
-    {
-     "title": "日本直販、通販サイトでステーブルコイン決済を試験導入。ポリゴン上の「JPYC」に対応 - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/628634",
-     "published_at": "2026-11-20 15:04:32",
-     "collected_at": "2026-11-30 05:25:05"
-    },
-    {
-     "title": "日本直販、通販サイトでステーブルコイン決済を試験導入。ポリゴン上の「JPYC」に対応（あたらしい経済） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/d6153f66e86266a9419dccd63c648393ed4c8f87",
-     "published_at": "2026-11-20 15:05:50",
-     "collected_at": "2026-11-20 21:31:00"
-    },
-    {
-     "title": "【11/20話題】アンソロピック上場の日本需要は1.5兆円超か、MUFGとプログマがトークン化投信で振替制度の活用案、日本直販が通販サイトでJPYC決済試験導入など（音声ニュース） - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/628734",
-     "published_at": "2026-11-20 19:59:28",
-     "collected_at": "2026-11-30 05:25:05"
-    },
-    {
-     "title": "通販会社『日本直販』、自社ECにJPYC決済を試験導入 - Iolite（アイオライト）",
-     "domain": "iolite.net",
-     "url": "https://iolite.net/news/coinpost-748901",
-     "published_at": "2026-11-20 22:12:00",
-     "collected_at": "2026-11-21 05:01:56"
-    },
-    {
-     "title": "日本直販、JPYCでトークン決済導入 AYET決済へ基盤整備 - PlusWeb3",
-     "domain": "plus-web3.com",
-     "url": "https://plus-web3.com/media/latestnews_1000_11544/",
-     "published_at": "2026-11-24 15:01:07",
-     "collected_at": "2026-11-24 21:30:52"
-    },
-    {
-     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 AYET決済を見据えたEC基盤の検証を開始（日本ネット経済新聞） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/d2ab9e628a1c97091787a1c2e98d90bc33cc820b",
-     "published_at": "2026-11-24 15:40:00",
-     "collected_at": "2026-11-24 21:30:52"
-    },
-    {
-     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 AYET決済を見据えたEC基盤の検証を開始 - ｄメニューニュース",
-     "domain": "topics.smt.docomo.ne.jp",
-     "url": "https://topics.smt.docomo.ne.jp/amp/article/netkeizai/business/netkeizai-20668",
-     "published_at": "2026-11-24 15:40:00",
-     "collected_at": "2026-11-24 21:30:52"
-    },
-    {
-     "title": "Web3最新ニュースまとめ｜ibet for Finでデジタル社債発行へ、OP Stackとプライバシー保護基盤の連携検討、JPYC決済を試験導入【2026/11/20-11/26】 - PlusWeb3",
-     "domain": "plus-web3.com",
-     "url": "https://plus-web3.com/media/web3_2026-11-20-11-26/",
-     "published_at": "2026-11-29 20:00:00",
-     "collected_at": "2026-11-30 05:25:05"
-    },
-    {
-     "title": "日本直販、ステーブルコイン「JPYC」によるトークン決済を導入 AYET決済を見据えたEC基盤の検証を開始 - ｄメニューニュース",
-     "domain": "topics.smt.docomo.ne.jp",
-     "url": "https://topics.smt.docomo.ne.jp/article/netkeizai/business/netkeizai-20668?page=2",
-     "published_at": "2026-12-03 03:14:30",
      "collected_at": "2026-12-03 21:31:14"
     }
    ]
