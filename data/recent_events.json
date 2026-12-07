@@ -1,8 +1,78 @@
 {
- "generated_at": "2026-12-07 05:23:12",
+ "generated_at": "2026-12-07 21:31:28",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261207-02",
+   "burst_start_date": "2026-12-07",
+   "first_collected_at": "2026-12-07 21:30:45",
+   "last_collected_at": "2026-12-07 21:30:45",
+   "article_count": 1,
+   "tags": [
+    "解説・論説",
+    "競合・市場環境"
+   ],
+   "tags_mode": "解説・論説",
+   "representative": {
+    "title": "JPYCは群馬銀行の脅威となるか：預金流出より怖い「銀行口座の形骸化」 - アゴラ 言論プラットフォーム",
+    "domain": "agora-web.jp",
+    "url": "https://agora-web.jp/archives/261205165251.html",
+    "published_at": "2026-12-07 06:20:51",
+    "summary": "JPYCを含むステーブルコインとデジタルウォレットの普及により、地方銀行が直面する課題は預金流出だけでなく「銀行口座の形骸化」であると指摘する論説記事。顧客が銀行口座を保有したまま日常的な決済・送金が銀行の外で完結する場合、銀行は決済手数料収入や取引データ、顧客接点を失いかねず、群馬銀行にとってはステーバルコイン利用企業との連携戦略が経営課題となる可能性を論じている。"
+   },
+   "articles": [
+    {
+     "title": "JPYCは群馬銀行の脅威となるか：預金流出より怖い「銀行口座の形骸化」 - アゴラ 言論プラットフォーム",
+     "domain": "agora-web.jp",
+     "url": "https://agora-web.jp/archives/261205165251.html",
+     "published_at": "2026-12-07 06:20:51",
+     "collected_at": "2026-12-07 21:30:45"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261207-01",
+   "burst_start_date": "2026-12-07",
+   "first_collected_at": "2026-12-07 21:30:45",
+   "last_collected_at": "2026-12-07 21:30:45",
+   "article_count": 3,
+   "tags": [
+    "活用事例",
+    "取扱い・対応"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "暗号屋、JPYC決済「すてぶるペイ」始動｜売上の即時受け取りを実現 - BitTimes",
+    "domain": "bittimes.net",
+    "url": "https://bittimes.net/news/234566.html",
+    "published_at": "2026-12-07 05:04:15",
+    "summary": "合同会社暗号屋は2026年12月7日、JPYC決済サービス「すてぶるペイ」を正式リリースし、加盟店募集を開始した。購入者が銀行振込で支払い、加盟店が売上をJPYCで即時受け取る仕組みで、初期・月額費用無料、決済手数料は一律5%である。セルフカストディ型を採用し、ウォレット事前準備やガス代の事前負担が不要となっている。"
+   },
+   "articles": [
+    {
+     "title": "暗号屋、JPYC決済「すてぶるペイ」始動｜売上の即時受け取りを実現 - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/234566.html",
+     "published_at": "2026-12-07 05:04:15",
+     "collected_at": "2026-12-07 21:30:45"
+    },
+    {
+     "title": "暗号屋、銀行振込で使えるステーブルコイン決済「すてぶるペイ（STBLpay）」を正式リリース、加盟店募集を開始 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000053.000062107.html",
+     "published_at": "2026-12-07 09:08:48",
+     "collected_at": "2026-12-07 21:30:45"
+    },
+    {
+     "title": "暗号屋、ステーブルコイン決済サービスの本番公開と加盟店募集を開始 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1539857/",
+     "published_at": "2026-12-07 15:10:48",
+     "collected_at": "2026-12-07 21:30:45"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261201-01",
    "burst_start_date": "2026-12-01",
@@ -1616,41 +1686,6 @@
      "url": "https://cryptodnes.bg/jp/jpyc-yen-stablecoin-misses-year-one-target/",
      "published_at": "2026-10-29 10:20:34",
      "collected_at": "2026-10-29 21:31:38"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261106-01",
-   "burst_start_date": "2026-11-06",
-   "first_collected_at": "2026-11-06 21:31:07",
-   "last_collected_at": "2026-11-07 21:31:02",
-   "article_count": 2,
-   "tags": [
-    "解説・論説",
-    "市場・統計"
-   ],
-   "tags_mode": "解説・論説",
-   "representative": {
-    "title": "暗号資産を守るには何が必要か──BCCCとCertiKの勉強会から、JPYC・DeFiの安全な使い方を考える【エックスウィン】 - Yahoo!ニュース",
-    "domain": "news.yahoo.co.jp",
-    "url": "https://news.yahoo.co.jp/articles/d9eedab476b321ea4619c4455bb514392c6dcc45",
-    "published_at": "2026-11-06 06:14:04",
-    "summary": "ブロックチェーン推進協会（BCCC）がCertiKを招き、Web3セキュリティに関する勉強会を開催した。JPYCやDeFiサービスの安全な使い方を考える上で、秘密鍵管理に加えて承認内容の確認が重要であること、また事業者には複数層の防御対策と説明責任が求められることが解説されている。"
-   },
-   "articles": [
-    {
-     "title": "暗号資産を守るには何が必要か──BCCCとCertiKの勉強会から、JPYC・DeFiの安全な使い方を考える【エックスウィン】 - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/d9eedab476b321ea4619c4455bb514392c6dcc45",
-     "published_at": "2026-11-06 06:14:04",
-     "collected_at": "2026-11-06 21:31:07"
-    },
-    {
-     "title": "JPYCデイリー 11/6（金）：BCCC×CertiKの勉強会から考える、JPYC・DeFiの安全な使い方 エックスウィンがレポート - Howl.Link",
-     "domain": "t.co",
-     "url": "https://t.co/4SLntF5bVD",
-     "published_at": "2026-11-07 05:57:54",
-     "collected_at": "2026-11-07 21:31:02"
     }
    ]
   }
