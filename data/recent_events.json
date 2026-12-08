@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-07 21:31:28",
+ "generated_at": "2026-12-09 08:29:28",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
   {
-   "event_id": "EVT-20261207-02",
-   "burst_start_date": "2026-12-07",
-   "first_collected_at": "2026-12-07 21:30:45",
-   "last_collected_at": "2026-12-07 21:30:45",
+   "event_id": "EVT-20261209-01",
+   "burst_start_date": "2026-12-09",
+   "first_collected_at": "2026-12-09 08:28:53",
+   "last_collected_at": "2026-12-09 08:28:53",
    "article_count": 1,
    "tags": [
-    "解説・論説",
-    "競合・市場環境"
+    "活用事例",
+    "実証実験"
    ],
-   "tags_mode": "解説・論説",
+   "tags_mode": "活用事例",
    "representative": {
-    "title": "JPYCは群馬銀行の脅威となるか：預金流出より怖い「銀行口座の形骸化」 - アゴラ 言論プラットフォーム",
-    "domain": "agora-web.jp",
-    "url": "https://agora-web.jp/archives/261205165251.html",
-    "published_at": "2026-12-07 06:20:51",
-    "summary": "JPYCを含むステーブルコインとデジタルウォレットの普及により、地方銀行が直面する課題は預金流出だけでなく「銀行口座の形骸化」であると指摘する論説記事。顧客が銀行口座を保有したまま日常的な決済・送金が銀行の外で完結する場合、銀行は決済手数料収入や取引データ、顧客接点を失いかねず、群馬銀行にとってはステーバルコイン利用企業との連携戦略が経営課題となる可能性を論じている。"
+    "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 - PR TIMES",
+    "domain": "prtimes.jp",
+    "url": "https://prtimes.jp/main/html/rd/p/000000010.000188987.html",
+    "published_at": "2026-12-09 08:10:01",
+    "summary": "x402株式会社は、EDINETの開示書類をもとにした日本株データをAPI「EDINET402」のα版として公開し、ユーザーが1銘柄ごとに0.75 JPYC（または0.005 USDC）でオンチェーン決済により購入できるサービスを開始しました。トヨタ自動車、日本マクドナルドホールディングス、タイミー、日本ビルファンド投資法人の4銘柄でPolygon上のJPYC、Solana上のUSDCでの決済検証が完了しています。"
    },
    "articles": [
     {
-     "title": "JPYCは群馬銀行の脅威となるか：預金流出より怖い「銀行口座の形骸化」 - アゴラ 言論プラットフォーム",
-     "domain": "agora-web.jp",
-     "url": "https://agora-web.jp/archives/261205165251.html",
-     "published_at": "2026-12-07 06:20:51",
-     "collected_at": "2026-12-07 21:30:45"
+     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000010.000188987.html",
+     "published_at": "2026-12-09 08:10:01",
+     "collected_at": "2026-12-09 08:28:53"
     }
    ]
   },
@@ -35,8 +35,8 @@
    "event_id": "EVT-20261207-01",
    "burst_start_date": "2026-12-07",
    "first_collected_at": "2026-12-07 21:30:45",
-   "last_collected_at": "2026-12-07 21:30:45",
-   "article_count": 3,
+   "last_collected_at": "2026-12-09 08:28:53",
+   "article_count": 4,
    "tags": [
     "活用事例",
     "取扱い・対応"
@@ -69,6 +69,41 @@
      "domain": "news.dellows.jp",
      "url": "https://news.dellows.jp/1539857/",
      "published_at": "2026-12-07 15:10:48",
+     "collected_at": "2026-12-07 21:30:45"
+    },
+    {
+     "title": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/40b88f32ead62ba263d1bfb4fa4cc4a4f23b50f6",
+     "published_at": "2026-12-08 21:02:34",
+     "collected_at": "2026-12-09 08:28:53"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261207-02",
+   "burst_start_date": "2026-12-07",
+   "first_collected_at": "2026-12-07 21:30:45",
+   "last_collected_at": "2026-12-07 21:30:45",
+   "article_count": 1,
+   "tags": [
+    "解説・論説",
+    "競合・市場環境"
+   ],
+   "tags_mode": "解説・論説",
+   "representative": {
+    "title": "JPYCは群馬銀行の脅威となるか：預金流出より怖い「銀行口座の形骸化」 - アゴラ 言論プラットフォーム",
+    "domain": "agora-web.jp",
+    "url": "https://agora-web.jp/archives/261205165251.html",
+    "published_at": "2026-12-07 06:20:51",
+    "summary": "JPYCを含むステーブルコインとデジタルウォレットの普及により、地方銀行が直面する課題は預金流出だけでなく「銀行口座の形骸化」であると指摘する論説記事。顧客が銀行口座を保有したまま日常的な決済・送金が銀行の外で完結する場合、銀行は決済手数料収入や取引データ、顧客接点を失いかねず、群馬銀行にとってはステーバルコイン利用企業との連携戦略が経営課題となる可能性を論じている。"
+   },
+   "articles": [
+    {
+     "title": "JPYCは群馬銀行の脅威となるか：預金流出より怖い「銀行口座の形骸化」 - アゴラ 言論プラットフォーム",
+     "domain": "agora-web.jp",
+     "url": "https://agora-web.jp/archives/261205165251.html",
+     "published_at": "2026-12-07 06:20:51",
      "collected_at": "2026-12-07 21:30:45"
     }
    ]
@@ -1611,81 +1646,6 @@
      "url": "https://news.dellows.jp/808721/",
      "published_at": "2026-11-09 11:40:16",
      "collected_at": "2026-11-09 21:31:13"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261027-02",
-   "burst_start_date": "2026-10-27",
-   "first_collected_at": "2026-10-27 21:31:14",
-   "last_collected_at": "2026-11-09 02:53:47",
-   "article_count": 7,
-   "tags": [
-    "市場・統計",
-    "制度・規制",
-    "リスク・懸念",
-    "活用事例",
-    "解説・論説",
-    "取扱い・対応",
-    "提携・連携"
-   ],
-   "tags_mode": "市場・統計",
-   "representative": {
-    "title": "日本の主要な円ステーブルコイン、期待された目標を達成できず、失望の初年度に - CoinDesk",
-    "domain": "coindesk.com",
-    "url": "https://www.coindesk.com/ja/business/2026/10/27/japan-s-top-yen-stablecoin-falls-short-of-its-target-in-a-disappointing-first-year",
-    "published_at": "2026-10-27 00:00:00",
-    "summary": "JPYCは初年度の目標を大きく下回り、2023年10月時点で流通量が32億円にとどまり、発行体の期待値の四分の一程度となった。岡部CEOは成長していないことを認め、規制による発行上限が企業採用を阻んでいると指摘した。"
-   },
-   "articles": [
-    {
-     "title": "日本の主要な円ステーブルコイン、期待された目標を達成できず、失望の初年度に - CoinDesk",
-     "domain": "coindesk.com",
-     "url": "https://www.coindesk.com/ja/business/2026/10/27/japan-s-top-yen-stablecoin-falls-short-of-its-target-in-a-disappointing-first-year",
-     "published_at": "2026-10-27 00:00:00",
-     "collected_at": "2026-10-28 02:55:26"
-    },
-    {
-     "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る（NADA NEWS） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/4efff3921bb110e120cfc29941a306ae3a030fae",
-     "published_at": "2026-10-27 09:00:00",
-     "collected_at": "2026-10-27 21:31:14"
-    },
-    {
-     "title": "【独自】JPYC岡部社長「率直に、伸びていない」──発行1年、誤算を語る(NADA NEWS) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/4efff3921bb110e120cfc29941a306ae3a030fae",
-     "published_at": "2026-10-27 16:00:00",
-     "collected_at": "2026-11-09 02:53:47"
-    },
-    {
-     "title": "日本円ステーブルコインJPYC、企業・電子決済に照準 黒字化は道半ば - 日本経済新聞",
-     "domain": "nikkei.com",
-     "url": "https://www.nikkei.com/article/DGXZQOUB15BLA0V11C26A0000000/",
-     "published_at": "2026-10-27 16:58:25",
-     "collected_at": "2026-10-28 02:55:26"
-    },
-    {
-     "title": "日本円ステーブルコインJPYC、発行1年で流通32億円止まり…目標の4分の1 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/dc22edfa-5b55-448c-9cbb-6aab3d6191b5",
-     "published_at": "2026-10-27 21:25:25",
-     "collected_at": "2026-10-28 21:31:33"
-    },
-    {
-     "title": "日本円建てステーブルコイン「JPYC」1周年、累計発行額は120億円超 - CoinPost",
-     "domain": "coinpost.jp",
-     "url": "https://coinpost.jp/?p=745104",
-     "published_at": "2026-10-28 13:20:11",
-     "collected_at": "2026-10-28 21:31:33"
-    },
-    {
-     "title": "JPYC、初年度の発行目標に届かず、創業者が率直に認める - CryptoDnes.bg",
-     "domain": "cryptodnes.bg",
-     "url": "https://cryptodnes.bg/jp/jpyc-yen-stablecoin-misses-year-one-target/",
-     "published_at": "2026-10-29 10:20:34",
-     "collected_at": "2026-10-29 21:31:38"
     }
    ]
   }
