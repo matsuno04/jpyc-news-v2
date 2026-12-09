@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 08:29:28",
+ "generated_at": "2026-12-09 21:31:41",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,21 +7,29 @@
    "event_id": "EVT-20261209-01",
    "burst_start_date": "2026-12-09",
    "first_collected_at": "2026-12-09 08:28:53",
-   "last_collected_at": "2026-12-09 08:28:53",
-   "article_count": 1,
+   "last_collected_at": "2026-12-09 21:31:19",
+   "article_count": 2,
    "tags": [
     "活用事例",
+    "取扱い・対応",
     "実証実験"
    ],
    "tags_mode": "活用事例",
    "representative": {
-    "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 - PR TIMES",
-    "domain": "prtimes.jp",
-    "url": "https://prtimes.jp/main/html/rd/p/000000010.000188987.html",
-    "published_at": "2026-12-09 08:10:01",
-    "summary": "x402株式会社は、EDINETの開示書類をもとにした日本株データをAPI「EDINET402」のα版として公開し、ユーザーが1銘柄ごとに0.75 JPYC（または0.005 USDC）でオンチェーン決済により購入できるサービスを開始しました。トヨタ自動車、日本マクドナルドホールディングス、タイミー、日本ビルファンド投資法人の4銘柄でPolygon上のJPYC、Solana上のUSDCでの決済検証が完了しています。"
+    "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 (2026年12月9日掲載) - ライブドアニュース",
+    "domain": "news.livedoor.com",
+    "url": "https://news.livedoor.com/pr_topics/detail/33017832/",
+    "published_at": "2026-12-09 08:10:00",
+    "summary": "x402株式会社がEDINET開示書類をもとにした日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始した。口座開設や月額契約は不要で、証券コード指定と0.75JPYCの決済で財務情報などが取得でき、上場3810社とJ-REIT61銘柄が対象となる。"
    },
    "articles": [
+    {
+     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 (2026年12月9日掲載) - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/pr_topics/detail/33017832/",
+     "published_at": "2026-12-09 08:10:00",
+     "collected_at": "2026-12-09 21:31:19"
+    },
     {
      "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 - PR TIMES",
      "domain": "prtimes.jp",
@@ -35,11 +43,12 @@
    "event_id": "EVT-20261207-01",
    "burst_start_date": "2026-12-07",
    "first_collected_at": "2026-12-07 21:30:45",
-   "last_collected_at": "2026-12-09 08:28:53",
-   "article_count": 4,
+   "last_collected_at": "2026-12-09 21:31:19",
+   "article_count": 5,
    "tags": [
     "活用事例",
-    "取扱い・対応"
+    "取扱い・対応",
+    "解説・論説"
    ],
    "tags_mode": "活用事例",
    "representative": {
@@ -77,6 +86,13 @@
      "url": "https://news.yahoo.co.jp/articles/40b88f32ead62ba263d1bfb4fa4cc4a4f23b50f6",
      "published_at": "2026-12-08 21:02:34",
      "collected_at": "2026-12-09 08:28:53"
+    },
+    {
+     "title": "暗号屋が「すてぶるペイ」を一般公開、銀行振込から加盟店の円建てステーブルコイン受取に対応 - DXマガジン",
+     "domain": "dxmagazine.jp",
+     "url": "https://dxmagazine.jp/news/2667ko43/",
+     "published_at": "2026-12-09 12:52:22",
+     "collected_at": "2026-12-09 21:31:19"
     }
    ]
   },
@@ -1619,33 +1635,6 @@
      "url": "https://t.co/sacJH88gGp",
      "published_at": "2026-11-09 22:01:51",
      "collected_at": "2026-11-10 07:15:42"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261109-01",
-   "burst_start_date": "2026-11-09",
-   "first_collected_at": "2026-11-09 21:31:13",
-   "last_collected_at": "2026-11-09 21:31:13",
-   "article_count": 1,
-   "tags": [
-    "取扱い・対応"
-   ],
-   "tags_mode": "取扱い・対応",
-   "representative": {
-    "title": "Zeptが日本円ステーブルコインJPYCの取引を管理するJSLを開発 - Dellows News",
-    "domain": "news.dellows.jp",
-    "url": "https://news.dellows.jp/808721/",
-    "published_at": "2026-11-09 11:40:16",
-    "summary": "Zept株式会社がJPYCの取引を自動記録・一元管理するシステム「JP Stablecoin Ledger（JSL）」を開発した。本システムはステーブルコイン取引の記録と管理機能を提供する。"
-   },
-   "articles": [
-    {
-     "title": "Zeptが日本円ステーブルコインJPYCの取引を管理するJSLを開発 - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/808721/",
-     "published_at": "2026-11-09 11:40:16",
-     "collected_at": "2026-11-09 21:31:13"
     }
    ]
   }
