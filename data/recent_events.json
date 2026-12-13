@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12 21:31:20",
+ "generated_at": "2026-12-13 13:19:08",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -1562,78 +1562,6 @@
      "url": "https://plus-web3.com/media/latestnews_1000_11421/",
      "published_at": "2026-11-13 12:31:29",
      "collected_at": "2026-11-13 21:30:47"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261111-01",
-   "burst_start_date": "2026-11-11",
-   "first_collected_at": "2026-11-11 04:39:18",
-   "last_collected_at": "2026-11-13 04:51:18",
-   "article_count": 7,
-   "tags": [
-    "市場・統計",
-    "リスク・懸念",
-    "提携・連携",
-    "解説・論説"
-   ],
-   "tags_mode": "市場・統計",
-   "representative": {
-    "title": "銀行が日本でAPIを停止した後、JPYCは需要の増加を確認 - portalcripto.com.br",
-    "domain": "portalcripto.com.br",
-    "url": "https://portalcripto.com.br/ja/api-jpyc-2026-11-11-1333",
-    "published_at": "2026-11-11 00:00:00",
-    "summary": "GMOあおぞらネット銀行がAPI停止により発行・償還に影響を受けたJPYCは、この障害がブロックチェーン決済の需要を高める可能性があると主張している。JPYC CEOの岡部典孝は、パブリックブロックチェーン上での決済は銀行障害の影響を受けないと述べ、同時に発行1年で累計発行額100億円超に達したものの流通量は目標を下回っていると認めた。"
-   },
-   "articles": [
-    {
-     "title": "銀行が日本でAPIを停止した後、JPYCは需要の増加を確認 - portalcripto.com.br",
-     "domain": "portalcripto.com.br",
-     "url": "https://portalcripto.com.br/ja/api-jpyc-2026-11-11-1333",
-     "published_at": "2026-11-11 00:00:00",
-     "collected_at": "2026-11-12 04:31:51"
-    },
-    {
-     "title": "GMOあおぞらネット銀行、不正通信で銀行APIを再停止 Binance Japan・JPYC・freeeに影響 - 合同会社ロケットボーイズ",
-     "domain": "rocket-boys.co.jp",
-     "url": "https://rocket-boys.co.jp/security-measures-lab/gmo-aozora-bank-api-suspended-unauthorized-traffic/",
-     "published_at": "2026-11-11 01:32:40",
-     "collected_at": "2026-11-11 04:39:18"
-    },
-    {
-     "title": "【今日の仮想通貨】銀行停止でもJPYCは使える？野村が仮想通貨子会社の売却検討か - CRYPTO TIMES",
-     "domain": "crypto-times.jp",
-     "url": "https://crypto-times.jp/news-crypto-update-20261112/",
-     "published_at": "2026-11-12 00:00:00",
-     "collected_at": "2026-11-13 04:51:18"
-    },
-    {
-     "title": "JPYCの岡部氏がステーブルコインの重要性を主張、「銀行が停止しても使用は可能」 - CoinPost",
-     "domain": "coinpost.jp",
-     "url": "https://coinpost.jp/?p=747532",
-     "published_at": "2026-11-12 08:00:20",
-     "collected_at": "2026-11-12 21:30:46"
-    },
-    {
-     "title": "銀行停止でもJPYCは使える？交換サービス自体も止まる皮肉 - CRYPTO TIMES",
-     "domain": "crypto-times.jp",
-     "url": "https://crypto-times.jp/news-gmo-aozora-api-jpyc/",
-     "published_at": "2026-11-12 12:26:59",
-     "collected_at": "2026-11-12 21:30:46"
-    },
-    {
-     "title": "GMOあおぞらAPI障害、円建てステーブルコインJPYCの交換サービスにも波及 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/b6fad883-34ad-40e9-aab6-955bf485f827",
-     "published_at": "2026-11-12 13:05:43",
-     "collected_at": "2026-11-12 21:30:46"
-    },
-    {
-     "title": "JPYCの岡部氏がステーブルコインの重要性を主張、「銀行が停止しても使用は可能」 - Iolite（アイオライト）",
-     "domain": "iolite.net",
-     "url": "https://iolite.net/news/coinpost-747532",
-     "published_at": "2026-11-12 16:59:29",
-     "collected_at": "2026-11-12 21:30:46"
     }
    ]
   }
