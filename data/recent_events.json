@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 21:32:58",
+ "generated_at": "2026-12-15 19:00:22",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,8 +7,8 @@
    "event_id": "EVT-20261214-01",
    "burst_start_date": "2026-12-14",
    "first_collected_at": "2026-12-14 12:43:19",
-   "last_collected_at": "2026-12-14 21:31:27",
-   "article_count": 9,
+   "last_collected_at": "2026-12-15 18:59:28",
+   "article_count": 15,
    "tags": [
     "実証実験",
     "活用事例",
@@ -60,11 +60,25 @@
      "collected_at": "2026-12-14 21:31:27"
     },
     {
+     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社(CoinPost) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/0926771db2c3515768b308e25c1ed37cba8659d3",
+     "published_at": "2026-12-14 13:26:18",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
      "title": "松屋銀座、USDCとJPYCで店頭決済の実証実験を開始 - CoinPartner",
      "domain": "coinotaku.com",
      "url": "https://coinotaku.com/news/articles/258391",
      "published_at": "2026-12-14 13:47:52",
      "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 (Impress Watch) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
+     "published_at": "2026-12-14 14:44:21",
+     "collected_at": "2026-12-15 18:59:28"
     },
     {
      "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 - Impress Watch",
@@ -86,6 +100,34 @@
      "url": "https://finance.biggo.jp/news/c4b297d5-3673-43ca-85d2-20f93c721933",
      "published_at": "2026-12-14 15:05:17",
      "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "JCB、松屋銀座でUSDC・JPYC決済を実証、一般客も2月末まで利用可 - オトクレ",
+     "domain": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
+     "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/jcb-matsuya-ginza-stablecoin-usdc-jpyc-poc.html",
+     "published_at": "2026-12-14 19:00:00",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "【12/14話題】松屋銀座でUSDCとJPYC決済の実証開始、SBIとKbankがJPYSC活用検証へ、アーサー・ヘイズがアルトコイン4銘柄へ投資拡大など（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/634608",
+     "published_at": "2026-12-15 01:08:18",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "JCBと松屋など4社、松屋銀座でUSDC・JPYCによる店内ステーブルコイン決済の概念実証を実施 - NEXTMONEY",
+     "domain": "nextmoney.jp",
+     "url": "https://nextmoney.jp/?p=91593",
+     "published_at": "2026-12-15 10:00:07",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済が可能に JCBなど4社が実証実験、USDC・JPYCに対応 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/poitan_198146/",
+     "published_at": "2026-12-15 13:11:32",
+     "collected_at": "2026-12-15 18:59:28"
     }
    ]
   },
