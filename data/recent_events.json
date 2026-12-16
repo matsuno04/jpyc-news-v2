@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 21:31:58",
+ "generated_at": "2026-12-17 06:01:00",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,8 +7,8 @@
    "event_id": "EVT-20261216-01",
    "burst_start_date": "2026-12-16",
    "first_collected_at": "2026-12-16 14:52:43",
-   "last_collected_at": "2026-12-16 21:31:18",
-   "article_count": 3,
+   "last_collected_at": "2026-12-17 05:59:38",
+   "article_count": 4,
    "tags": [
     "活用事例",
     "取扱い・対応",
@@ -43,6 +43,13 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000007.000134208.html",
      "published_at": "2026-12-16 09:22:30",
      "collected_at": "2026-12-16 14:52:43"
+    },
+    {
+     "title": "JPYC・USDCで支援できるクラウドファンディングが登場 手数料10％で支援金を直接受け取り - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/poitan_198419/",
+     "published_at": "2026-12-16 19:20:33",
+     "collected_at": "2026-12-17 05:59:38"
     }
    ]
   },
@@ -50,8 +57,8 @@
    "event_id": "EVT-20261214-01",
    "burst_start_date": "2026-12-14",
    "first_collected_at": "2026-12-14 12:43:19",
-   "last_collected_at": "2026-12-16 21:31:18",
-   "article_count": 17,
+   "last_collected_at": "2026-12-17 05:59:38",
+   "article_count": 19,
    "tags": [
     "実証実験",
     "活用事例",
@@ -159,6 +166,13 @@
      "collected_at": "2026-12-16 21:31:18"
     },
     {
+     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/zaikei_882210/",
+     "published_at": "2026-12-14 17:14:22",
+     "collected_at": "2026-12-17 05:59:38"
+    },
+    {
      "title": "JCB、松屋銀座でUSDC・JPYC決済を実証、一般客も2月末まで利用可 - オトクレ",
      "domain": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
      "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/jcb-matsuya-ginza-stablecoin-usdc-jpyc-poc.html",
@@ -171,6 +185,13 @@
      "url": "https://www.neweconomy.jp/posts/634608",
      "published_at": "2026-12-15 01:08:18",
      "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験 - 日本ネット経済新聞",
+     "domain": "netkeizai.com",
+     "url": "https://netkeizai.com/articles/detail/20908",
+     "published_at": "2026-12-15 07:30:17",
+     "collected_at": "2026-12-17 05:59:38"
     },
     {
      "title": "JCBと松屋など4社、松屋銀座でUSDC・JPYCによる店内ステーブルコイン決済の概念実証を実施 - NEXTMONEY",
