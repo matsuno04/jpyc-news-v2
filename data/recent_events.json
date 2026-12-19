@@ -1,8 +1,43 @@
 {
- "generated_at": "2026-12-19 21:31:51",
+ "generated_at": "2026-12-20 01:56:26",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261218-01",
+   "burst_start_date": "2026-12-18",
+   "first_collected_at": "2026-12-19 02:40:02",
+   "last_collected_at": "2026-12-20 01:56:14",
+   "article_count": 2,
+   "tags": [
+    "実証実験",
+    "活用事例"
+   ],
+   "tags_mode": "実証実験",
+   "representative": {
+    "title": "ステーブルコイン決済、店舗の売上を秘匿──Datachainら実店舗実証へ | NADA NEWS（ナダ・ニュース） - Howl.link",
+    "domain": "t.co",
+    "url": "https://t.co/0KblVpx3Mq",
+    "published_at": "2026-12-18 22:30:00",
+    "summary": "DatachainとHashPortは、店舗の売上情報を秘匿しながらステーブルコイン決済を受け付ける実証実験の第1段階を完了した。JPYCを想定したテスト用トークンを用いて開発環境での検証を行い、第2段階では実店舗での実証実験を予定している。"
+   },
+   "articles": [
+    {
+     "title": "ステーブルコイン決済、店舗の売上を秘匿──Datachainら実店舗実証へ | NADA NEWS（ナダ・ニュース） - Howl.link",
+     "domain": "t.co",
+     "url": "https://t.co/0KblVpx3Mq",
+     "published_at": "2026-12-18 22:30:00",
+     "collected_at": "2026-12-19 02:40:02"
+    },
+    {
+     "title": "ステーブルコイン決済、店舗の売上を秘匿──Datachainら実店舗実証へ - NADA NEWS",
+     "domain": "nadanews.com",
+     "url": "https://www.nadanews.com/397217/",
+     "published_at": "2026-12-18 22:30:00",
+     "collected_at": "2026-12-20 01:56:14"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261218-02",
    "burst_start_date": "2026-12-18",
@@ -72,34 +107,6 @@
      "url": "https://finance.biggo.jp/news/e37ed693-41cd-431a-9606-f89970dcc207",
      "published_at": "2026-12-17 22:05:18",
      "collected_at": "2026-12-18 02:53:03"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261218-01",
-   "burst_start_date": "2026-12-18",
-   "first_collected_at": "2026-12-19 02:40:02",
-   "last_collected_at": "2026-12-19 02:40:02",
-   "article_count": 1,
-   "tags": [
-    "実証実験",
-    "活用事例"
-   ],
-   "tags_mode": "実証実験",
-   "representative": {
-    "title": "ステーブルコイン決済、店舗の売上を秘匿──Datachainら実店舗実証へ | NADA NEWS（ナダ・ニュース） - Howl.link",
-    "domain": "t.co",
-    "url": "https://t.co/0KblVpx3Mq",
-    "published_at": "2026-12-18 22:30:00",
-    "summary": "DatachainとHashPortは、店舗の売上情報を秘匿しながらステーブルコイン決済を受け付ける実証実験の第1段階を完了した。JPYCを想定したテスト用トークンを用いて開発環境での検証を行い、第2段階では実店舗での実証実験を予定している。"
-   },
-   "articles": [
-    {
-     "title": "ステーブルコイン決済、店舗の売上を秘匿──Datachainら実店舗実証へ | NADA NEWS（ナダ・ニュース） - Howl.link",
-     "domain": "t.co",
-     "url": "https://t.co/0KblVpx3Mq",
-     "published_at": "2026-12-18 22:30:00",
-     "collected_at": "2026-12-19 02:40:02"
     }
    ]
   },
