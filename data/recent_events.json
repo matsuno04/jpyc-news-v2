@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 02:40:35",
+ "generated_at": "2026-12-19 21:31:51",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,26 +7,71 @@
    "event_id": "EVT-20261218-02",
    "burst_start_date": "2026-12-18",
    "first_collected_at": "2026-12-19 02:40:02",
-   "last_collected_at": "2026-12-19 02:40:02",
-   "article_count": 1,
+   "last_collected_at": "2026-12-19 21:31:27",
+   "article_count": 2,
    "tags": [
+    "実証実験",
+    "活用事例",
     "制度・規制"
    ],
-   "tags_mode": "制度・規制",
+   "tags_mode": "実証実験",
    "representative": {
-    "title": "日本の与党、円建てステーブルコインの移転を妨げる受託者報告規則の撤廃へ - BigGo ファイナンス",
+    "title": "ステーブルコイン決済、売上を秘匿する実証が第2段階へ DatachainとHashPort - BigGo ファイナンス",
     "domain": "finance.biggo.jp",
-    "url": "https://finance.biggo.jp/news/4ba79a51-e113-4cd4-ad11-1389b48bcc7e",
-    "published_at": "2026-12-18 23:55:12",
-    "summary": "日本の与党連合が2027年度税制改正大綱で、円建てステーブルコインの流通を制限していた受託者報告義務の撤廃に合意した。この改正は2027年1月1日以降の対象取引に適用されるもので、発行体のコンプライアンスコストを削減し、ブロックチェーン上でのウォレット間移転を可能にする。"
+    "url": "https://finance.biggo.jp/news/0a1a8754-b7a8-44ff-8f53-720babbca86d",
+    "published_at": "2026-12-18 23:35:07",
+    "summary": "DatachainとHashPortは、店舗の売上情報を秘匿しながらステーブルコイン決済を受け付ける実証実験の第1段階を完了し、JPYCを想定したテスト用トークンを用いて開発環境で検証した。両社は今後、実店舗での決済実証の第2段階に移行する予定である。"
    },
    "articles": [
+    {
+     "title": "ステーブルコイン決済、売上を秘匿する実証が第2段階へ DatachainとHashPort - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/0a1a8754-b7a8-44ff-8f53-720babbca86d",
+     "published_at": "2026-12-18 23:35:07",
+     "collected_at": "2026-12-19 21:31:27"
+    },
     {
      "title": "日本の与党、円建てステーブルコインの移転を妨げる受託者報告規則の撤廃へ - BigGo ファイナンス",
      "domain": "finance.biggo.jp",
      "url": "https://finance.biggo.jp/news/4ba79a51-e113-4cd4-ad11-1389b48bcc7e",
      "published_at": "2026-12-18 23:55:12",
      "collected_at": "2026-12-19 02:40:02"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261217-01",
+   "burst_start_date": "2026-12-17",
+   "first_collected_at": "2026-12-18 02:53:03",
+   "last_collected_at": "2026-12-19 21:31:27",
+   "article_count": 2,
+   "tags": [
+    "制度・規制",
+    "提携・連携",
+    "市場・統計"
+   ],
+   "tags_mode": "制度・規制",
+   "representative": {
+    "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初（NADA NEWS） - Yahoo!ニュース",
+    "domain": "news.yahoo.co.jp",
+    "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
+    "published_at": "2026-12-17 18:07:49",
+    "summary": "みずほ銀行、三井住友銀行、三菱UFJ銀行の3メガバンクが、ステーブルコインの売買や管理を手がける「電子決済手段等取引業」の登録を目指し、金融庁も登録を容認する方向であることが分かった。銀行による登録は初めてとなり、3行が共同で発行するステーブルコインの年度内の実取引開始に備える。"
+   },
+   "articles": [
+    {
+     "title": "【独自】3メガ銀のステーブルコイン取引業登録、金融庁が容認へ──銀行で初（NADA NEWS） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/d59a95b13cb6bb9d934512e5e6cc7e04d6079b92",
+     "published_at": "2026-12-17 18:07:49",
+     "collected_at": "2026-12-19 21:31:27"
+    },
+    {
+     "title": "3メガ銀のステーブルコイン取引登録、金融庁が認可へ 銀行界初の電子決済手段業 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/e37ed693-41cd-431a-9606-f89970dcc207",
+     "published_at": "2026-12-17 22:05:18",
+     "collected_at": "2026-12-18 02:53:03"
     }
    ]
   },
@@ -55,35 +100,6 @@
      "url": "https://t.co/0KblVpx3Mq",
      "published_at": "2026-12-18 22:30:00",
      "collected_at": "2026-12-19 02:40:02"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261217-01",
-   "burst_start_date": "2026-12-17",
-   "first_collected_at": "2026-12-18 02:53:03",
-   "last_collected_at": "2026-12-18 02:53:03",
-   "article_count": 1,
-   "tags": [
-    "制度・規制",
-    "提携・連携",
-    "市場・統計"
-   ],
-   "tags_mode": "制度・規制",
-   "representative": {
-    "title": "3メガ銀のステーブルコイン取引登録、金融庁が認可へ 銀行界初の電子決済手段業 - BigGo ファイナンス",
-    "domain": "finance.biggo.jp",
-    "url": "https://finance.biggo.jp/news/e37ed693-41cd-431a-9606-f89970dcc207",
-    "published_at": "2026-12-17 22:05:18",
-    "summary": "みずほ銀行、三井住友銀行、三菱UFJ銀行の3メガバンクが電子決済手段等取引業の登録を申請し、金融庁が認可する方向で調整している。認可されれば銀行が同登録を取得するのは初めてであり、3行は2026年度中の実取引開始を目指している。3行が計画するステーブルコインは信託型で、預金を裏付けとし本人確認済み利用者間で流通させる設計を検討している。"
-   },
-   "articles": [
-    {
-     "title": "3メガ銀のステーブルコイン取引登録、金融庁が認可へ 銀行界初の電子決済手段業 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/e37ed693-41cd-431a-9606-f89970dcc207",
-     "published_at": "2026-12-17 22:05:18",
-     "collected_at": "2026-12-18 02:53:03"
     }
    ]
   },
@@ -1531,48 +1547,6 @@
      "url": "https://news.yahoo.co.jp/articles/893026652826e68d8c5adc9548b42f9871e0035c",
      "published_at": "2026-11-11 17:31:04",
      "collected_at": "2026-11-23 04:29:18"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261118-01",
-   "burst_start_date": "2026-11-18",
-   "first_collected_at": "2026-11-19 05:25:06",
-   "last_collected_at": "2026-11-19 05:25:06",
-   "article_count": 3,
-   "tags": [
-    "リスク・懸念",
-    "市場・統計"
-   ],
-   "tags_mode": "リスク・懸念",
-   "representative": {
-    "title": "JPYC、「JPYC apps」の停止が長期化──再開時期は未定 - JinaCoin",
-    "domain": "jinacoin.ne.jp",
-    "url": "https://jinacoin.ne.jp/jpyc-apps-20261118/",
-    "published_at": "2026-11-18 00:00:00",
-    "summary": "JPYC株式会社は18日、ギフト券購入サービス「JPYC apps」の臨時メンテナンスによる停止が長期化していることを発表した。サービス再開時期は未定で、旧JPYCである「JPYC Prepaid」の保有者はギフト券購入ができない状況が続いている。一方、資金移動業型の「JPYC EX」は通常稼働している。"
-   },
-   "articles": [
-    {
-     "title": "JPYC、「JPYC apps」の停止が長期化──再開時期は未定 - JinaCoin",
-     "domain": "jinacoin.ne.jp",
-     "url": "https://jinacoin.ne.jp/jpyc-apps-20261118/",
-     "published_at": "2026-11-18 00:00:00",
-     "collected_at": "2026-11-19 05:25:06"
-    },
-    {
-     "title": "JPYC、日本でアプリを無期限停止 - portalcripto.com.br",
-     "domain": "portalcripto.com.br",
-     "url": "https://portalcripto.com.br/ja/jpyc-2026-11-18-1250",
-     "published_at": "2026-11-18 00:00:00",
-     "collected_at": "2026-11-19 05:25:06"
-    },
-    {
-     "title": "日本初の円建てステーブルコイン発行体JPYC、アプリを無期限停止 再開時期は未定 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/2fff81fc-cca1-48cf-8472-c5a0e72d16d0",
-     "published_at": "2026-11-18 22:05:39",
-     "collected_at": "2026-11-19 05:25:06"
     }
    ]
   }
