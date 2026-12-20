@@ -1,8 +1,335 @@
 {
- "generated_at": "2026-12-20 01:56:26",
+ "generated_at": "2026-12-21 02:14:09",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261214-01",
+   "burst_start_date": "2026-12-14",
+   "first_collected_at": "2026-12-14 12:43:19",
+   "last_collected_at": "2026-12-21 02:13:10",
+   "article_count": 20,
+   "tags": [
+    "実証実験",
+    "活用事例",
+    "取扱い・対応",
+    "提携・連携"
+   ],
+   "tags_mode": "実証実験",
+   "representative": {
+    "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証 - JinaCoin",
+    "domain": "jinacoin.ne.jp",
+    "url": "https://jinacoin.ne.jp/matsuya-ginza-stablecoin-20261214/",
+    "published_at": "2026-12-14 00:00:00",
+    "summary": "決済代行のデジタルガレージやJCBなど4社は、松屋銀座の一部売場で米ドル建てのUSDCと日本円建てのJPYCによるステーブルコイン決済の実証実験を12月14日から2027年2月28日まで実施する。訪日外国人を含む個人が、宝飾・時計などの高額商品をこれらの通貨で支払える。"
+   },
+   "articles": [
+    {
+     "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証 - JinaCoin",
+     "domain": "jinacoin.ne.jp",
+     "url": "https://jinacoin.ne.jp/matsuya-ginza-stablecoin-20261214/",
+     "published_at": "2026-12-14 00:00:00",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でUSDC・JPYC決済、JCBら4社が実証実験開始 - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/235351.html",
+     "published_at": "2026-12-14 06:19:53",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証実験、12月14日から - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1655838/",
+     "published_at": "2026-12-14 11:00:02",
+     "collected_at": "2026-12-14 12:43:19"
+    },
+    {
+     "title": "松屋銀座の一部売場でステーブルコイン決済の実証実験 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1657278/",
+     "published_at": "2026-12-14 11:20:01",
+     "collected_at": "2026-12-16 21:31:18"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証開始 JCBなど4社がUSDCとJPYCに対応 - Iolite（アイオライト）",
+     "domain": "iolite.net",
+     "url": "https://iolite.net/news/matsuya-ginza-stablecoin-payment-jcb-usdc-jpyc",
+     "published_at": "2026-12-14 11:31:00",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社 - CoinPost",
+     "domain": "coinpost.jp",
+     "url": "https://coinpost.jp/?p=752089",
+     "published_at": "2026-12-14 13:26:18",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社(CoinPost) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/0926771db2c3515768b308e25c1ed37cba8659d3",
+     "published_at": "2026-12-14 13:26:18",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "松屋銀座、USDCとJPYCで店頭決済の実証実験を開始 - CoinPartner",
+     "domain": "coinotaku.com",
+     "url": "https://coinotaku.com/news/articles/258391",
+     "published_at": "2026-12-14 13:47:52",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 (Impress Watch) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
+     "published_at": "2026-12-14 14:44:21",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 - Impress Watch",
+     "domain": "watch.impress.co.jp",
+     "url": "https://www.watch.impress.co.jp/docs/news/2164563.html",
+     "published_at": "2026-12-14 14:44:21",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施 - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/634540",
+     "published_at": "2026-12-14 14:48:36",
+     "collected_at": "2026-12-21 02:13:10"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施 (あたらしい経済) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
+     "published_at": "2026-12-14 14:54:58",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でUSDC・JPYCの店頭決済実験、JCBなど4社が2027年2月まで検証 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/c4b297d5-3673-43ca-85d2-20f93c721933",
+     "published_at": "2026-12-14 15:05:17",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/amp/article/zaikei_882210/",
+     "published_at": "2026-12-14 17:14:22",
+     "collected_at": "2026-12-16 21:31:18"
+    },
+    {
+     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/zaikei_882210/",
+     "published_at": "2026-12-14 17:14:22",
+     "collected_at": "2026-12-17 05:59:38"
+    },
+    {
+     "title": "JCB、松屋銀座でUSDC・JPYC決済を実証、一般客も2月末まで利用可 - オトクレ",
+     "domain": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
+     "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/jcb-matsuya-ginza-stablecoin-usdc-jpyc-poc.html",
+     "published_at": "2026-12-14 19:00:00",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "【12/14話題】松屋銀座でUSDCとJPYC決済の実証開始、SBIとKbankがJPYSC活用検証へ、アーサー・ヘイズがアルトコイン4銘柄へ投資拡大など（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/634608",
+     "published_at": "2026-12-15 01:08:18",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験 - 日本ネット経済新聞",
+     "domain": "netkeizai.com",
+     "url": "https://netkeizai.com/articles/detail/20908",
+     "published_at": "2026-12-15 07:30:17",
+     "collected_at": "2026-12-17 05:59:38"
+    },
+    {
+     "title": "JCBと松屋など4社、松屋銀座でUSDC・JPYCによる店内ステーブルコイン決済の概念実証を実施 - NEXTMONEY",
+     "domain": "nextmoney.jp",
+     "url": "https://nextmoney.jp/?p=91593",
+     "published_at": "2026-12-15 10:00:07",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済が可能に JCBなど4社が実証実験、USDC・JPYCに対応 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/poitan_198146/",
+     "published_at": "2026-12-15 13:11:32",
+     "collected_at": "2026-12-15 18:59:28"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261209-01",
+   "burst_start_date": "2026-12-09",
+   "first_collected_at": "2026-12-09 08:28:53",
+   "last_collected_at": "2026-12-21 02:13:10",
+   "article_count": 8,
+   "tags": [
+    "活用事例",
+    "取扱い・対応",
+    "実証実験",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 (2026年12月9日掲載) - ライブドアニュース",
+    "domain": "news.livedoor.com",
+    "url": "https://news.livedoor.com/pr_topics/detail/33017832/",
+    "published_at": "2026-12-09 08:10:00",
+    "summary": "x402株式会社がEDINET開示書類をもとにした日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始した。口座開設や月額契約は不要で、証券コード指定と0.75JPYCの決済で財務情報などが取得でき、上場3810社とJ-REIT61銘柄が対象となる。"
+   },
+   "articles": [
+    {
+     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 (2026年12月9日掲載) - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/pr_topics/detail/33017832/",
+     "published_at": "2026-12-09 08:10:00",
+     "collected_at": "2026-12-09 21:31:19"
+    },
+    {
+     "title": "x402株式会社、開示データAPI「EDINET402」α版を公開 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1581000/",
+     "published_at": "2026-12-09 08:10:01",
+     "collected_at": "2026-12-10 11:53:57"
+    },
+    {
+     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000010.000188987.html",
+     "published_at": "2026-12-09 08:10:01",
+     "collected_at": "2026-12-09 08:28:53"
+    },
+    {
+     "title": "【画像】x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 1/3 - ライブドアニュース - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/pr_article/detail/33017832/image/58143284/",
+     "published_at": "2026-12-09 17:00:00",
+     "collected_at": "2026-12-21 02:13:10"
+    },
+    {
+     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 - RBB TODAY",
+     "domain": "rbbtoday.com",
+     "url": "https://www.rbbtoday.com/release/prtimes2-today/20261209/1421489.html",
+     "published_at": "2026-12-09 22:10:02",
+     "collected_at": "2026-12-12 14:46:09"
+    },
+    {
+     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始｜Infoseekニュース - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000010_000188987/",
+     "published_at": "2026-12-11 07:10:00",
+     "collected_at": "2026-12-13 21:31:18"
+    },
+    {
+     "title": "x402社、日本株開示データAPIを公開 1回0.75JPYC - CoinPost",
+     "domain": "coinpost.jp",
+     "url": "https://coinpost.jp/?p=751700",
+     "published_at": "2026-12-11 09:51:10",
+     "collected_at": "2026-12-11 14:46:44"
+    },
+    {
+     "title": "x402社、日本株開示データAPIを公開 1回0.75JPYC(CoinPost) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/213334994c1ecdd11b9ecff8f894f6f9bab2198d",
+     "published_at": "2026-12-11 09:51:10",
+     "collected_at": "2026-12-14 12:43:19"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261207-01",
+   "burst_start_date": "2026-12-07",
+   "first_collected_at": "2026-12-07 21:30:45",
+   "last_collected_at": "2026-12-21 02:13:10",
+   "article_count": 9,
+   "tags": [
+    "活用事例",
+    "取扱い・対応",
+    "解説・論説"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "暗号屋、JPYC決済「すてぶるペイ」始動｜売上の即時受け取りを実現 - BitTimes",
+    "domain": "bittimes.net",
+    "url": "https://bittimes.net/news/234566.html",
+    "published_at": "2026-12-07 05:04:15",
+    "summary": "合同会社暗号屋は2026年12月7日、JPYC決済サービス「すてぶるペイ」を正式リリースし、加盟店募集を開始した。購入者が銀行振込で支払い、加盟店が売上をJPYCで即時受け取る仕組みで、初期・月額費用無料、決済手数料は一律5%である。セルフカストディ型を採用し、ウォレット事前準備やガス代の事前負担が不要となっている。"
+   },
+   "articles": [
+    {
+     "title": "暗号屋、JPYC決済「すてぶるペイ」始動｜売上の即時受け取りを実現 - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/234566.html",
+     "published_at": "2026-12-07 05:04:15",
+     "collected_at": "2026-12-07 21:30:45"
+    },
+    {
+     "title": "暗号屋、銀行振込で使えるステーブルコイン決済「すてぶるペイ（STBLpay）」を正式リリース、加盟店募集を開始 - PR TIMES",
+     "domain": "prtimes.jp",
+     "url": "https://prtimes.jp/main/html/rd/p/000000053.000062107.html",
+     "published_at": "2026-12-07 09:08:48",
+     "collected_at": "2026-12-07 21:30:45"
+    },
+    {
+     "title": "暗号屋、銀行振込で使えるステーブルコイン決済「すてぶるペイ（STBLpay）」を正式リリース、加盟店募集を開始 - 山口新聞 電子版",
+     "domain": "yama.minato-yamaguchi.co.jp",
+     "url": "https://yama.minato-yamaguchi.co.jp/press/uncategorized/c62107_r53/",
+     "published_at": "2026-12-07 09:08:48",
+     "collected_at": "2026-12-21 02:13:10"
+    },
+    {
+     "title": "暗号屋、ステーブルコイン決済サービスの本番公開と加盟店募集を開始 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1539857/",
+     "published_at": "2026-12-07 15:10:48",
+     "collected_at": "2026-12-07 21:30:45"
+    },
+    {
+     "title": "暗号屋、銀行振込で使えるステーブルコイン決済「すてぶるペイ（STBLpay）」を正式リリース、加盟店募集を開始 - 宮崎日日新聞",
+     "domain": "the-miyanichi.co.jp",
+     "url": "https://www.the-miyanichi.co.jp/pressrelease/prtimes/1319315.html",
+     "published_at": "2026-12-07 17:00:00",
+     "collected_at": "2026-12-21 02:13:10"
+    },
+    {
+     "title": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/40b88f32ead62ba263d1bfb4fa4cc4a4f23b50f6",
+     "published_at": "2026-12-08 21:02:34",
+     "collected_at": "2026-12-09 08:28:53"
+    },
+    {
+     "title": "暗号屋が「すてぶるペイ」を一般公開、銀行振込から加盟店の円建てステーブルコイン受取に対応 - DXマガジン",
+     "domain": "dxmagazine.jp",
+     "url": "https://dxmagazine.jp/news/2667ko43/",
+     "published_at": "2026-12-09 12:52:22",
+     "collected_at": "2026-12-09 21:31:19"
+    },
+    {
+     "title": "買い物の支払いは日本円なのに、お店はデジタル通貨で受け取る!? 私たちの支払い方を変える新たな決済サービスとは - DXマガジン",
+     "domain": "dxmagazine.jp",
+     "url": "https://dxmagazine.jp/news/20261209947089/",
+     "published_at": "2026-12-10 06:55:34",
+     "collected_at": "2026-12-10 11:53:57"
+    },
+    {
+     "title": "暗号屋が銀行振込対応のステーブルコイン決済を公開 加盟店募集 - Plus Web3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1000_11770/",
+     "published_at": "2026-12-10 14:30:00",
+     "collected_at": "2026-12-11 14:46:44"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261218-01",
    "burst_start_date": "2026-12-18",
@@ -161,162 +488,6 @@
    ]
   },
   {
-   "event_id": "EVT-20261214-01",
-   "burst_start_date": "2026-12-14",
-   "first_collected_at": "2026-12-14 12:43:19",
-   "last_collected_at": "2026-12-17 05:59:38",
-   "article_count": 19,
-   "tags": [
-    "実証実験",
-    "活用事例",
-    "取扱い・対応",
-    "提携・連携"
-   ],
-   "tags_mode": "実証実験",
-   "representative": {
-    "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証 - JinaCoin",
-    "domain": "jinacoin.ne.jp",
-    "url": "https://jinacoin.ne.jp/matsuya-ginza-stablecoin-20261214/",
-    "published_at": "2026-12-14 00:00:00",
-    "summary": "決済代行のデジタルガレージやJCBなど4社は、松屋銀座の一部売場で米ドル建てのUSDCと日本円建てのJPYCによるステーブルコイン決済の実証実験を12月14日から2027年2月28日まで実施する。訪日外国人を含む個人が、宝飾・時計などの高額商品をこれらの通貨で支払える。"
-   },
-   "articles": [
-    {
-     "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証 - JinaCoin",
-     "domain": "jinacoin.ne.jp",
-     "url": "https://jinacoin.ne.jp/matsuya-ginza-stablecoin-20261214/",
-     "published_at": "2026-12-14 00:00:00",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でUSDC・JPYC決済、JCBら4社が実証実験開始 - BitTimes",
-     "domain": "bittimes.net",
-     "url": "https://bittimes.net/news/235351.html",
-     "published_at": "2026-12-14 06:19:53",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証実験、12月14日から - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/1655838/",
-     "published_at": "2026-12-14 11:00:02",
-     "collected_at": "2026-12-14 12:43:19"
-    },
-    {
-     "title": "松屋銀座の一部売場でステーブルコイン決済の実証実験 - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/1657278/",
-     "published_at": "2026-12-14 11:20:01",
-     "collected_at": "2026-12-16 21:31:18"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証開始 JCBなど4社がUSDCとJPYCに対応 - Iolite（アイオライト）",
-     "domain": "iolite.net",
-     "url": "https://iolite.net/news/matsuya-ginza-stablecoin-payment-jcb-usdc-jpyc",
-     "published_at": "2026-12-14 11:31:00",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社 - CoinPost",
-     "domain": "coinpost.jp",
-     "url": "https://coinpost.jp/?p=752089",
-     "published_at": "2026-12-14 13:26:18",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社(CoinPost) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/0926771db2c3515768b308e25c1ed37cba8659d3",
-     "published_at": "2026-12-14 13:26:18",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "松屋銀座、USDCとJPYCで店頭決済の実証実験を開始 - CoinPartner",
-     "domain": "coinotaku.com",
-     "url": "https://coinotaku.com/news/articles/258391",
-     "published_at": "2026-12-14 13:47:52",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 (Impress Watch) - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
-     "published_at": "2026-12-14 14:44:21",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 - Impress Watch",
-     "domain": "watch.impress.co.jp",
-     "url": "https://www.watch.impress.co.jp/docs/news/2164563.html",
-     "published_at": "2026-12-14 14:44:21",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施 (あたらしい経済) - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
-     "published_at": "2026-12-14 14:54:58",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でUSDC・JPYCの店頭決済実験、JCBなど4社が2027年2月まで検証 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/c4b297d5-3673-43ca-85d2-20f93c721933",
-     "published_at": "2026-12-14 15:05:17",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/amp/article/zaikei_882210/",
-     "published_at": "2026-12-14 17:14:22",
-     "collected_at": "2026-12-16 21:31:18"
-    },
-    {
-     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/zaikei_882210/",
-     "published_at": "2026-12-14 17:14:22",
-     "collected_at": "2026-12-17 05:59:38"
-    },
-    {
-     "title": "JCB、松屋銀座でUSDC・JPYC決済を実証、一般客も2月末まで利用可 - オトクレ",
-     "domain": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
-     "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/jcb-matsuya-ginza-stablecoin-usdc-jpyc-poc.html",
-     "published_at": "2026-12-14 19:00:00",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "【12/14話題】松屋銀座でUSDCとJPYC決済の実証開始、SBIとKbankがJPYSC活用検証へ、アーサー・ヘイズがアルトコイン4銘柄へ投資拡大など（音声ニュース） - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/634608",
-     "published_at": "2026-12-15 01:08:18",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験 - 日本ネット経済新聞",
-     "domain": "netkeizai.com",
-     "url": "https://netkeizai.com/articles/detail/20908",
-     "published_at": "2026-12-15 07:30:17",
-     "collected_at": "2026-12-17 05:59:38"
-    },
-    {
-     "title": "JCBと松屋など4社、松屋銀座でUSDC・JPYCによる店内ステーブルコイン決済の概念実証を実施 - NEXTMONEY",
-     "domain": "nextmoney.jp",
-     "url": "https://nextmoney.jp/?p=91593",
-     "published_at": "2026-12-15 10:00:07",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済が可能に JCBなど4社が実証実験、USDC・JPYCに対応 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/poitan_198146/",
-     "published_at": "2026-12-15 13:11:32",
-     "collected_at": "2026-12-15 18:59:28"
-    }
-   ]
-  },
-  {
    "event_id": "EVT-20261210-01",
    "burst_start_date": "2026-12-10",
    "first_collected_at": "2026-12-10 11:53:57",
@@ -356,78 +527,6 @@
      "url": "https://finance.biggo.jp/news/b668a40d-d872-4320-b148-c109de2553b5",
      "published_at": "2026-12-10 10:07:24",
      "collected_at": "2026-12-11 14:46:44"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261209-01",
-   "burst_start_date": "2026-12-09",
-   "first_collected_at": "2026-12-09 08:28:53",
-   "last_collected_at": "2026-12-14 12:43:19",
-   "article_count": 7,
-   "tags": [
-    "活用事例",
-    "取扱い・対応",
-    "実証実験",
-    "提携・連携"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 (2026年12月9日掲載) - ライブドアニュース",
-    "domain": "news.livedoor.com",
-    "url": "https://news.livedoor.com/pr_topics/detail/33017832/",
-    "published_at": "2026-12-09 08:10:00",
-    "summary": "x402株式会社がEDINET開示書類をもとにした日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始した。口座開設や月額契約は不要で、証券コード指定と0.75JPYCの決済で財務情報などが取得でき、上場3810社とJ-REIT61銘柄が対象となる。"
-   },
-   "articles": [
-    {
-     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 (2026年12月9日掲載) - ライブドアニュース",
-     "domain": "news.livedoor.com",
-     "url": "https://news.livedoor.com/pr_topics/detail/33017832/",
-     "published_at": "2026-12-09 08:10:00",
-     "collected_at": "2026-12-09 21:31:19"
-    },
-    {
-     "title": "x402株式会社、開示データAPI「EDINET402」α版を公開 - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/1581000/",
-     "published_at": "2026-12-09 08:10:01",
-     "collected_at": "2026-12-10 11:53:57"
-    },
-    {
-     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 - PR TIMES",
-     "domain": "prtimes.jp",
-     "url": "https://prtimes.jp/main/html/rd/p/000000010.000188987.html",
-     "published_at": "2026-12-09 08:10:01",
-     "collected_at": "2026-12-09 08:28:53"
-    },
-    {
-     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始 - RBB TODAY",
-     "domain": "rbbtoday.com",
-     "url": "https://www.rbbtoday.com/release/prtimes2-today/20261209/1421489.html",
-     "published_at": "2026-12-09 22:10:02",
-     "collected_at": "2026-12-12 14:46:09"
-    },
-    {
-     "title": "x402株式会社、EDINETの開示書類をもとにしたx402対応の日本株データを1銘柄ごとにUSDC及びJPYCで購入できる「EDINET402」α版の提供を開始｜Infoseekニュース - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/prtimes_000000010_000188987/",
-     "published_at": "2026-12-11 07:10:00",
-     "collected_at": "2026-12-13 21:31:18"
-    },
-    {
-     "title": "x402社、日本株開示データAPIを公開 1回0.75JPYC - CoinPost",
-     "domain": "coinpost.jp",
-     "url": "https://coinpost.jp/?p=751700",
-     "published_at": "2026-12-11 09:51:10",
-     "collected_at": "2026-12-11 14:46:44"
-    },
-    {
-     "title": "x402社、日本株開示データAPIを公開 1回0.75JPYC(CoinPost) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/213334994c1ecdd11b9ecff8f894f6f9bab2198d",
-     "published_at": "2026-12-11 09:51:10",
-     "collected_at": "2026-12-14 12:43:19"
     }
    ]
   },
@@ -584,77 +683,6 @@
      "url": "https://news.yahoo.co.jp/articles/bf4cbe66ddd1e711ee6cfc41ece7ac440cb44ac9",
      "published_at": "2026-12-11 15:29:39",
      "collected_at": "2026-12-12 14:46:09"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261207-01",
-   "burst_start_date": "2026-12-07",
-   "first_collected_at": "2026-12-07 21:30:45",
-   "last_collected_at": "2026-12-11 14:46:44",
-   "article_count": 7,
-   "tags": [
-    "活用事例",
-    "取扱い・対応",
-    "解説・論説"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "暗号屋、JPYC決済「すてぶるペイ」始動｜売上の即時受け取りを実現 - BitTimes",
-    "domain": "bittimes.net",
-    "url": "https://bittimes.net/news/234566.html",
-    "published_at": "2026-12-07 05:04:15",
-    "summary": "合同会社暗号屋は2026年12月7日、JPYC決済サービス「すてぶるペイ」を正式リリースし、加盟店募集を開始した。購入者が銀行振込で支払い、加盟店が売上をJPYCで即時受け取る仕組みで、初期・月額費用無料、決済手数料は一律5%である。セルフカストディ型を採用し、ウォレット事前準備やガス代の事前負担が不要となっている。"
-   },
-   "articles": [
-    {
-     "title": "暗号屋、JPYC決済「すてぶるペイ」始動｜売上の即時受け取りを実現 - BitTimes",
-     "domain": "bittimes.net",
-     "url": "https://bittimes.net/news/234566.html",
-     "published_at": "2026-12-07 05:04:15",
-     "collected_at": "2026-12-07 21:30:45"
-    },
-    {
-     "title": "暗号屋、銀行振込で使えるステーブルコイン決済「すてぶるペイ（STBLpay）」を正式リリース、加盟店募集を開始 - PR TIMES",
-     "domain": "prtimes.jp",
-     "url": "https://prtimes.jp/main/html/rd/p/000000053.000062107.html",
-     "published_at": "2026-12-07 09:08:48",
-     "collected_at": "2026-12-07 21:30:45"
-    },
-    {
-     "title": "暗号屋、ステーブルコイン決済サービスの本番公開と加盟店募集を開始 - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/1539857/",
-     "published_at": "2026-12-07 15:10:48",
-     "collected_at": "2026-12-07 21:30:45"
-    },
-    {
-     "title": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始（あたらしい経済） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/40b88f32ead62ba263d1bfb4fa4cc4a4f23b50f6",
-     "published_at": "2026-12-08 21:02:34",
-     "collected_at": "2026-12-09 08:28:53"
-    },
-    {
-     "title": "暗号屋が「すてぶるペイ」を一般公開、銀行振込から加盟店の円建てステーブルコイン受取に対応 - DXマガジン",
-     "domain": "dxmagazine.jp",
-     "url": "https://dxmagazine.jp/news/2667ko43/",
-     "published_at": "2026-12-09 12:52:22",
-     "collected_at": "2026-12-09 21:31:19"
-    },
-    {
-     "title": "買い物の支払いは日本円なのに、お店はデジタル通貨で受け取る!? 私たちの支払い方を変える新たな決済サービスとは - DXマガジン",
-     "domain": "dxmagazine.jp",
-     "url": "https://dxmagazine.jp/news/20261209947089/",
-     "published_at": "2026-12-10 06:55:34",
-     "collected_at": "2026-12-10 11:53:57"
-    },
-    {
-     "title": "暗号屋が銀行振込対応のステーブルコイン決済を公開 加盟店募集 - Plus Web3",
-     "domain": "plus-web3.com",
-     "url": "https://plus-web3.com/media/latestnews_1000_11770/",
-     "published_at": "2026-12-10 14:30:00",
-     "collected_at": "2026-12-11 14:46:44"
     }
    ]
   },
