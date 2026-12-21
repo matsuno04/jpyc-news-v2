@@ -1,8 +1,114 @@
 {
- "generated_at": "2026-12-21 02:14:09",
+ "generated_at": "2026-12-21 21:32:35",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261221-02",
+   "burst_start_date": "2026-12-21",
+   "first_collected_at": "2026-12-21 21:31:35",
+   "last_collected_at": "2026-12-21 21:31:35",
+   "article_count": 1,
+   "tags": [
+    "活用事例",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "Curvegrid、ステーブルコインの企業活用を支援 デジタル資産管理基盤を提供 - Plus Web3",
+    "domain": "plus-web3.com",
+    "url": "https://plus-web3.com/media/latestnews_1000_11908/",
+    "published_at": "2026-12-21 16:00:00",
+    "summary": "Curvegrid株式会社は、企業向け財務管理プラットフォーム「NeoCB」の提供開始を発表した。MPC技術を採用したノンカストディ型ウォレットにより、複数ブロックチェーン上のデジタル資産やステーブルコインを一元管理し、企業の財務業務効率化を支援する。"
+   },
+   "articles": [
+    {
+     "title": "Curvegrid、ステーブルコインの企業活用を支援 デジタル資産管理基盤を提供 - Plus Web3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1000_11908/",
+     "published_at": "2026-12-21 16:00:00",
+     "collected_at": "2026-12-21 21:31:35"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261221-01",
+   "burst_start_date": "2026-12-21",
+   "first_collected_at": "2026-12-21 21:31:35",
+   "last_collected_at": "2026-12-21 21:31:35",
+   "article_count": 1,
+   "tags": [
+    "制度・規制",
+    "解説・論説"
+   ],
+   "tags_mode": "制度・規制",
+   "representative": {
+    "title": "自己保管ウォレットの民間認証、入出金の制限は必要か──主要論点を整理 - NADA NEWS",
+    "domain": "nadanews.com",
+    "url": "https://www.nadanews.com/397429/",
+    "published_at": "2026-12-21 14:15:21",
+    "summary": "日本暗号資産ビジネス協会（JCBA）が金融庁の研究会で提案した民間認証制度により、取引所や金融機関の入出金先を認証済みの自己保管型ウォレットに限る案について、X上で議論が起きている。JCBA理事のJPYC代表取締役・岡部氏や業界関係者から、入出金制限の必要性や実効性、民間ルール強制の懸念が示されている。"
+   },
+   "articles": [
+    {
+     "title": "自己保管ウォレットの民間認証、入出金の制限は必要か──主要論点を整理 - NADA NEWS",
+     "domain": "nadanews.com",
+     "url": "https://www.nadanews.com/397429/",
+     "published_at": "2026-12-21 14:15:21",
+     "collected_at": "2026-12-21 21:31:35"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261209-02",
+   "burst_start_date": "2026-12-09",
+   "first_collected_at": "2026-12-10 11:53:57",
+   "last_collected_at": "2026-12-21 21:31:35",
+   "article_count": 4,
+   "tags": [
+    "活用事例",
+    "取扱い・対応",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "LINE NEXT、「Unifi mini」で韓国の空港鉄道「AREX」直通列車チケットの販売を開始 - PR TIMES",
+    "domain": "prtimes.com",
+    "url": "https://prtimes.com/main/html/rd/p/000000041.000145432.html",
+    "published_at": "2026-12-09 17:00:00",
+    "summary": "LINE NEXTが提供するLINEミニアプリ版ウォレット「Unifi mini」で、韓国空港鉄道AREXの直通列車チケット販売を2026年12月8日より開始した。チケット購入から座席指定、QR乗車券発行までをLINEアプリ内で完結でき、決済手段としてJPYCとクレジットカードに対応している。"
+   },
+   "articles": [
+    {
+     "title": "LINE NEXT、「Unifi mini」で韓国の空港鉄道「AREX」直通列車チケットの販売を開始 - PR TIMES",
+     "domain": "prtimes.com",
+     "url": "https://prtimes.com/main/html/rd/p/000000041.000145432.html",
+     "published_at": "2026-12-09 17:00:00",
+     "collected_at": "2026-12-21 21:31:35"
+    },
+    {
+     "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC(NADA NEWS) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
+     "published_at": "2026-12-09 17:03:43",
+     "collected_at": "2026-12-10 11:53:57"
+    },
+    {
+     "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC (NADA NEWS) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
+     "published_at": "2026-12-09 17:03:43",
+     "collected_at": "2026-12-10 11:53:57"
+    },
+    {
+     "title": "LINE NEXT、韓国の空港鉄道「AREX」乗車券を販売開始、JPYC決済に対応（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/bf4cbe66ddd1e711ee6cfc41ece7ac440cb44ac9",
+     "published_at": "2026-12-11 15:29:39",
+     "collected_at": "2026-12-12 14:46:09"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261214-01",
    "burst_start_date": "2026-12-14",
@@ -639,49 +745,6 @@
      "domain": "news.infoseek.co.jp",
      "url": "https://news.infoseek.co.jp/article/prtimes_000000088_000055051/",
      "published_at": "2026-12-11 05:40:00",
-     "collected_at": "2026-12-12 14:46:09"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261209-02",
-   "burst_start_date": "2026-12-09",
-   "first_collected_at": "2026-12-10 11:53:57",
-   "last_collected_at": "2026-12-12 14:46:09",
-   "article_count": 3,
-   "tags": [
-    "活用事例",
-    "提携・連携",
-    "取扱い・対応"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC(NADA NEWS) - Yahoo!ファイナンス",
-    "domain": "finance.yahoo.co.jp",
-    "url": "https://finance.yahoo.co.jp/news/detail/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
-    "published_at": "2026-12-09 17:03:43",
-    "summary": "LINE NEXTは、LINEのミニアプリ「Unifi mini」で韓国の空港鉄道AREXの切符販売を12月8日から開始し、支払い方法にJPYCを加えた。仁川国際空港とソウル駅を結ぶ直通列車の切符が片道1万1500ウォン相当で購入でき、今後韓国旅行での利用場面を拡大する方針である。"
-   },
-   "articles": [
-    {
-     "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC(NADA NEWS) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
-     "published_at": "2026-12-09 17:03:43",
-     "collected_at": "2026-12-10 11:53:57"
-    },
-    {
-     "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC (NADA NEWS) - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
-     "published_at": "2026-12-09 17:03:43",
-     "collected_at": "2026-12-10 11:53:57"
-    },
-    {
-     "title": "LINE NEXT、韓国の空港鉄道「AREX」乗車券を販売開始、JPYC決済に対応（あたらしい経済） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/bf4cbe66ddd1e711ee6cfc41ece7ac440cb44ac9",
-     "published_at": "2026-12-11 15:29:39",
      "collected_at": "2026-12-12 14:46:09"
     }
    ]
