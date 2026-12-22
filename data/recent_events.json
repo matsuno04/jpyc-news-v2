@@ -1,8 +1,43 @@
 {
- "generated_at": "2026-12-22 06:00:54",
+ "generated_at": "2026-12-23 04:13:03",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261221-01",
+   "burst_start_date": "2026-12-21",
+   "first_collected_at": "2026-12-21 21:31:35",
+   "last_collected_at": "2026-12-23 04:12:40",
+   "article_count": 2,
+   "tags": [
+    "制度・規制",
+    "解説・論説"
+   ],
+   "tags_mode": "制度・規制",
+   "representative": {
+    "title": "自己保管ウォレットの民間認証、入出金の制限は必要か──主要論点を整理 | NADA NEWS（ナダ・ニュース） - Howl.link",
+    "domain": "t.co",
+    "url": "https://t.co/tSJEbVKFFD",
+    "published_at": "2026-12-21 14:15:21",
+    "summary": "金融庁の研究会でJCBAが提案した自己保管型ウォレットの民間認証制度について、X上で議論が広がっている。認証済みウォレットのみに入出金を限る案に対し、岡部典孝氏や加納裕三氏ら業界関係者から、実効性の疑問や利用者への過度な制限を懸念する声が上がっている。"
+   },
+   "articles": [
+    {
+     "title": "自己保管ウォレットの民間認証、入出金の制限は必要か──主要論点を整理 | NADA NEWS（ナダ・ニュース） - Howl.link",
+     "domain": "t.co",
+     "url": "https://t.co/tSJEbVKFFD",
+     "published_at": "2026-12-21 14:15:21",
+     "collected_at": "2026-12-23 04:12:40"
+    },
+    {
+     "title": "自己保管ウォレットの民間認証、入出金の制限は必要か──主要論点を整理 - NADA NEWS",
+     "domain": "nadanews.com",
+     "url": "https://www.nadanews.com/397429/",
+     "published_at": "2026-12-21 14:15:21",
+     "collected_at": "2026-12-21 21:31:35"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261222-01",
    "burst_start_date": "2026-12-22",
@@ -55,34 +90,6 @@
      "domain": "plus-web3.com",
      "url": "https://plus-web3.com/media/latestnews_1000_11908/",
      "published_at": "2026-12-21 16:00:00",
-     "collected_at": "2026-12-21 21:31:35"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261221-01",
-   "burst_start_date": "2026-12-21",
-   "first_collected_at": "2026-12-21 21:31:35",
-   "last_collected_at": "2026-12-21 21:31:35",
-   "article_count": 1,
-   "tags": [
-    "制度・規制",
-    "解説・論説"
-   ],
-   "tags_mode": "制度・規制",
-   "representative": {
-    "title": "自己保管ウォレットの民間認証、入出金の制限は必要か──主要論点を整理 - NADA NEWS",
-    "domain": "nadanews.com",
-    "url": "https://www.nadanews.com/397429/",
-    "published_at": "2026-12-21 14:15:21",
-    "summary": "日本暗号資産ビジネス協会（JCBA）が金融庁の研究会で提案した民間認証制度により、取引所や金融機関の入出金先を認証済みの自己保管型ウォレットに限る案について、X上で議論が起きている。JCBA理事のJPYC代表取締役・岡部氏や業界関係者から、入出金制限の必要性や実効性、民間ルール強制の懸念が示されている。"
-   },
-   "articles": [
-    {
-     "title": "自己保管ウォレットの民間認証、入出金の制限は必要か──主要論点を整理 - NADA NEWS",
-     "domain": "nadanews.com",
-     "url": "https://www.nadanews.com/397429/",
-     "published_at": "2026-12-21 14:15:21",
      "collected_at": "2026-12-21 21:31:35"
     }
    ]
