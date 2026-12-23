@@ -1,8 +1,197 @@
 {
- "generated_at": "2026-12-23 21:32:08",
+ "generated_at": "2026-12-24 03:58:18",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261223-01",
+   "burst_start_date": "2026-12-23",
+   "first_collected_at": "2026-12-23 21:31:14",
+   "last_collected_at": "2026-12-24 03:56:56",
+   "article_count": 12,
+   "tags": [
+    "発行・資金",
+    "市場・統計"
+   ],
+   "tags_mode": "発行・資金",
+   "representative": {
+    "title": "日本円ステーブルコイン「JPYC」、シリーズB追加資金調達を実施、同ラウンドの累計調達額は約66億円に - ライブドアニュース",
+    "domain": "news.livedoor.com",
+    "url": "https://news.livedoor.com/pr_topics/detail/33131722/",
+    "published_at": "2026-12-23 10:00:00",
+    "summary": "JPYC社がシリーズBの追加資金調達を実施し、ペガサス・テック・ベンチャーズから出資を受けた。シリーズB全体の累計調達額は約66億円となり、調達資金は金融とweb3のエコシステム拡大およびJPYCの社会実装加速に充てられる。"
+   },
+   "articles": [
+    {
+     "title": "日本円ステーブルコイン「JPYC」、シリーズB追加資金調達を実施、同ラウンドの累計調達額は約66億円に - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/pr_topics/detail/33131722/",
+     "published_at": "2026-12-23 10:00:00",
+     "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "JPYC、ペガサス・テック・ベンチャーズから追加調達 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1806953/",
+     "published_at": "2026-12-23 10:00:03",
+     "collected_at": "2026-12-23 21:31:14"
+    },
+    {
+     "title": "日本円ステーブルコイン「JPYC」、シリーズB追加資金調達を実施、同ラウンドの累計調達額は約66億円に - PR TIMES",
+     "domain": "prtimes.com",
+     "url": "https://prtimes.com/main/html/rd/p/000000337.000054018.html",
+     "published_at": "2026-12-23 10:00:03",
+     "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "JPYC、シリーズB累計約66億円に 米ペガサス・テックが新規出資 - CoinPost",
+     "domain": "coinpost.jp",
+     "url": "https://coinpost.jp/?p=753284",
+     "published_at": "2026-12-23 10:28:30",
+     "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "JPYC、シリーズB累計約66億円に 米ペガサス・テックが新規出資(CoinPost) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/0e71152f61b955f8965efc7fcf5dc28a3267c034",
+     "published_at": "2026-12-23 10:28:30",
+     "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "JPYC、米Pegasus Tech Venturesから追加調達、シリーズBの累計調達額は約66億円に - Howl.link",
+     "domain": "t.co",
+     "url": "https://t.co/cEZ5zhvuLg",
+     "published_at": "2026-12-23 11:28:20",
+     "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "円建てステーブルコインのJPYC、シリーズBで累計約66億円を調達 - CoinPartner",
+     "domain": "coinotaku.com",
+     "url": "https://coinotaku.com/news/articles/258946",
+     "published_at": "2026-12-23 11:53:32",
+     "collected_at": "2026-12-23 21:31:14"
+    },
+    {
+     "title": "JPYC、シリーズB累計約66億円に。ペガサスから追加調達 (あたらしい経済) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/b781a85d6d4c2ea53633277f38fdbf1668f913f9",
+     "published_at": "2026-12-23 12:47:40",
+     "collected_at": "2026-12-23 21:31:14"
+    },
+    {
+     "title": "JPYC、シリーズB調達額が約66億円に 米ペガサス・テックが新規参画 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/f6248936-af40-4202-a200-071f51797319",
+     "published_at": "2026-12-23 13:05:38",
+     "collected_at": "2026-12-23 21:31:14"
+    },
+    {
+     "title": "【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/636655",
+     "published_at": "2026-12-23 20:14:23",
+     "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "日本円ステーブルコインの「JPYC」、追加資金調達で国内外の利用拡大へ - 千葉テレビ放送株式会社",
+     "domain": "chiba-tv.com",
+     "url": "https://www.chiba-tv.com/plus/detail/2026122351786",
+     "published_at": "2026-12-23 21:39:22",
+     "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "日本円ステーブルコインの「JPYC」、追加資金調達で国内外の利用拡大へ (2026年12月23日掲載) - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/topics/detail/33138766/",
+     "published_at": "2026-12-24 01:42:09",
+     "collected_at": "2026-12-24 03:56:56"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261222-02",
+   "burst_start_date": "2026-12-22",
+   "first_collected_at": "2026-12-24 03:56:56",
+   "last_collected_at": "2026-12-24 03:56:56",
+   "article_count": 1,
+   "tags": [
+    "取扱い・対応"
+   ],
+   "tags_mode": "取扱い・対応",
+   "representative": {
+    "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入 - Dellows News",
+    "domain": "news.dellows.jp",
+    "url": "https://news.dellows.jp/1443929/",
+    "published_at": "2026-12-22 18:59:12",
+    "summary": "株式会社pafinは、暗号資産の損益計算サービス「クリプタクト」の有料プランにUSDCとJPYCによる決済を導入した。BitPayの日本向けサービス終了を受け、ユーザーのウォレットから直接送金するP2P型の仕組みを自社開発し、Polygonネットワークに対応している。"
+   },
+   "articles": [
+    {
+     "title": "クリプタクト、有料プランにUSDC・JPYC決済を導入 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1443929/",
+     "published_at": "2026-12-22 18:59:12",
+     "collected_at": "2026-12-24 03:56:56"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261209-02",
+   "burst_start_date": "2026-12-09",
+   "first_collected_at": "2026-12-10 11:53:57",
+   "last_collected_at": "2026-12-24 03:56:56",
+   "article_count": 5,
+   "tags": [
+    "活用事例",
+    "取扱い・対応",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "LINE NEXT、「Unifi mini」で韓国の空港鉄道「AREX」直通列車チケットの販売を開始 - PR TIMES",
+    "domain": "prtimes.com",
+    "url": "https://prtimes.com/main/html/rd/p/000000041.000145432.html",
+    "published_at": "2026-12-09 17:00:00",
+    "summary": "LINE NEXTが提供するLINEミニアプリ版ウォレット「Unifi mini」で、韓国空港鉄道AREXの直通列車チケット販売を2026年12月8日より開始した。チケット購入から座席指定、QR乗車券発行までをLINEアプリ内で完結でき、決済手段としてJPYCとクレジットカードに対応している。"
+   },
+   "articles": [
+    {
+     "title": "LINE NEXT、「Unifi mini」で韓国の空港鉄道「AREX」直通列車チケットの販売を開始 - PR TIMES",
+     "domain": "prtimes.com",
+     "url": "https://prtimes.com/main/html/rd/p/000000041.000145432.html",
+     "published_at": "2026-12-09 17:00:00",
+     "collected_at": "2026-12-21 21:31:35"
+    },
+    {
+     "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC(NADA NEWS) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
+     "published_at": "2026-12-09 17:03:43",
+     "collected_at": "2026-12-10 11:53:57"
+    },
+    {
+     "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC (NADA NEWS) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
+     "published_at": "2026-12-09 17:03:43",
+     "collected_at": "2026-12-10 11:53:57"
+    },
+    {
+     "title": "LINE NEXT、韓国の空港鉄道「AREX」乗車券を販売開始、JPYC決済に対応（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/bf4cbe66ddd1e711ee6cfc41ece7ac440cb44ac9",
+     "published_at": "2026-12-11 15:29:39",
+     "collected_at": "2026-12-12 14:46:09"
+    },
+    {
+     "title": "LINEで韓国空港鉄道の乗車券販売開始 JPYC決済にも対応 - Plus Web3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1000_11832/",
+     "published_at": "2026-12-23 19:20:00",
+     "collected_at": "2026-12-24 03:56:56"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261223-02",
    "burst_start_date": "2026-12-23",
@@ -34,54 +223,6 @@
      "domain": "news.dellows.jp",
      "url": "https://news.dellows.jp/1813470/",
      "published_at": "2026-12-23 11:30:01",
-     "collected_at": "2026-12-23 21:31:14"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261223-01",
-   "burst_start_date": "2026-12-23",
-   "first_collected_at": "2026-12-23 21:31:14",
-   "last_collected_at": "2026-12-23 21:31:14",
-   "article_count": 4,
-   "tags": [
-    "発行・資金"
-   ],
-   "tags_mode": "発行・資金",
-   "representative": {
-    "title": "JPYC、ペガサス・テック・ベンチャーズから追加調達 - Dellows News",
-    "domain": "news.dellows.jp",
-    "url": "https://news.dellows.jp/1806953/",
-    "published_at": "2026-12-23 10:00:03",
-    "summary": "JPYC株式会社がペガサス・テック・ベンチャーズからシリーズB追加ラウンドで資金を調達し、シリーズB累計調達額は約66億円となった。累計発行額は130億円を突破し、金融とweb3領域でのエコシステム拡大とJPYCの社会実装加速に充当される。"
-   },
-   "articles": [
-    {
-     "title": "JPYC、ペガサス・テック・ベンチャーズから追加調達 - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/1806953/",
-     "published_at": "2026-12-23 10:00:03",
-     "collected_at": "2026-12-23 21:31:14"
-    },
-    {
-     "title": "円建てステーブルコインのJPYC、シリーズBで累計約66億円を調達 - CoinPartner",
-     "domain": "coinotaku.com",
-     "url": "https://coinotaku.com/news/articles/258946",
-     "published_at": "2026-12-23 11:53:32",
-     "collected_at": "2026-12-23 21:31:14"
-    },
-    {
-     "title": "JPYC、シリーズB累計約66億円に。ペガサスから追加調達 (あたらしい経済) - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/b781a85d6d4c2ea53633277f38fdbf1668f913f9",
-     "published_at": "2026-12-23 12:47:40",
-     "collected_at": "2026-12-23 21:31:14"
-    },
-    {
-     "title": "JPYC、シリーズB調達額が約66億円に 米ペガサス・テックが新規参画 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/f6248936-af40-4202-a200-071f51797319",
-     "published_at": "2026-12-23 13:05:38",
      "collected_at": "2026-12-23 21:31:14"
     }
    ]
@@ -174,56 +315,6 @@
      "url": "https://plus-web3.com/media/latestnews_1000_11908/",
      "published_at": "2026-12-21 16:00:00",
      "collected_at": "2026-12-21 21:31:35"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261209-02",
-   "burst_start_date": "2026-12-09",
-   "first_collected_at": "2026-12-10 11:53:57",
-   "last_collected_at": "2026-12-21 21:31:35",
-   "article_count": 4,
-   "tags": [
-    "活用事例",
-    "取扱い・対応",
-    "提携・連携"
-   ],
-   "tags_mode": "活用事例",
-   "representative": {
-    "title": "LINE NEXT、「Unifi mini」で韓国の空港鉄道「AREX」直通列車チケットの販売を開始 - PR TIMES",
-    "domain": "prtimes.com",
-    "url": "https://prtimes.com/main/html/rd/p/000000041.000145432.html",
-    "published_at": "2026-12-09 17:00:00",
-    "summary": "LINE NEXTが提供するLINEミニアプリ版ウォレット「Unifi mini」で、韓国空港鉄道AREXの直通列車チケット販売を2026年12月8日より開始した。チケット購入から座席指定、QR乗車券発行までをLINEアプリ内で完結でき、決済手段としてJPYCとクレジットカードに対応している。"
-   },
-   "articles": [
-    {
-     "title": "LINE NEXT、「Unifi mini」で韓国の空港鉄道「AREX」直通列車チケットの販売を開始 - PR TIMES",
-     "domain": "prtimes.com",
-     "url": "https://prtimes.com/main/html/rd/p/000000041.000145432.html",
-     "published_at": "2026-12-09 17:00:00",
-     "collected_at": "2026-12-21 21:31:35"
-    },
-    {
-     "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC(NADA NEWS) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
-     "published_at": "2026-12-09 17:03:43",
-     "collected_at": "2026-12-10 11:53:57"
-    },
-    {
-     "title": "仁川空港からソウルへの列車の切符をJPYCで買えるように──韓国旅行とステーブルコインJPYC (NADA NEWS) - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/c532ab3a1b8fb2798ba5edf34d665602fe004cb4",
-     "published_at": "2026-12-09 17:03:43",
-     "collected_at": "2026-12-10 11:53:57"
-    },
-    {
-     "title": "LINE NEXT、韓国の空港鉄道「AREX」乗車券を販売開始、JPYC決済に対応（あたらしい経済） - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/bf4cbe66ddd1e711ee6cfc41ece7ac440cb44ac9",
-     "published_at": "2026-12-11 15:29:39",
-     "collected_at": "2026-12-12 14:46:09"
     }
    ]
   },
