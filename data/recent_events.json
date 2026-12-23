@@ -1,8 +1,91 @@
 {
- "generated_at": "2026-12-23 04:13:03",
+ "generated_at": "2026-12-23 21:32:08",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261223-02",
+   "burst_start_date": "2026-12-23",
+   "first_collected_at": "2026-12-23 21:31:14",
+   "last_collected_at": "2026-12-23 21:31:14",
+   "article_count": 2,
+   "tags": [
+    "活用事例",
+    "実証実験"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "Datachain Walletを活用し、学生向けハッカソン「Tornado 2026」で賞金としてJPYCを送付 - Infoseek",
+    "domain": "news.infoseek.co.jp",
+    "url": "https://news.infoseek.co.jp/article/prtimes_000000094_000055051/",
+    "published_at": "2026-12-23 11:30:00",
+    "summary": "株式会社Datachainが開発する法人向けWeb3ウォレット「Datachain Wallet」が、学生向けハッカソン「Tornado 2026」の賞金送付に利用されており、受賞した学生がJPYCを賞金として受け取ることで、ステーブルコインの実際の利用体験ができるようになっている。Datachainは本ハッカソンに公式パートナーとして参画し、若い世代のブロックチェーンやステーブルコイン理解の向上を支援している。"
+   },
+   "articles": [
+    {
+     "title": "Datachain Walletを活用し、学生向けハッカソン「Tornado 2026」で賞金としてJPYCを送付 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000094_000055051/",
+     "published_at": "2026-12-23 11:30:00",
+     "collected_at": "2026-12-23 21:31:14"
+    },
+    {
+     "title": "Tornado 2026の賞金送付にDatachain Walletを活用 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1813470/",
+     "published_at": "2026-12-23 11:30:01",
+     "collected_at": "2026-12-23 21:31:14"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261223-01",
+   "burst_start_date": "2026-12-23",
+   "first_collected_at": "2026-12-23 21:31:14",
+   "last_collected_at": "2026-12-23 21:31:14",
+   "article_count": 4,
+   "tags": [
+    "発行・資金"
+   ],
+   "tags_mode": "発行・資金",
+   "representative": {
+    "title": "JPYC、ペガサス・テック・ベンチャーズから追加調達 - Dellows News",
+    "domain": "news.dellows.jp",
+    "url": "https://news.dellows.jp/1806953/",
+    "published_at": "2026-12-23 10:00:03",
+    "summary": "JPYC株式会社がペガサス・テック・ベンチャーズからシリーズB追加ラウンドで資金を調達し、シリーズB累計調達額は約66億円となった。累計発行額は130億円を突破し、金融とweb3領域でのエコシステム拡大とJPYCの社会実装加速に充当される。"
+   },
+   "articles": [
+    {
+     "title": "JPYC、ペガサス・テック・ベンチャーズから追加調達 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1806953/",
+     "published_at": "2026-12-23 10:00:03",
+     "collected_at": "2026-12-23 21:31:14"
+    },
+    {
+     "title": "円建てステーブルコインのJPYC、シリーズBで累計約66億円を調達 - CoinPartner",
+     "domain": "coinotaku.com",
+     "url": "https://coinotaku.com/news/articles/258946",
+     "published_at": "2026-12-23 11:53:32",
+     "collected_at": "2026-12-23 21:31:14"
+    },
+    {
+     "title": "JPYC、シリーズB累計約66億円に。ペガサスから追加調達 (あたらしい経済) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/b781a85d6d4c2ea53633277f38fdbf1668f913f9",
+     "published_at": "2026-12-23 12:47:40",
+     "collected_at": "2026-12-23 21:31:14"
+    },
+    {
+     "title": "JPYC、シリーズB調達額が約66億円に 米ペガサス・テックが新規参画 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/f6248936-af40-4202-a200-071f51797319",
+     "published_at": "2026-12-23 13:05:38",
+     "collected_at": "2026-12-23 21:31:14"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261221-01",
    "burst_start_date": "2026-12-21",
@@ -1587,99 +1670,6 @@
      "url": "https://finance.biggo.jp/news/633b1b4b-62e3-47ff-a633-189d36bcf980",
      "published_at": "2026-11-27 22:55:41",
      "collected_at": "2026-11-28 06:06:43"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261112-02",
-   "burst_start_date": "2026-11-12",
-   "first_collected_at": "2026-11-23 04:29:18",
-   "last_collected_at": "2026-11-23 04:29:18",
-   "article_count": 1,
-   "tags": [
-    "提携・連携",
-    "解説・論説"
-   ],
-   "tags_mode": "提携・連携",
-   "representative": {
-    "title": "ステーブルコイン、トークン化預金、CBDC──「お金」はどう変わるのか - NADA NEWS",
-    "domain": "nadanews.com",
-    "url": "https://www.nadanews.com/390844/",
-    "published_at": "2026-11-12 11:00:00",
-    "summary": "JPYCを含む金融機関・企業が登壇する「NIKKEI・NADAデジタルアセットカンファレンス2026」が2026年11月20日に開催される。本カンファレンスでは、ステーブルコイン、トークン化預金、CBDCなどのデジタルマネーの役割の違いと、決済・金融インフラの未来について複数のセッションを通じて議論される。"
-   },
-   "articles": [
-    {
-     "title": "ステーブルコイン、トークン化預金、CBDC──「お金」はどう変わるのか - NADA NEWS",
-     "domain": "nadanews.com",
-     "url": "https://www.nadanews.com/390844/",
-     "published_at": "2026-11-12 11:00:00",
-     "collected_at": "2026-11-23 04:29:18"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261112-01",
-   "burst_start_date": "2026-11-12",
-   "first_collected_at": "2026-11-23 04:29:18",
-   "last_collected_at": "2026-11-23 04:29:18",
-   "article_count": 1,
-   "tags": [
-    "実証実験",
-    "提携・連携",
-    "解説・論説"
-   ],
-   "tags_mode": "実証実験",
-   "representative": {
-    "title": "『ブロックチェーンが沖縄県の重点分野』。人々の役に立てる仕組みへ｜砂川惠一郎 - JIJICO",
-    "domain": "mbp-japan.com",
-    "url": "https://mbp-japan.com/okinawa/btckyokai/column/5243245/",
-    "published_at": "2026-11-12 00:00:00",
-    "summary": "沖縄県が令和9年度の重点テーマにブロックチェーンの実証支援を新たに盛り込み、観光や地域決済への活用を視野に入れていることが発表された。JPYCを使った決済手数料削減分を地域プロジェクトや住民へ還元する仕組みの構築について、JPYC株式会社の岡部典孝氏に取材した内容を、筆者が解説している。"
-   },
-   "articles": [
-    {
-     "title": "『ブロックチェーンが沖縄県の重点分野』。人々の役に立てる仕組みへ｜砂川惠一郎 - JIJICO",
-     "domain": "mbp-japan.com",
-     "url": "https://mbp-japan.com/okinawa/btckyokai/column/5243245/",
-     "published_at": "2026-11-12 00:00:00",
-     "collected_at": "2026-11-23 04:29:18"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261111-03",
-   "burst_start_date": "2026-11-11",
-   "first_collected_at": "2026-11-12 04:31:51",
-   "last_collected_at": "2026-11-23 04:29:18",
-   "article_count": 2,
-   "tags": [
-    "提携・連携",
-    "取扱い・対応",
-    "市場・統計"
-   ],
-   "tags_mode": "提携・連携",
-   "representative": {
-    "title": "デジタルガレージ、ステーブルコイン決済の普及・社会実装を加速。Circle関連会社と基本合意を締結 - ｄメニューニュース",
-    "domain": "topics.smt.docomo.ne.jp",
-    "url": "https://topics.smt.docomo.ne.jp/amp/article/netshop_impress/trend/netshop_impress-netshop.impress.co.jp_node_17021",
-    "published_at": "2026-11-11 09:30:00",
-    "summary": "デジタルガレージは米Circle Internet Groupの関連会社と基本合意書を締結し、決済基盤「DG SPS」をCircleのブロックチェーン「Arc」に対応させた。これによりUSDC決済を追加開発なしで利用できる環境を整備し、JCBへの提供を開始するとともに、実店舗やEC での決済普及を目指す。"
-   },
-   "articles": [
-    {
-     "title": "デジタルガレージ、ステーブルコイン決済の普及・社会実装を加速。Circle関連会社と基本合意を締結 - ｄメニューニュース",
-     "domain": "topics.smt.docomo.ne.jp",
-     "url": "https://topics.smt.docomo.ne.jp/amp/article/netshop_impress/trend/netshop_impress-netshop.impress.co.jp_node_17021",
-     "published_at": "2026-11-11 09:30:00",
-     "collected_at": "2026-11-12 04:31:51"
-    },
-    {
-     "title": "デジタルガレージ、ステーブルコイン決済の普及・社会実装を加速。Circle関連会社と基本合意を締結 - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/893026652826e68d8c5adc9548b42f9871e0035c",
-     "published_at": "2026-11-11 17:31:04",
-     "collected_at": "2026-11-23 04:29:18"
     }
    ]
   }
