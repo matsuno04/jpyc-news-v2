@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 03:58:18",
+ "generated_at": "2026-12-24 21:31:37",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,11 +7,13 @@
    "event_id": "EVT-20261223-01",
    "burst_start_date": "2026-12-23",
    "first_collected_at": "2026-12-23 21:31:14",
-   "last_collected_at": "2026-12-24 03:56:56",
-   "article_count": 12,
+   "last_collected_at": "2026-12-24 21:31:09",
+   "article_count": 13,
    "tags": [
     "発行・資金",
-    "市場・統計"
+    "市場・統計",
+    "活用事例",
+    "取扱い・対応"
    ],
    "tags_mode": "発行・資金",
    "representative": {
@@ -105,6 +107,13 @@
      "url": "https://news.livedoor.com/topics/detail/33138766/",
      "published_at": "2026-12-24 01:42:09",
      "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "日本円ステーブルコインの「JPYC」、追加資金調達で国内外の利用拡大へ - ライブドアニュース",
+     "domain": "news.livedoor.com",
+     "url": "https://news.livedoor.com/article/detail/33138766/",
+     "published_at": "2026-12-24 12:22:08",
+     "collected_at": "2026-12-24 21:31:09"
     }
    ]
   },
