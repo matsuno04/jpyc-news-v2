@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 21:31:37",
+ "generated_at": "2026-12-25 03:40:23",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,11 +7,12 @@
    "event_id": "EVT-20261223-01",
    "burst_start_date": "2026-12-23",
    "first_collected_at": "2026-12-23 21:31:14",
-   "last_collected_at": "2026-12-24 21:31:09",
-   "article_count": 13,
+   "last_collected_at": "2026-12-25 03:39:59",
+   "article_count": 15,
    "tags": [
     "発行・資金",
     "市場・統計",
+    "解説・論説",
     "活用事例",
     "取扱い・対応"
    ],
@@ -102,11 +103,25 @@
      "collected_at": "2026-12-24 03:56:56"
     },
     {
+     "title": "JPYC、シリコンバレーのVCから資金調達──シリーズBの累計は約66億円に - JinaCoin",
+     "domain": "jinacoin.ne.jp",
+     "url": "https://jinacoin.ne.jp/jpyc-funding-20261224/",
+     "published_at": "2026-12-24 00:00:00",
+     "collected_at": "2026-12-25 03:39:59"
+    },
+    {
      "title": "日本円ステーブルコインの「JPYC」、追加資金調達で国内外の利用拡大へ (2026年12月23日掲載) - ライブドアニュース",
      "domain": "news.livedoor.com",
      "url": "https://news.livedoor.com/topics/detail/33138766/",
      "published_at": "2026-12-24 01:42:09",
      "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "ETFのトークン化、JPYC、暗号資産デリバティブ 12月23日の国内4発表はどこまで決まった？ - innovaTopia",
+     "domain": "innovatopia.jp",
+     "url": "https://innovatopia.jp/blockchain/blockchain-news/123887/",
+     "published_at": "2026-12-24 08:50:00",
+     "collected_at": "2026-12-25 03:39:59"
     },
     {
      "title": "日本円ステーブルコインの「JPYC」、追加資金調達で国内外の利用拡大へ - ライブドアニュース",
