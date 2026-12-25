@@ -1,20 +1,126 @@
 {
- "generated_at": "2026-12-25 03:40:23",
+ "generated_at": "2026-12-25 21:32:21",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
   {
+   "event_id": "EVT-20261225-02",
+   "burst_start_date": "2026-12-25",
+   "first_collected_at": "2026-12-25 21:30:55",
+   "last_collected_at": "2026-12-25 21:30:55",
+   "article_count": 2,
+   "tags": [
+    "リスク・懸念"
+   ],
+   "tags_mode": "リスク・懸念",
+   "representative": {
+    "title": "JPYC代表、配布うたう外部キャンペーンに警告「一切関係ありません」──IZAKA-YA関連との指摘も - Howl.link",
+    "domain": "t.co",
+    "url": "https://t.co/oTN05jRu9e",
+    "published_at": "2026-12-25 12:17:33",
+    "summary": "JPYC代表の岡部典孝氏は、JPYCの配布をうたう外部キャンペーン（キャッシュバックサービス「KING and QUEEN」と暗号資産レンディングサービス「IZAKA-YA」）について、「JPYCとは一切関係ありません」と警告した。IZAKA-YAは8月に出金問題が相次ぎ、金融庁が9月1日に無登録で暗号資産交換業を行っていたとして警告を出していた。"
+   },
+   "articles": [
+    {
+     "title": "JPYC代表、配布うたう外部キャンペーンに警告「一切関係ありません」──IZAKA-YA関連との指摘も - Howl.link",
+     "domain": "t.co",
+     "url": "https://t.co/oTN05jRu9e",
+     "published_at": "2026-12-25 12:17:33",
+     "collected_at": "2026-12-25 21:30:55"
+    },
+    {
+     "title": "円連動ステーブルコインJPYC、外部の紹介キャンペーンに発行元が「一切無関係」と警告 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/e065d54c-d19b-4975-8183-bf279e35f736",
+     "published_at": "2026-12-25 13:35:08",
+     "collected_at": "2026-12-25 21:30:55"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261225-01",
+   "burst_start_date": "2026-12-25",
+   "first_collected_at": "2026-12-25 21:30:55",
+   "last_collected_at": "2026-12-25 21:30:55",
+   "article_count": 7,
+   "tags": [
+    "提携・連携",
+    "活用事例",
+    "取扱い・対応",
+    "市場・統計"
+   ],
+   "tags_mode": "提携・連携",
+   "representative": {
+    "title": "全国51拠点のバーチャルオフィス、利用料のJPYC払い導入へ──来年2月ごろ - JinaCoin",
+    "domain": "jinacoin.ne.jp",
+    "url": "https://jinacoin.ne.jp/jpyc-1sbc-20261225/",
+    "published_at": "2026-12-25 00:00:00",
+    "summary": "全国51拠点のバーチャルオフィスを運営するワンストップビジネスセンターは、月額利用料をJPYCで支払えるようにすると発表した。2027年2月ごろの開始を予定しており、JPYCで支払う会員向けの割引も行う。同社はJPYC株式会社と業務提携し、社内経費精算にもJPYCを使用する予定である。"
+   },
+   "articles": [
+    {
+     "title": "全国51拠点のバーチャルオフィス、利用料のJPYC払い導入へ──来年2月ごろ - JinaCoin",
+     "domain": "jinacoin.ne.jp",
+     "url": "https://jinacoin.ne.jp/jpyc-1sbc-20261225/",
+     "published_at": "2026-12-25 00:00:00",
+     "collected_at": "2026-12-25 21:30:55"
+    },
+    {
+     "title": "バーチャルオフィス大手「JPYC決済」全国51拠点導入へ｜27年2月開始予定 - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/239679.html",
+     "published_at": "2026-12-25 05:39:46",
+     "collected_at": "2026-12-25 21:30:55"
+    },
+    {
+     "title": "バーチャルオフィス料金、JPYC払いに対応へ 51拠点で27年2月頃 - CoinPost",
+     "domain": "coinpost.jp",
+     "url": "https://coinpost.jp/?p=753741",
+     "published_at": "2026-12-25 12:00:11",
+     "collected_at": "2026-12-25 21:30:55"
+    },
+    {
+     "title": "バーチャルオフィス料金、JPYC払いに対応へ 51拠点で27年2月頃(CoinPost) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/c5df77d12511b320b631b81b16b43861853bc355",
+     "published_at": "2026-12-25 12:00:11",
+     "collected_at": "2026-12-25 21:30:55"
+    },
+    {
+     "title": "バーチャルオフィスのワンストップビジネスセンター、月額利用料のJPYC払い導入へ。JPYC社と提携で（あたらしい経済） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/9dfc824c1da3e53e148a23c4abf57cee17a83397",
+     "published_at": "2026-12-25 13:42:44",
+     "collected_at": "2026-12-25 21:30:55"
+    },
+    {
+     "title": "バーチャルオフィス月額料金、円ステーブルコイン「JPYC」支払い対応へ 2027年2月から全国51拠点 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/9bf9e9db-d3f4-4a60-afc5-4fcf3bf24a10",
+     "published_at": "2026-12-25 14:05:14",
+     "collected_at": "2026-12-25 21:30:55"
+    },
+    {
+     "title": "バーチャルオフィスの1SBC、全国51拠点でJPYC決済を導入へ - CoinPartner",
+     "domain": "coinotaku.com",
+     "url": "https://coinotaku.com/news/articles/259170",
+     "published_at": "2026-12-25 16:27:43",
+     "collected_at": "2026-12-25 21:30:55"
+    }
+   ]
+  },
+  {
    "event_id": "EVT-20261223-01",
    "burst_start_date": "2026-12-23",
    "first_collected_at": "2026-12-23 21:31:14",
-   "last_collected_at": "2026-12-25 03:39:59",
-   "article_count": 15,
+   "last_collected_at": "2026-12-25 21:30:55",
+   "article_count": 16,
    "tags": [
     "発行・資金",
     "市場・統計",
-    "解説・論説",
     "活用事例",
-    "取扱い・対応"
+    "取扱い・対応",
+    "解説・論説"
    ],
    "tags_mode": "発行・資金",
    "representative": {
@@ -94,6 +200,13 @@
      "url": "https://www.neweconomy.jp/posts/636655",
      "published_at": "2026-12-23 20:14:23",
      "collected_at": "2026-12-24 03:56:56"
+    },
+    {
+     "title": "日本円ステーブルコインの「JPYC」、追加資金調達で国内外の利用拡大へ - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/zaikei_884059/",
+     "published_at": "2026-12-23 20:59:33",
+     "collected_at": "2026-12-25 21:30:55"
     },
     {
      "title": "日本円ステーブルコインの「JPYC」、追加資金調達で国内外の利用拡大へ - 千葉テレビ放送株式会社",
