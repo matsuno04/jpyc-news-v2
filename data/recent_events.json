@@ -1,14 +1,44 @@
 {
- "generated_at": "2026-12-26 03:40:28",
+ "generated_at": "2026-12-27 02:38:17",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
   {
+   "event_id": "EVT-20261226-01",
+   "burst_start_date": "2026-12-26",
+   "first_collected_at": "2026-12-27 02:37:43",
+   "last_collected_at": "2026-12-27 02:37:43",
+   "article_count": 1,
+   "tags": [
+    "発行・資金",
+    "取扱い・対応",
+    "制度・規制",
+    "解説・論説"
+   ],
+   "tags_mode": "発行・資金",
+   "representative": {
+    "title": "JPYSC、1月6日からイーサリアム上で流通開始 円建てステーブルコインの発行残高325億円 - innovaTopia",
+    "domain": "innovatopia.jp",
+    "url": "https://innovatopia.jp/blockchain/blockchain-news/124153/",
+    "published_at": "2026-12-26 10:07:00",
+    "summary": "JPYSCは2027年1月6日からEthereum上でのパブリックチェーン流通を開始し、SBI VCトレードの口座外への出庫が可能になる。発行残高は325億円であり、令和9年度税制改正大綱の閣議決定を受けた移行である。利用者は送付先アドレスの誤りやチェーン間の違いに注意する必要があり、SBI VCトレードは不正アクセス確認のため出庫に時間がかかる場合があるとしている。"
+   },
+   "articles": [
+    {
+     "title": "JPYSC、1月6日からイーサリアム上で流通開始 円建てステーブルコインの発行残高325億円 - innovaTopia",
+     "domain": "innovatopia.jp",
+     "url": "https://innovatopia.jp/blockchain/blockchain-news/124153/",
+     "published_at": "2026-12-26 10:07:00",
+     "collected_at": "2026-12-27 02:37:43"
+    }
+   ]
+  },
+  {
    "event_id": "EVT-20261225-01",
    "burst_start_date": "2026-12-25",
    "first_collected_at": "2026-12-25 21:30:55",
-   "last_collected_at": "2026-12-26 03:39:54",
-   "article_count": 10,
+   "last_collected_at": "2026-12-27 02:37:43",
+   "article_count": 11,
    "tags": [
     "提携・連携",
     "活用事例",
@@ -81,6 +111,13 @@
      "collected_at": "2026-12-25 21:30:55"
     },
     {
+     "title": "ステーブルコインで月会費払いへ、事業用住所サービス51拠点（NADA NEWS） - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/fa7e1f3ac49b88b0b7bb91e7f5c6f41427d2b519",
+     "published_at": "2026-12-25 18:00:00",
+     "collected_at": "2026-12-27 02:37:43"
+    },
+    {
      "title": "JPYC、全国51拠点のバーチャルオフィスで月額料金の支払いに対応へ | NADA NEWS（ナダ・ニュース） - Howl.link",
      "domain": "t.co",
      "url": "https://t.co/s6neCmlHoJ",
@@ -97,45 +134,11 @@
    ]
   },
   {
-   "event_id": "EVT-20261225-02",
-   "burst_start_date": "2026-12-25",
-   "first_collected_at": "2026-12-25 21:30:55",
-   "last_collected_at": "2026-12-25 21:30:55",
-   "article_count": 2,
-   "tags": [
-    "リスク・懸念"
-   ],
-   "tags_mode": "リスク・懸念",
-   "representative": {
-    "title": "JPYC代表、配布うたう外部キャンペーンに警告「一切関係ありません」──IZAKA-YA関連との指摘も - Howl.link",
-    "domain": "t.co",
-    "url": "https://t.co/oTN05jRu9e",
-    "published_at": "2026-12-25 12:17:33",
-    "summary": "JPYC代表の岡部典孝氏は、JPYCの配布をうたう外部キャンペーン（キャッシュバックサービス「KING and QUEEN」と暗号資産レンディングサービス「IZAKA-YA」）について、「JPYCとは一切関係ありません」と警告した。IZAKA-YAは8月に出金問題が相次ぎ、金融庁が9月1日に無登録で暗号資産交換業を行っていたとして警告を出していた。"
-   },
-   "articles": [
-    {
-     "title": "JPYC代表、配布うたう外部キャンペーンに警告「一切関係ありません」──IZAKA-YA関連との指摘も - Howl.link",
-     "domain": "t.co",
-     "url": "https://t.co/oTN05jRu9e",
-     "published_at": "2026-12-25 12:17:33",
-     "collected_at": "2026-12-25 21:30:55"
-    },
-    {
-     "title": "円連動ステーブルコインJPYC、外部の紹介キャンペーンに発行元が「一切無関係」と警告 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/e065d54c-d19b-4975-8183-bf279e35f736",
-     "published_at": "2026-12-25 13:35:08",
-     "collected_at": "2026-12-25 21:30:55"
-    }
-   ]
-  },
-  {
    "event_id": "EVT-20261223-01",
    "burst_start_date": "2026-12-23",
    "first_collected_at": "2026-12-23 21:31:14",
-   "last_collected_at": "2026-12-25 21:30:55",
-   "article_count": 16,
+   "last_collected_at": "2026-12-27 02:37:43",
+   "article_count": 17,
    "tags": [
     "発行・資金",
     "市場・統計",
@@ -263,6 +266,217 @@
      "url": "https://news.livedoor.com/article/detail/33138766/",
      "published_at": "2026-12-24 12:22:08",
      "collected_at": "2026-12-24 21:31:09"
+    },
+    {
+     "title": "JPYCが追加資金調達 シリーズB累計約66億円に - Plus Web3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1000_11987/",
+     "published_at": "2026-12-25 18:20:00",
+     "collected_at": "2026-12-27 02:37:43"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261214-01",
+   "burst_start_date": "2026-12-14",
+   "first_collected_at": "2026-12-14 12:43:19",
+   "last_collected_at": "2026-12-27 02:37:43",
+   "article_count": 21,
+   "tags": [
+    "実証実験",
+    "活用事例",
+    "取扱い・対応",
+    "提携・連携"
+   ],
+   "tags_mode": "実証実験",
+   "representative": {
+    "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証 - JinaCoin",
+    "domain": "jinacoin.ne.jp",
+    "url": "https://jinacoin.ne.jp/matsuya-ginza-stablecoin-20261214/",
+    "published_at": "2026-12-14 00:00:00",
+    "summary": "決済代行のデジタルガレージやJCBなど4社は、松屋銀座の一部売場で米ドル建てのUSDCと日本円建てのJPYCによるステーブルコイン決済の実証実験を12月14日から2027年2月28日まで実施する。訪日外国人を含む個人が、宝飾・時計などの高額商品をこれらの通貨で支払える。"
+   },
+   "articles": [
+    {
+     "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証 - JinaCoin",
+     "domain": "jinacoin.ne.jp",
+     "url": "https://jinacoin.ne.jp/matsuya-ginza-stablecoin-20261214/",
+     "published_at": "2026-12-14 00:00:00",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でUSDC・JPYC決済、JCBら4社が実証実験開始 - BitTimes",
+     "domain": "bittimes.net",
+     "url": "https://bittimes.net/news/235351.html",
+     "published_at": "2026-12-14 06:19:53",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証実験、12月14日から - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1655838/",
+     "published_at": "2026-12-14 11:00:02",
+     "collected_at": "2026-12-14 12:43:19"
+    },
+    {
+     "title": "松屋銀座の一部売場でステーブルコイン決済の実証実験 - Dellows News",
+     "domain": "news.dellows.jp",
+     "url": "https://news.dellows.jp/1657278/",
+     "published_at": "2026-12-14 11:20:01",
+     "collected_at": "2026-12-16 21:31:18"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証開始 JCBなど4社がUSDCとJPYCに対応 - Iolite（アイオライト）",
+     "domain": "iolite.net",
+     "url": "https://iolite.net/news/matsuya-ginza-stablecoin-payment-jcb-usdc-jpyc",
+     "published_at": "2026-12-14 11:31:00",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社 - CoinPost",
+     "domain": "coinpost.jp",
+     "url": "https://coinpost.jp/?p=752089",
+     "published_at": "2026-12-14 13:26:18",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社(CoinPost) - Yahoo!ファイナンス",
+     "domain": "finance.yahoo.co.jp",
+     "url": "https://finance.yahoo.co.jp/news/detail/0926771db2c3515768b308e25c1ed37cba8659d3",
+     "published_at": "2026-12-14 13:26:18",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "松屋銀座、USDCとJPYCで店頭決済の実証実験を開始 - CoinPartner",
+     "domain": "coinotaku.com",
+     "url": "https://coinotaku.com/news/articles/258391",
+     "published_at": "2026-12-14 13:47:52",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 (Impress Watch) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
+     "published_at": "2026-12-14 14:44:21",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 - Impress Watch",
+     "domain": "watch.impress.co.jp",
+     "url": "https://www.watch.impress.co.jp/docs/news/2164563.html",
+     "published_at": "2026-12-14 14:44:21",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施 - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/634540",
+     "published_at": "2026-12-14 14:48:36",
+     "collected_at": "2026-12-21 02:13:10"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施 (あたらしい経済) - Yahoo!ニュース",
+     "domain": "news.yahoo.co.jp",
+     "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
+     "published_at": "2026-12-14 14:54:58",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "松屋銀座でUSDC・JPYCの店頭決済実験、JCBなど4社が2027年2月まで検証 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/c4b297d5-3673-43ca-85d2-20f93c721933",
+     "published_at": "2026-12-14 15:05:17",
+     "collected_at": "2026-12-14 21:31:27"
+    },
+    {
+     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/amp/article/zaikei_882210/",
+     "published_at": "2026-12-14 17:14:22",
+     "collected_at": "2026-12-16 21:31:18"
+    },
+    {
+     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/zaikei_882210/",
+     "published_at": "2026-12-14 17:14:22",
+     "collected_at": "2026-12-17 05:59:38"
+    },
+    {
+     "title": "JCB、松屋銀座でUSDC・JPYC決済を実証、一般客も2月末まで利用可 - オトクレ",
+     "domain": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
+     "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/jcb-matsuya-ginza-stablecoin-usdc-jpyc-poc.html",
+     "published_at": "2026-12-14 19:00:00",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "【12/14話題】松屋銀座でUSDCとJPYC決済の実証開始、SBIとKbankがJPYSC活用検証へ、アーサー・ヘイズがアルトコイン4銘柄へ投資拡大など（音声ニュース） - あたらしい経済",
+     "domain": "neweconomy.jp",
+     "url": "https://www.neweconomy.jp/posts/634608",
+     "published_at": "2026-12-15 01:08:18",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験 - 日本ネット経済新聞",
+     "domain": "netkeizai.com",
+     "url": "https://netkeizai.com/articles/detail/20908",
+     "published_at": "2026-12-15 07:30:17",
+     "collected_at": "2026-12-17 05:59:38"
+    },
+    {
+     "title": "JCBと松屋など4社、松屋銀座でUSDC・JPYCによる店内ステーブルコイン決済の概念実証を実施 - NEXTMONEY",
+     "domain": "nextmoney.jp",
+     "url": "https://nextmoney.jp/?p=91593",
+     "published_at": "2026-12-15 10:00:07",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済が可能に JCBなど4社が実証実験、USDC・JPYCに対応 - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/poitan_198146/",
+     "published_at": "2026-12-15 13:11:32",
+     "collected_at": "2026-12-15 18:59:28"
+    },
+    {
+     "title": "松屋銀座でステーブルコイン決済の実証開始 国内外の需要を検証 - Plus Web3",
+     "domain": "plus-web3.com",
+     "url": "https://plus-web3.com/media/latestnews_1000_11852/",
+     "published_at": "2026-12-25 16:19:00",
+     "collected_at": "2026-12-27 02:37:43"
+    }
+   ]
+  },
+  {
+   "event_id": "EVT-20261225-02",
+   "burst_start_date": "2026-12-25",
+   "first_collected_at": "2026-12-25 21:30:55",
+   "last_collected_at": "2026-12-25 21:30:55",
+   "article_count": 2,
+   "tags": [
+    "リスク・懸念"
+   ],
+   "tags_mode": "リスク・懸念",
+   "representative": {
+    "title": "JPYC代表、配布うたう外部キャンペーンに警告「一切関係ありません」──IZAKA-YA関連との指摘も - Howl.link",
+    "domain": "t.co",
+    "url": "https://t.co/oTN05jRu9e",
+    "published_at": "2026-12-25 12:17:33",
+    "summary": "JPYC代表の岡部典孝氏は、JPYCの配布をうたう外部キャンペーン（キャッシュバックサービス「KING and QUEEN」と暗号資産レンディングサービス「IZAKA-YA」）について、「JPYCとは一切関係ありません」と警告した。IZAKA-YAは8月に出金問題が相次ぎ、金融庁が9月1日に無登録で暗号資産交換業を行っていたとして警告を出していた。"
+   },
+   "articles": [
+    {
+     "title": "JPYC代表、配布うたう外部キャンペーンに警告「一切関係ありません」──IZAKA-YA関連との指摘も - Howl.link",
+     "domain": "t.co",
+     "url": "https://t.co/oTN05jRu9e",
+     "published_at": "2026-12-25 12:17:33",
+     "collected_at": "2026-12-25 21:30:55"
+    },
+    {
+     "title": "円連動ステーブルコインJPYC、外部の紹介キャンペーンに発行元が「一切無関係」と警告 - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/e065d54c-d19b-4975-8183-bf279e35f736",
+     "published_at": "2026-12-25 13:35:08",
+     "collected_at": "2026-12-25 21:30:55"
     }
    ]
   },
@@ -473,169 +687,6 @@
      "url": "https://plus-web3.com/media/latestnews_1000_11908/",
      "published_at": "2026-12-21 16:00:00",
      "collected_at": "2026-12-21 21:31:35"
-    }
-   ]
-  },
-  {
-   "event_id": "EVT-20261214-01",
-   "burst_start_date": "2026-12-14",
-   "first_collected_at": "2026-12-14 12:43:19",
-   "last_collected_at": "2026-12-21 02:13:10",
-   "article_count": 20,
-   "tags": [
-    "実証実験",
-    "活用事例",
-    "取扱い・対応",
-    "提携・連携"
-   ],
-   "tags_mode": "実証実験",
-   "representative": {
-    "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証 - JinaCoin",
-    "domain": "jinacoin.ne.jp",
-    "url": "https://jinacoin.ne.jp/matsuya-ginza-stablecoin-20261214/",
-    "published_at": "2026-12-14 00:00:00",
-    "summary": "決済代行のデジタルガレージやJCBなど4社は、松屋銀座の一部売場で米ドル建てのUSDCと日本円建てのJPYCによるステーブルコイン決済の実証実験を12月14日から2027年2月28日まで実施する。訪日外国人を含む個人が、宝飾・時計などの高額商品をこれらの通貨で支払える。"
-   },
-   "articles": [
-    {
-     "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証 - JinaCoin",
-     "domain": "jinacoin.ne.jp",
-     "url": "https://jinacoin.ne.jp/matsuya-ginza-stablecoin-20261214/",
-     "published_at": "2026-12-14 00:00:00",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でUSDC・JPYC決済、JCBら4社が実証実験開始 - BitTimes",
-     "domain": "bittimes.net",
-     "url": "https://bittimes.net/news/235351.html",
-     "published_at": "2026-12-14 06:19:53",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証実験、12月14日から - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/1655838/",
-     "published_at": "2026-12-14 11:00:02",
-     "collected_at": "2026-12-14 12:43:19"
-    },
-    {
-     "title": "松屋銀座の一部売場でステーブルコイン決済の実証実験 - Dellows News",
-     "domain": "news.dellows.jp",
-     "url": "https://news.dellows.jp/1657278/",
-     "published_at": "2026-12-14 11:20:01",
-     "collected_at": "2026-12-16 21:31:18"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証開始 JCBなど4社がUSDCとJPYCに対応 - Iolite（アイオライト）",
-     "domain": "iolite.net",
-     "url": "https://iolite.net/news/matsuya-ginza-stablecoin-payment-jcb-usdc-jpyc",
-     "published_at": "2026-12-14 11:31:00",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社 - CoinPost",
-     "domain": "coinpost.jp",
-     "url": "https://coinpost.jp/?p=752089",
-     "published_at": "2026-12-14 13:26:18",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でUSDC・JPYC決済実験、JCBやデジタルガレージら4社(CoinPost) - Yahoo!ファイナンス",
-     "domain": "finance.yahoo.co.jp",
-     "url": "https://finance.yahoo.co.jp/news/detail/0926771db2c3515768b308e25c1ed37cba8659d3",
-     "published_at": "2026-12-14 13:26:18",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "松屋銀座、USDCとJPYCで店頭決済の実証実験を開始 - CoinPartner",
-     "domain": "coinotaku.com",
-     "url": "https://coinotaku.com/news/articles/258391",
-     "published_at": "2026-12-14 13:47:52",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 (Impress Watch) - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/5641507c38cf70178733e44a076f34974b57a24f",
-     "published_at": "2026-12-14 14:44:21",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証実験 USDC・JPYC対応 - Impress Watch",
-     "domain": "watch.impress.co.jp",
-     "url": "https://www.watch.impress.co.jp/docs/news/2164563.html",
-     "published_at": "2026-12-14 14:44:21",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施 - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/634540",
-     "published_at": "2026-12-14 14:48:36",
-     "collected_at": "2026-12-21 02:13:10"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済の実証開始、USDCとJPYC対応。JCB・デジガレ・CPSと実施 (あたらしい経済) - Yahoo!ニュース",
-     "domain": "news.yahoo.co.jp",
-     "url": "https://news.yahoo.co.jp/articles/2d3e3cc294d7c78d26d622b13433524e4bc1dc96",
-     "published_at": "2026-12-14 14:54:58",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "松屋銀座でUSDC・JPYCの店頭決済実験、JCBなど4社が2027年2月まで検証 - BigGo ファイナンス",
-     "domain": "finance.biggo.jp",
-     "url": "https://finance.biggo.jp/news/c4b297d5-3673-43ca-85d2-20f93c721933",
-     "published_at": "2026-12-14 15:05:17",
-     "collected_at": "2026-12-14 21:31:27"
-    },
-    {
-     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/amp/article/zaikei_882210/",
-     "published_at": "2026-12-14 17:14:22",
-     "collected_at": "2026-12-16 21:31:18"
-    },
-    {
-     "title": "JCB、松屋銀座でステーブルコインの店頭決済実験を開始 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/zaikei_882210/",
-     "published_at": "2026-12-14 17:14:22",
-     "collected_at": "2026-12-17 05:59:38"
-    },
-    {
-     "title": "JCB、松屋銀座でUSDC・JPYC決済を実証、一般客も2月末まで利用可 - オトクレ",
-     "domain": "xn--u9jugla0b3c4ai9yif2582a27xa.jp",
-     "url": "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/news/jcb-matsuya-ginza-stablecoin-usdc-jpyc-poc.html",
-     "published_at": "2026-12-14 19:00:00",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "【12/14話題】松屋銀座でUSDCとJPYC決済の実証開始、SBIとKbankがJPYSC活用検証へ、アーサー・ヘイズがアルトコイン4銘柄へ投資拡大など（音声ニュース） - あたらしい経済",
-     "domain": "neweconomy.jp",
-     "url": "https://www.neweconomy.jp/posts/634608",
-     "published_at": "2026-12-15 01:08:18",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携 松屋銀座でステーブルコイン決済の実証実験 - 日本ネット経済新聞",
-     "domain": "netkeizai.com",
-     "url": "https://netkeizai.com/articles/detail/20908",
-     "published_at": "2026-12-15 07:30:17",
-     "collected_at": "2026-12-17 05:59:38"
-    },
-    {
-     "title": "JCBと松屋など4社、松屋銀座でUSDC・JPYCによる店内ステーブルコイン決済の概念実証を実施 - NEXTMONEY",
-     "domain": "nextmoney.jp",
-     "url": "https://nextmoney.jp/?p=91593",
-     "published_at": "2026-12-15 10:00:07",
-     "collected_at": "2026-12-15 18:59:28"
-    },
-    {
-     "title": "松屋銀座でステーブルコイン決済が可能に JCBなど4社が実証実験、USDC・JPYCに対応 - Infoseek",
-     "domain": "news.infoseek.co.jp",
-     "url": "https://news.infoseek.co.jp/article/poitan_198146/",
-     "published_at": "2026-12-15 13:11:32",
-     "collected_at": "2026-12-15 18:59:28"
     }
    ]
   },
