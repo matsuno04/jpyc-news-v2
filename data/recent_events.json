@@ -1,8 +1,37 @@
 {
- "generated_at": "2026-12-29 21:31:14",
+ "generated_at": "2026-12-30 04:53:10",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261228-01",
+   "burst_start_date": "2026-12-28",
+   "first_collected_at": "2026-12-30 04:52:39",
+   "last_collected_at": "2026-12-30 04:52:39",
+   "article_count": 1,
+   "tags": [
+    "活用事例",
+    "実証実験",
+    "取扱い・対応"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "x402株式会社、ClaudeやMuseの会話からデータを購入できる「AgentPay402 MCP」α版において各ウォレット及びマルチチェーン対応による承認型エージェント決済の提供を拡充 - PR TIMES",
+    "domain": "prtimes.com",
+    "url": "https://prtimes.com/main/html/rd/p/000000016.000188987.html",
+    "published_at": "2026-12-28 07:40:01",
+    "summary": "x402株式会社がClaudeやMuseの会話からステーブルコインでデータ購入できる「AgentPay402 MCP」α版で、Crossmintのパスキーウォレット対応やAvalanche・Kaiaチェーン対応によるマルチチェーン決済を拡充した。NEAR Intentsを用いたクロスチェーン決済の実証では、Arbitrumからの送金がSolanaに46秒で到達し、手数料課題を確認した。"
+   },
+   "articles": [
+    {
+     "title": "x402株式会社、ClaudeやMuseの会話からデータを購入できる「AgentPay402 MCP」α版において各ウォレット及びマルチチェーン対応による承認型エージェント決済の提供を拡充 - PR TIMES",
+     "domain": "prtimes.com",
+     "url": "https://prtimes.com/main/html/rd/p/000000016.000188987.html",
+     "published_at": "2026-12-28 07:40:01",
+     "collected_at": "2026-12-30 04:52:39"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261229-01",
    "burst_start_date": "2026-12-29",
