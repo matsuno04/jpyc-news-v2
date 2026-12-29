@@ -1,8 +1,37 @@
 {
- "generated_at": "2026-12-29 07:19:53",
+ "generated_at": "2026-12-29 21:31:14",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261229-01",
+   "burst_start_date": "2026-12-29",
+   "first_collected_at": "2026-12-29 21:30:47",
+   "last_collected_at": "2026-12-29 21:30:47",
+   "article_count": 1,
+   "tags": [
+    "活用事例",
+    "市場・統計",
+    "解説・論説"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "暗号資産の制度整備進む2026年、物流大手はJPYC決済導入 3メガ銀は共同発行へ - BigGo ファイナンス",
+    "domain": "finance.biggo.jp",
+    "url": "https://finance.biggo.jp/news/49c82d95-b8f0-4621-81ef-f2539a89deee",
+    "published_at": "2026-12-29 13:25:07",
+    "summary": "2026年の暗号資産分野では、企業や銀行、行政によるブロックチェーン技術の実務活用が目立った。物流大手がJPYC決済を導入し、3メガバンクはステーブルコイン共同発行を準備するなど、実例が増えた一方、JPYC社の岡部社長は発行から1年の流通状況について「率直に、伸びてない」と述べた。"
+   },
+   "articles": [
+    {
+     "title": "暗号資産の制度整備進む2026年、物流大手はJPYC決済導入 3メガ銀は共同発行へ - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/49c82d95-b8f0-4621-81ef-f2539a89deee",
+     "published_at": "2026-12-29 13:25:07",
+     "collected_at": "2026-12-29 21:30:47"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261225-01",
    "burst_start_date": "2026-12-25",
