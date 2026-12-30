@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 21:31:48",
+ "generated_at": "2026-12-31 04:26:44",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,23 +7,30 @@
    "event_id": "EVT-20261230-01",
    "burst_start_date": "2026-12-30",
    "first_collected_at": "2026-12-30 21:31:10",
-   "last_collected_at": "2026-12-30 21:31:10",
-   "article_count": 1,
+   "last_collected_at": "2026-12-31 04:26:01",
+   "article_count": 2,
    "tags": [
+    "解説・論説",
     "市場・統計",
     "制度・規制",
-    "活用事例",
-    "解説・論説"
+    "活用事例"
    ],
-   "tags_mode": "市場・統計",
+   "tags_mode": "解説・論説",
    "representative": {
-    "title": "円建てステーブルコインとオンチェーン金融、2026年の歩みを振り返る - BigGo ファイナンス",
-    "domain": "finance.biggo.jp",
-    "url": "https://finance.biggo.jp/news/f04da388-7b88-4c22-8a87-f21d70cb6db0",
-    "published_at": "2026-12-30 11:55:16",
-    "summary": "2026年は円建てステーブルコインの普及とオンチェーン金融が国の政策論議に波及した一年であった。政府は7月の「骨太の方針」でオンチェーン金融推進を初めて明記し、JPYCは熊本地震の被災地支援で実用化される一方、年末には暗号技術の安全性確保が課題として浮上した。"
+    "title": "記者が振り返る2026年の10本【橋本祐樹】──オンチェーン金融の推進から暗号技術の安全性まで - NADA NEWS",
+    "domain": "nadanews.com",
+    "url": "https://www.nadanews.com/398602/",
+    "published_at": "2026-12-30 11:00:00",
+    "summary": "NADA NEWSの記者が2026年に執筆した記事から印象的な10本を振り返る総括記事。円建てステーブルコイン普及やオンチェーン金融の進展、JPYC寄付による熊本地震支援、政府方針への「オンチェーン金融推進」明記、年末の暗号技術安全性への懸念など、1年の主要な動向を解説している。"
    },
    "articles": [
+    {
+     "title": "記者が振り返る2026年の10本【橋本祐樹】──オンチェーン金融の推進から暗号技術の安全性まで - NADA NEWS",
+     "domain": "nadanews.com",
+     "url": "https://www.nadanews.com/398602/",
+     "published_at": "2026-12-30 11:00:00",
+     "collected_at": "2026-12-31 04:26:01"
+    },
     {
      "title": "円建てステーブルコインとオンチェーン金融、2026年の歩みを振り返る - BigGo ファイナンス",
      "domain": "finance.biggo.jp",
