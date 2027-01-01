@@ -1,8 +1,43 @@
 {
- "generated_at": "2026-12-31 04:26:44",
+ "generated_at": "2027-01-01 21:32:34",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
+  {
+   "event_id": "EVT-20261231-01",
+   "burst_start_date": "2026-12-31",
+   "first_collected_at": "2027-01-01 21:31:46",
+   "last_collected_at": "2027-01-01 21:31:46",
+   "article_count": 2,
+   "tags": [
+    "活用事例",
+    "提携・連携"
+   ],
+   "tags_mode": "活用事例",
+   "representative": {
+    "title": "メタプラネット、円建てステーブルコイン「JPYC」で返済可能なビットコイン還元型Visaカードを発行へ - BigGo ファイナンス",
+    "domain": "finance.biggo.jp",
+    "url": "https://finance.biggo.jp/news/7a536c67-d00f-4bcc-9d5f-6d8e593b0291",
+    "published_at": "2026-12-31 04:25:15",
+    "summary": "メタプラネットがNudgeと提携し、JPYCで返済可能なビットコイン還元型Visaカードを発行する計画を発表した。カードはメタプラネットの子会社がNudgeに出資することで実現し、顧客はビットコイン還元を受けられる仕組みとなっている。"
+   },
+   "articles": [
+    {
+     "title": "メタプラネット、円建てステーブルコイン「JPYC」で返済可能なビットコイン還元型Visaカードを発行へ - BigGo ファイナンス",
+     "domain": "finance.biggo.jp",
+     "url": "https://finance.biggo.jp/news/7a536c67-d00f-4bcc-9d5f-6d8e593b0291",
+     "published_at": "2026-12-31 04:25:15",
+     "collected_at": "2027-01-01 21:31:46"
+    },
+    {
+     "title": "ビットコインがたまる「METAPLANETカード」、事前登録開始 発行会社はナッジ - Infoseek",
+     "domain": "news.infoseek.co.jp",
+     "url": "https://news.infoseek.co.jp/article/poitan_199465/",
+     "published_at": "2026-12-31 17:20:22",
+     "collected_at": "2027-01-01 21:31:46"
+    }
+   ]
+  },
   {
    "event_id": "EVT-20261230-01",
    "burst_start_date": "2026-12-30",
