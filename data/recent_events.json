@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 21:32:34",
+ "generated_at": "2027-01-02 04:45:22",
  "window_days": 30,
  "timezone": "JST(+09:00)",
  "events": [
@@ -7,21 +7,29 @@
    "event_id": "EVT-20261231-01",
    "burst_start_date": "2026-12-31",
    "first_collected_at": "2027-01-01 21:31:46",
-   "last_collected_at": "2027-01-01 21:31:46",
-   "article_count": 2,
+   "last_collected_at": "2027-01-02 04:45:03",
+   "article_count": 3,
    "tags": [
     "活用事例",
-    "提携・連携"
+    "提携・連携",
+    "取扱い・対応"
    ],
    "tags_mode": "活用事例",
    "representative": {
-    "title": "メタプラネット、円建てステーブルコイン「JPYC」で返済可能なビットコイン還元型Visaカードを発行へ - BigGo ファイナンス",
-    "domain": "finance.biggo.jp",
-    "url": "https://finance.biggo.jp/news/7a536c67-d00f-4bcc-9d5f-6d8e593b0291",
-    "published_at": "2026-12-31 04:25:15",
-    "summary": "メタプラネットがNudgeと提携し、JPYCで返済可能なビットコイン還元型Visaカードを発行する計画を発表した。カードはメタプラネットの子会社がNudgeに出資することで実現し、顧客はビットコイン還元を受けられる仕組みとなっている。"
+    "title": "Metaplanet、Bitcoinリワードカードを計画 10万BTCの目標撤回から数週間 - Coinspeaker",
+    "domain": "coinspeaker.com",
+    "url": "https://www.coinspeaker.com/jp/metaplanet-nudge-bitcoin-rewards-card/",
+    "published_at": "2026-12-31 00:19:26",
+    "summary": "東京証券取引所上場のMetaplanetは、カード発行会社Nudgeに出資し、Bitcoinで還元するVisaクレジットカードを計画している。利用残高の支払い方法として、月次銀行口座引き落とし、セブン銀行ATM、振込、または円連動ステーブルコインのJPYCが利用できる予定である。"
    },
    "articles": [
+    {
+     "title": "Metaplanet、Bitcoinリワードカードを計画 10万BTCの目標撤回から数週間 - Coinspeaker",
+     "domain": "coinspeaker.com",
+     "url": "https://www.coinspeaker.com/jp/metaplanet-nudge-bitcoin-rewards-card/",
+     "published_at": "2026-12-31 00:19:26",
+     "collected_at": "2027-01-02 04:45:03"
+    },
     {
      "title": "メタプラネット、円建てステーブルコイン「JPYC」で返済可能なビットコイン還元型Visaカードを発行へ - BigGo ファイナンス",
      "domain": "finance.biggo.jp",
